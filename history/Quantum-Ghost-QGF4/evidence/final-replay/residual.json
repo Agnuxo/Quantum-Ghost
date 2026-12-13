@@ -1,0 +1,36 @@
+{
+  "thread": {
+    "shared_connection": [
+      false,
+      false,
+      false
+    ],
+    "own_connections": [
+      true,
+      true,
+      true
+    ],
+    "published": false,
+    "wrong_anchor": false
+  },
+  "publishing": {
+    "exit_code": 38,
+    "private_names": 1,
+    "bytes": 0,
+    "complete_match": false,
+    "final_name": false
+  },
+  "synced": {
+    "exit_code": 38,
+    "private_names": 1,
+    "bytes": 23,
+    "complete_match": true,
+    "final_name": false
+  },
+  "transient_regressions_denied": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

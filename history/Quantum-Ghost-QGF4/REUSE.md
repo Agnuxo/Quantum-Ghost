@@ -1,0 +1,18 @@
+# Reuse and release checklist
+
+## What the project offers
+
+The [MIT license](LICENSE) applies to Quantum Ghost project contributions to the extent their authors hold the rights. Preserve that notice in copies or substantial portions. Protocol implementations, cryptographic designers and standards bodies have different roles. Credit Francisco Angulo de Lafuente for the Quantum Ghost architecture and integration. Credit upstream work according to [CREDITS.md](CREDITS.md). A visible acknowledgement of this project is welcome. It is not an added MIT condition. Independent implementations should distinguish design attribution from a code license.
+
+This distribution contains references to packages installed separately. Retain the accompanying notices. The project's MIT terms do not relicense dependencies. In particular keep the [Backbone NOTICE](credits/pqcrypto/NOTICE) and [Apache-2.0 license](credits/pqcrypto/LICENSE). If you redistribute an Apache-licensed work, review section 4 including applicable notices and identification of modified files. Before creating a binary bundle, container, web build or firmware image, inventory its exact content including transitive native components, check all obligations and refresh accompanying texts. Do not infer a complete binary bill of materials from this source-only record.
+
+## What still needs review
+
+1. **Copyright.** For Spain and the EU, the distinction between the expression of a program and its underlying ideas or principles appears in [Spanish copyright law, articles 96 and 99](https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930) and [Directive 2009/24/EC, articles 1 and 4](https://eur-lex.europa.eu/eli/dir/2009/24/oj/eng). Permission to reproduce or adapt protected code depends on the applicable terms. Attribution alone does not grant permission. The [MIT text](https://opensource.org/license/mit) and [Apache-2.0 text](https://www.apache.org/licenses/LICENSE-2.0) state their respective conditions.
+2. **Patent scope.** Read the [NIST Kyber patent license summary](https://csrc.nist.gov/csrc/media/Projects/post-quantum-cryptography/documents/selected-algos-2022/nist-pqc-license-summary-and-excerpts.pdf) and [HQC round-four IP statements](https://csrc.nist.gov/csrc/media/Projects/post-quantum-cryptography/documents/round-4/final-ip-statements/HQC-Statements-Round4.pdf). The named agreements and statements have specific subjects, conditions and limits. They do not clear every combination, implementation, jurisdiction or future standard. No freedom-to-operate opinion has been obtained.
+3. **Distribution.** Review the actual destination, version, intended recipient, end use, classification and applicable exceptions before public or international transfer. Check the current annexes of [Regulation (EU) 2021/821](https://eur-lex.europa.eu/eli/reg/2021/821/oj/eng) and any applicable sanctions or local requirements. Free availability alone does not resolve these questions. No determination of export classification is made here.
+4. **Assurance.** Do not advertise a certified module, compliance with a particular procurement policy, endorsement by NIST, independent audit, or novelty of an underlying algorithm. This is an internal research artifact. A qualified review of the particular distribution is appropriate before an institutional launch.
+
+## Update rule
+
+For each dependency change, check the exact package archive against the official registry, compare installed notices with archive bytes, read changed terms, update the inventory, refresh the SHA-256 manifest and re-run the tests. Retain a record of what was actually checked. Preserve notices in their original wording. Only the rights holders can grant additional rights.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the protocol research and retain the upstream credits listed in CREDITS.md."
+title: "Quantum Ghost Live QGF4 — Strict release across two durable records"
+type: software
+authors:
+  - family-names: "Angulo de Lafuente"
+    given-names: "Francisco"
+    orcid: "https://orcid.org/0009-0001-1634-7063"
+license: MIT
+version: "4.0.0-research.1"

@@ -1,0 +1,103 @@
+{
+  "LR/none": {
+    "reachable": true,
+    "states": 7,
+    "double_open": null
+  },
+  "LR/L": {
+    "reachable": true,
+    "states": 23,
+    "double_open": null
+  },
+  "LR/R": {
+    "reachable": true,
+    "states": 11,
+    "double_open": null
+  },
+  "LR/LR": {
+    "reachable": true,
+    "states": 51,
+    "double_open": [
+      "X claims L",
+      "X claims R",
+      "X opens",
+      "restore L",
+      "restore R",
+      "Y claims L",
+      "Y claims R",
+      "Y opens"
+    ]
+  },
+  "L/none": {
+    "reachable": true,
+    "states": 7,
+    "double_open": null
+  },
+  "L/L": {
+    "reachable": true,
+    "states": 31,
+    "double_open": [
+      "X claims L",
+      "X skips R",
+      "X opens",
+      "restore L",
+      "Y claims L",
+      "Y skips R",
+      "Y opens"
+    ]
+  },
+  "L/R": {
+    "reachable": true,
+    "states": 7,
+    "double_open": null
+  },
+  "L/LR": {
+    "reachable": true,
+    "states": 31,
+    "double_open": [
+      "X claims L",
+      "X skips R",
+      "X opens",
+      "restore L",
+      "Y claims L",
+      "Y skips R",
+      "Y opens"
+    ]
+  },
+  "R/none": {
+    "reachable": true,
+    "states": 12,
+    "double_open": null
+  },
+  "R/L": {
+    "reachable": true,
+    "states": 12,
+    "double_open": null
+  },
+  "R/R": {
+    "reachable": true,
+    "states": 28,
+    "double_open": [
+      "X skips L",
+      "X claims R",
+      "X opens",
+      "restore R",
+      "Y skips L",
+      "Y claims R",
+      "Y opens"
+    ]
+  },
+  "R/LR": {
+    "reachable": true,
+    "states": 28,
+    "double_open": [
+      "X skips L",
+      "X claims R",
+      "X opens",
+      "restore R",
+      "Y skips L",
+      "Y claims R",
+      "Y opens"
+    ]
+  }
+}

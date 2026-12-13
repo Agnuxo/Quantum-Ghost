@@ -1,0 +1,20 @@
+{
+  "virtual": true,
+  "hardware_attested": false,
+  "browser": "159.0.4402.55",
+  "fido2": "2.3.0",
+  "complete_releases": [
+    "12",
+    "13",
+    "23"
+  ],
+  "checked_permits": 3,
+  "refusals": [
+    "replay",
+    "old_challenge",
+    "changed_intent",
+    "no_user_verification",
+    "signature",
+    "origin"
+  ]
+}

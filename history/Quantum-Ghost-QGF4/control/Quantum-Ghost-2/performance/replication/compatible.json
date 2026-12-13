@@ -1,0 +1,137 @@
+{
+  "backend": "OpenSSL 3.5.8 25 Aug 2026",
+  "rows": [
+    {
+      "pair": "12",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 1276.0943,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1757.8765
+    },
+    {
+      "pair": "13",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 1332.2251,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1796.6623
+    },
+    {
+      "pair": "23",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 1334.909,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1936.9135
+    },
+    {
+      "pair": "12",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 1242.2235,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1765.3294
+    },
+    {
+      "pair": "13",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 1269.1311,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1968.4887
+    },
+    {
+      "pair": "23",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 1290.8485,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1895.5019
+    },
+    {
+      "pair": "12",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 1328.6415,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1862.2139
+    },
+    {
+      "pair": "13",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 1250.4892,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1730.7491
+    },
+    {
+      "pair": "23",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 1303.8795,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1795.1786
+    },
+    {
+      "pair": "12",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 1315.8522,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1981.0275
+    },
+    {
+      "pair": "13",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 1310.6386,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 2044.1731
+    },
+    {
+      "pair": "23",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 1295.5517,
+      "generated": 1034142,
+      "routed": 955780,
+      "consent_count": 4,
+      "full_ms": 1901.4432
+    }
+  ],
+  "warmup": {
+    "pair": "23",
+    "n": 1063,
+    "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+    "elapsed_ms": 1376.7024,
+    "generated": 1034142,
+    "routed": 955780,
+    "consent_count": 4,
+    "full_ms": 1970.3528
+  },
+  "median": 1299.7156,
+  "identical_replays_denied": 13
+}

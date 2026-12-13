@@ -1,0 +1,12 @@
+{
+  "events": [
+    "A enter",
+    "derive object key using G",
+    "A exit",
+    "synthetic consent",
+    "B enter",
+    "derive object key using G",
+    "B exit"
+  ],
+  "payload_verified": true
+}

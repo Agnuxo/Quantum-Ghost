@@ -1,0 +1,153 @@
+{
+  "payload": [
+    "magic",
+    "object",
+    "length",
+    "truncated",
+    "extended",
+    "reordered",
+    "duplicate",
+    "tag",
+    "ciphertext",
+    "empty",
+    "wrong_object",
+    "master",
+    "short_capsule",
+    "empty_input"
+  ],
+  "fork": {
+    "client_state_bytes": 220,
+    "separate_authenticator": false,
+    "without_uv": false,
+    "first_with_enrolled_device": true,
+    "same_verifier_replay": false,
+    "restored_verifier_replay": true,
+    "copy_with_device_first": true,
+    "changed_message": false,
+    "changed_signature": false,
+    "after_release_copy": true,
+    "ordinary_delivery": true,
+    "orders": [
+      {
+        "first": 0,
+        "accepted": [
+          0
+        ],
+        "denied": [
+          1
+        ]
+      },
+      {
+        "first": 1,
+        "accepted": [
+          1
+        ],
+        "denied": [
+          0
+        ]
+      }
+    ],
+    "timeout_recovered": true
+  },
+  "observe_keys": {
+    "order": "AB12",
+    "independent_ticket_draws": 2,
+    "changed_fields_denied_per_slot": 8,
+    "other_ticket_key_denied": 2,
+    "old_token_denied": true
+  },
+  "snapshots": {
+    "none": 1,
+    "left": 1,
+    "right": 1,
+    "both": 2
+  },
+  "faults": {
+    "clock_back": {
+      "assertions": 1,
+      "last": "verified"
+    },
+    "monotonic_back": {
+      "assertions": 1,
+      "last": "verified"
+    },
+    "expiry": {
+      "assertions": 1,
+      "last": "verified"
+    },
+    "nan": {
+      "assertions": 1,
+      "last": "verified"
+    },
+    "timeout": {
+      "assertions": 1,
+      "last": "committed"
+    },
+    "frozen_wall": {
+      "assertions": 1,
+      "last": "verified"
+    },
+    "cancel": {
+      "assertions": 1,
+      "last": "verified"
+    },
+    "deny": {
+      "assertions": 0,
+      "last": null
+    },
+    "bad_device": {
+      "assertions": 0,
+      "last": null
+    },
+    "old_version": {
+      "assertions": 0,
+      "last": null
+    },
+    "bad_input": {
+      "assertions": 0,
+      "last": null
+    },
+    "missing_second": {
+      "assertions": 1,
+      "last": "fenced"
+    },
+    "reapprove": {
+      "assertions": 2,
+      "last": "committed"
+    }
+  },
+  "clock_and_silence": {
+    "invalid_initial_samples": 5,
+    "startup_clock_controls": 4,
+    "silent_request_denied": true,
+    "lock_released": true,
+    "pending_cleared": true,
+    "elapsed_seconds": 31.771651600007317
+  },
+  "crashes": {
+    "sealed": {
+      "exit": 37,
+      "scanned": 8,
+      "plaintext_marker": false,
+      "fixture_removed": true
+    },
+    "decryption": {
+      "exit": 37,
+      "scanned": 8,
+      "plaintext_marker": false,
+      "fixture_removed": true
+    },
+    "verified": {
+      "exit": 37,
+      "scanned": 8,
+      "plaintext_marker": false,
+      "fixture_removed": true
+    },
+    "committed": {
+      "exit": 37,
+      "scanned": 8,
+      "plaintext_marker": false,
+      "fixture_removed": true
+    }
+  }
+}

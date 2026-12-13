@@ -1,0 +1,7 @@
+{
+  "terminal_floor": 4294967295,
+  "wraparound_accepted": false,
+  "same_key_in_newer_signed_roster_accepted": true,
+  "distinct_domain_rejected_old_issuer": true,
+  "original_floor_preserved": true
+}

@@ -1,0 +1,49 @@
+{
+  "journal": {
+    "reused_key_denials": 30,
+    "equal_cutoff_repeated": true,
+    "old_epoch_denied": true,
+    "bad_issuer_denied": true,
+    "altered_enrollment_denied": true,
+    "stale_cutoff_denied": true,
+    "failed_storage_closed": true,
+    "rollback_closed": true,
+    "terminal_floor_preserved": true
+  },
+  "active_copy_with_valid_policy_and_keeper_released": true,
+  "replacement": {
+    "new_credentials": 15,
+    "new_links": 7,
+    "prior_approval_denied": true,
+    "prior_transport_denied": true,
+    "prior_permit_denied": true,
+    "new_delivery": true
+  },
+  "intent_denials": {
+    "copy_without_permit": "A.approve",
+    "expired": "A.approve",
+    "nonce": "A.approve",
+    "manifest": "A.approve",
+    "challenge": "A.approve",
+    "digest": "A.approve",
+    "hashes": "A.approve",
+    "pair": "A.approve",
+    "unselected": "3.approve",
+    "wrong_primary": "A.approve",
+    "deadline_edit": "A.approve"
+  },
+  "peer_denials": {
+    "A_omit": "B.receiver",
+    "A_counter": "B.receiver",
+    "B_omit": "1.witness",
+    "B_counter": "1.witness",
+    "1_omit": "B.release",
+    "1_counter": "B.release",
+    "2_omit": "B.release",
+    "2_counter": "B.release",
+    "3_omit": "B.release",
+    "3_counter": "B.release"
+  },
+  "cutoff_inside_callback_prevented_return": true,
+  "cutoff_after_both_grants_prevented_release": true
+}

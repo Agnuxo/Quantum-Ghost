@@ -1,0 +1,92 @@
+[
+  {
+    "pair": "12",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB"
+  },
+  {
+    "pair": "12",
+    "case": "absent_initial",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "12",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "123AB"
+  },
+  {
+    "pair": "12",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "12",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "13",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB"
+  },
+  {
+    "pair": "13",
+    "case": "absent_initial",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "13",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "123AB"
+  },
+  {
+    "pair": "13",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "13",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "23",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB"
+  },
+  {
+    "pair": "23",
+    "case": "absent_initial",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "23",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "123AB"
+  },
+  {
+    "pair": "23",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB"
+  },
+  {
+    "pair": "23",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "123AB"
+  }
+]

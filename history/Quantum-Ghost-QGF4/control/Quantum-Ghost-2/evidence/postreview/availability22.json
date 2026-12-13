@@ -1,0 +1,194 @@
+[
+  {
+    "pair": "12",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "12AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "absent_initial",
+    "delivered": true,
+    "journals": "12AB",
+    "initial_journals": "12AB",
+    "enrolled": "12AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "12AB",
+    "initial_journals": "123AB",
+    "enrolled": "12AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": [
+      "3"
+    ]
+  },
+  {
+    "pair": "12",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "12AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "1"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "1AB",
+    "initial_journals": "1AB",
+    "enrolled": "",
+    "prepared": false,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "13AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "absent_initial",
+    "delivered": true,
+    "journals": "13AB",
+    "initial_journals": "13AB",
+    "enrolled": "13AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "13AB",
+    "initial_journals": "123AB",
+    "enrolled": "13AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": [
+      "2"
+    ]
+  },
+  {
+    "pair": "13",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "13AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "1"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "1AB",
+    "initial_journals": "1AB",
+    "enrolled": "",
+    "prepared": false,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "23AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "absent_initial",
+    "delivered": true,
+    "journals": "23AB",
+    "initial_journals": "23AB",
+    "enrolled": "23AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "23AB",
+    "initial_journals": "123AB",
+    "enrolled": "23AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": [
+      "1"
+    ]
+  },
+  {
+    "pair": "23",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "23AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "2"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "2AB",
+    "initial_journals": "2AB",
+    "enrolled": "",
+    "prepared": false,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  }
+]

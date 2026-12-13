@@ -1,0 +1,63 @@
+{
+  "engine": "selected",
+  "rows": [
+    {
+      "pair": "12",
+      "live": "1",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "13",
+      "live": "1",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "23",
+      "live": "1",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "12",
+      "live": "2",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "13",
+      "live": "2",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "23",
+      "live": "2",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "12",
+      "live": "3",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "13",
+      "live": "3",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    },
+    {
+      "pair": "23",
+      "live": "3",
+      "denied_at": "enrollment",
+      "callbacks": 0
+    }
+  ],
+  "vector": {
+    "nonce": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "intent": "1a3a2038f51ad0931e9a48a98a3323498f0fc1cf31bf364c499ed4353b88609a"
+  }
+}

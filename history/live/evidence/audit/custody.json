@@ -1,0 +1,26 @@
+[
+  {
+    "size": 1,
+    "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+    "two_shares_recover_without_witness": true,
+    "three_shares_recover_together": true,
+    "possible_key_first_bytes_given_UV": 256,
+    "abort_before_grant": "both grant and take rejected"
+  },
+  {
+    "size": 1063,
+    "sha256": "b37192b26a6e4aad448d5476fe19423c8005792ad7cb22b273885ac24d96d12f",
+    "two_shares_recover_without_witness": true,
+    "three_shares_recover_together": true,
+    "possible_key_first_bytes_given_UV": 256,
+    "abort_before_grant": "both grant and take rejected"
+  },
+  {
+    "size": 16000,
+    "sha256": "96f0589ffd7a4c0c453d1b40b24befb6679d553dfa1149f145379ebf68776171",
+    "two_shares_recover_without_witness": true,
+    "three_shares_recover_together": true,
+    "possible_key_first_bytes_given_UV": 256,
+    "abort_before_grant": "both grant and take rejected"
+  }
+]

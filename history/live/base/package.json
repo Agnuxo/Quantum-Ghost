@@ -1,0 +1,25 @@
+{
+  "name": "quantum-ghost-protocol",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Francisco Angulo de Lafuente",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "0.8.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1"
+  },
+  "description": "QGP/1 experimental post-quantum wire protocol and independent references",
+  "exports": "./dist/qgp.mjs",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/lifecycle.mjs",
+    "vector": "node tests/make-vector.mjs",
+    "interop": "node tests/interop.mjs"
+  }
+}

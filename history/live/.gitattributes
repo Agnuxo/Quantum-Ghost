@@ -1,0 +1,6 @@
+* -text
+*.md diff
+*.py diff=python
+*.js diff
+*.mjs diff
+*.json diff

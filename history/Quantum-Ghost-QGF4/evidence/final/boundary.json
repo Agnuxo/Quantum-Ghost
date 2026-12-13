@@ -1,0 +1,20 @@
+[
+  {
+    "available": "12",
+    "databases": 7,
+    "participants": "AB12",
+    "keys": 8,
+    "epoch_exhaustion": "denied",
+    "wrong_owner": "denied",
+    "cross_connection_stop": "revoked"
+  },
+  {
+    "available": "123",
+    "databases": 8,
+    "participants": "AB12",
+    "keys": 8,
+    "epoch_exhaustion": "denied",
+    "wrong_owner": "denied",
+    "cross_connection_stop": "revoked"
+  }
+]

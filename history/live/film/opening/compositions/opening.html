@@ -1,0 +1,12 @@
+<template>
+<style>#opening{position:absolute;inset:0;background:#061021;overflow:hidden}#title{position:absolute;inset:0;width:1920px;height:1080px}#lens{position:absolute;left:890px;top:75px;width:900px;height:900px;clip-path:circle(47.8%)}</style>
+<div id="opening" data-composition-id="opening" data-width="1920" data-height="1080" data-start="0" data-duration="7.625">
+<img id="title" alt="Quantum Ghost Live by Francisco Angulo de Lafuente" src="assets/title.png" data-layout-allow-overlap>
+<img id="lens" alt="" src="assets/lens.png" data-layout-allow-overlap data-layout-allow-overflow>
+</div><script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#opening",{opacity:0},{opacity:1,duration:.64,ease:"sine.inOut"},0);
+tl.fromTo("#lens",{rotation:0},{rotation:48,duration:7.625,ease:"none"},0);
+tl.to("#opening",{opacity:0,duration:.38,ease:"sine.inOut"},7.245);
+window.__timelines=window.__timelines||{};window.__timelines["opening"]=tl;
+</script></template>

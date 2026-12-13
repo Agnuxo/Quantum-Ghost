@@ -1,0 +1,38 @@
+{
+  "experiment": "EX",
+  "ideal_cuts": 6400,
+  "ideal_margin": 0.37499999999999956,
+  "isolated_success": 0.625,
+  "live_classical": 1.0,
+  "maximum_proper_subset_distance": 0,
+  "optimal_classical_A_functions": 896,
+  "raw_sha256": "c6875d15198e851a96ec236132f21d88a821dd065569ca015eab90c40f758ba4",
+  "scores": {
+    "ideal": {
+      "arrival": 1.0,
+      "conditional": 1.0,
+      "direct_given_inputs": 1.0,
+      "per_attempt": 0.9999999999999996
+    },
+    "loss_only": {
+      "arrival": 0.7837433594376961,
+      "conditional": 1.0,
+      "direct_given_inputs": 1.0,
+      "per_attempt": 0.7837433594376956
+    },
+    "mild": {
+      "arrival": 0.9227446944279201,
+      "conditional": 0.9513723393758281,
+      "direct_given_inputs": 0.9851495,
+      "per_attempt": 0.8778737785845233
+    },
+    "stress": {
+      "arrival": 0.6095689385410816,
+      "conditional": 0.7714952109954298,
+      "direct_given_inputs": 0.942368,
+      "per_attempt": 0.47027951685601127
+    }
+  },
+  "terminal_direct_distance": 0,
+  "verdict": "SUPPORTED WITHIN MODEL"
+}

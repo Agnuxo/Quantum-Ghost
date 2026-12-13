@@ -1,0 +1,59 @@
+(* Francisco Angulo de Lafuente. MIT.
+   QGL2 signed release core for one selected pair. No transport reduction.
+   The public channel can intercept, inject, replay and combine messages.
+   Grants are represented by ideal signatures. The retained fragment is sealed
+   under an honest witness key. Fresh scope abstracts the authenticated setup. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun seal(bitstring,bitstring,bitstring):bitstring.
+reduc forall x:bitstring,c:bitstring,a:bitstring; unseal(seal(x,c,a),c,a)=x.
+fun hash(bitstring):bitstring.
+free a,b,w1,w2:bitstring.
+event votedA(bitstring).
+event votedB(bitstring).
+event voted1(bitstring).
+event voted2(bitstring).
+event released(bitstring).
+event wrapped(bitstring).
+query x:bitstring; inj-event(released(x)) ==> inj-event(votedA(x)).
+query x:bitstring; inj-event(released(x)) ==> inj-event(votedB(x)).
+query x:bitstring; inj-event(released(x)) ==> inj-event(voted1(x)).
+query x:bitstring; inj-event(released(x)) ==> inj-event(voted2(x)).
+query c:bitstring; event(wrapped(c)) && attacker(c).
+query x:bitstring; event(released(x)).
+process
+ new ka:sk; new kb:sk; new k1:sk; new k2:sk;
+ out(net,(pub(ka),pub(kb),pub(k1),pub(k2)));
+ !(
+  new selectedPair:bitstring; new tx:bitstring; new digest:bitstring; new q:bitstring;
+  new c1:bitstring; new c2:bitstring;
+  new s1:bitstring; new s2:bitstring;
+  let scope=hash((tx,digest,q)) in
+  let e1=seal(s1,c1,(scope,w1)) in
+  let e2=seal(s2,c2,(scope,w2)) in
+  let z=hash((scope,hash(e1),hash(e2),selectedPair)) in
+  event wrapped(c1); event wrapped(c2);
+  out(net,(tx,digest,q,e1,e2,z,selectedPair));
+  (
+   (in(net,=a);event votedA(z);out(net,sign((a,z),ka))) |
+   (in(net,=b);event votedB(z);out(net,sign((b,z),kb))) |
+   (in(net,(va:bitstring,vb:bitstring,cipher:bitstring));
+    if verify(va,pub(ka))=(a,z) then
+    if verify(vb,pub(kb))=(b,z) then
+    if unseal(cipher,c1,(scope,w1))=s1 then
+    event voted1(z);out(net,sign((w1,z),k1))) |
+   (in(net,(va2:bitstring,vb2:bitstring,cipher2:bitstring));
+    if verify(va2,pub(ka))=(a,z) then
+    if verify(vb2,pub(kb))=(b,z) then
+    if unseal(cipher2,c2,(scope,w2))=s2 then
+    event voted2(z);out(net,sign((w2,z),k2))) |
+   (in(net,(g1:bitstring,g2:bitstring));
+    if verify(g1,pub(k1))=(w1,z) then
+    if verify(g2,pub(k2))=(w2,z) then
+    event released(z))
+  )
+ )

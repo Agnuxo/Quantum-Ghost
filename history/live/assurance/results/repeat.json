@@ -1,0 +1,1297 @@
+{
+  "platform": "Windows",
+  "python": "3.13.7",
+  "summary": {
+    "n": 40,
+    "median_ms": 189.32585,
+    "p95_ms": 301.3392,
+    "maximum_ms": 315.8563
+  },
+  "trials": [
+    {
+      "epoch": 1,
+      "signature_ms": 0.3838,
+      "all_confirmed_ms": 188.9527,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 188.6588,
+        "B": 188.7816,
+        "1": 188.7348,
+        "2": 188.4145,
+        "3": 188.6048
+      },
+      "received_ms": {
+        "A": 0.5448,
+        "B": 0.615,
+        "1": 0.575,
+        "2": 0.5805,
+        "3": 0.5879
+      },
+      "blocked_ms": {
+        "A": 188.6954,
+        "B": 188.8197,
+        "1": 188.7699,
+        "2": 188.4489,
+        "3": 188.6506
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 3,
+      "signature_ms": 0.5508,
+      "all_confirmed_ms": 150.8535,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 150.6077,
+        "B": 150.3137,
+        "1": 150.4306,
+        "2": 150.5291,
+        "3": 150.5536
+      },
+      "received_ms": {
+        "A": 0.7688,
+        "B": 0.6571,
+        "1": 0.681,
+        "2": 0.7999,
+        "3": 0.7973
+      },
+      "blocked_ms": {
+        "A": 150.6379,
+        "B": 150.3492,
+        "1": 150.4607,
+        "2": 150.5628,
+        "3": 150.5827
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 5,
+      "signature_ms": 0.5586,
+      "all_confirmed_ms": 182.4461,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 171.7504,
+        "B": 171.5746,
+        "1": 171.8389,
+        "2": 182.2779,
+        "3": 171.813
+      },
+      "received_ms": {
+        "A": 0.6938,
+        "B": 0.6926,
+        "1": 0.7943,
+        "2": 0.7351,
+        "3": 0.7413
+      },
+      "blocked_ms": {
+        "A": 171.7813,
+        "B": 171.6061,
+        "1": 171.8701,
+        "2": 182.305,
+        "3": 171.8465
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 7,
+      "signature_ms": 0.3802,
+      "all_confirmed_ms": 181.4613,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 173.7149,
+        "B": 181.2648,
+        "1": 181.3031,
+        "2": 173.6774,
+        "3": 181.3429
+      },
+      "received_ms": {
+        "A": 0.5399,
+        "B": 0.5926,
+        "1": 0.6298,
+        "2": 0.5496,
+        "3": 0.6165
+      },
+      "blocked_ms": {
+        "A": 173.7447,
+        "B": 181.2944,
+        "1": 181.3286,
+        "2": 173.7083,
+        "3": 181.3687
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 9,
+      "signature_ms": 0.4286,
+      "all_confirmed_ms": 163.7603,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 115.7004,
+        "B": 147.9329,
+        "1": 163.5736,
+        "2": 147.9801,
+        "3": 163.6151
+      },
+      "received_ms": {
+        "A": 0.5452,
+        "B": 0.566,
+        "1": 0.5729,
+        "2": 0.5969,
+        "3": 0.6025
+      },
+      "blocked_ms": {
+        "A": 115.7331,
+        "B": 147.9671,
+        "1": 163.6038,
+        "2": 148.0106,
+        "3": 163.6419
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 11,
+      "signature_ms": 0.2002,
+      "all_confirmed_ms": 190.4755,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 190.2524,
+        "B": 180.8618,
+        "1": 181.1446,
+        "2": 181.0681,
+        "3": 181.1056
+      },
+      "received_ms": {
+        "A": 0.3677,
+        "B": 0.3287,
+        "1": 0.343,
+        "2": 0.3636,
+        "3": 0.3732
+      },
+      "blocked_ms": {
+        "A": 190.2869,
+        "B": 180.8931,
+        "1": 181.1715,
+        "2": 181.0994,
+        "3": 181.1319
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 13,
+      "signature_ms": 0.1987,
+      "all_confirmed_ms": 164.8349,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 156.2786,
+        "B": 156.4575,
+        "1": 132.3025,
+        "2": 156.5074,
+        "3": 164.6196
+      },
+      "received_ms": {
+        "A": 0.3063,
+        "B": 0.3245,
+        "1": 0.3453,
+        "2": 0.439,
+        "3": 0.4696
+      },
+      "blocked_ms": {
+        "A": 156.3123,
+        "B": 156.4869,
+        "1": 132.3349,
+        "2": 156.5443,
+        "3": 164.649
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 15,
+      "signature_ms": 0.6168,
+      "all_confirmed_ms": 230.6528,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 224.5473,
+        "B": 224.5824,
+        "1": 230.4755,
+        "2": 230.5079,
+        "3": 230.5352
+      },
+      "received_ms": {
+        "A": 0.8044,
+        "B": 0.8122,
+        "1": 0.8086,
+        "2": 0.8554,
+        "3": 0.86
+      },
+      "blocked_ms": {
+        "A": 224.574,
+        "B": 224.609,
+        "1": 230.5073,
+        "2": 230.5317,
+        "3": 230.5652
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 17,
+      "signature_ms": 0.4641,
+      "all_confirmed_ms": 198.1344,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 197.9328,
+        "B": 96.999,
+        "1": 139.5591,
+        "2": 139.7241,
+        "3": 197.8951
+      },
+      "received_ms": {
+        "A": 0.5868,
+        "B": 0.5978,
+        "1": 0.6186,
+        "2": 0.6323,
+        "3": 0.6281
+      },
+      "blocked_ms": {
+        "A": 197.9589,
+        "B": 97.0289,
+        "1": 139.5866,
+        "2": 139.7517,
+        "3": 197.921
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 19,
+      "signature_ms": 0.2221,
+      "all_confirmed_ms": 273.2708,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 273.0231,
+        "B": 173.5512,
+        "1": 273.1441,
+        "2": 273.1694,
+        "3": 273.1018
+      },
+      "received_ms": {
+        "A": 0.3202,
+        "B": 0.3407,
+        "1": 0.3608,
+        "2": 0.3657,
+        "3": 0.3915
+      },
+      "blocked_ms": {
+        "A": 273.0547,
+        "B": 173.5788,
+        "1": 273.1755,
+        "2": 273.1989,
+        "3": 273.1389
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 21,
+      "signature_ms": 1.6818,
+      "all_confirmed_ms": 162.8121,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 153.1471,
+        "B": 117.5812,
+        "1": 153.2752,
+        "2": 162.6465,
+        "3": 162.6834
+      },
+      "received_ms": {
+        "A": 1.831,
+        "B": 1.8434,
+        "1": 1.8862,
+        "2": 1.9154,
+        "3": 1.888
+      },
+      "blocked_ms": {
+        "A": 153.178,
+        "B": 117.6214,
+        "1": 153.3087,
+        "2": 162.6754,
+        "3": 162.7101
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 23,
+      "signature_ms": 0.4582,
+      "all_confirmed_ms": 173.5376,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 173.3031,
+        "B": 162.6843,
+        "1": 173.203,
+        "2": 173.4245,
+        "3": 173.3607
+      },
+      "received_ms": {
+        "A": 0.5855,
+        "B": 0.5875,
+        "1": 0.6079,
+        "2": 0.6326,
+        "3": 0.6495
+      },
+      "blocked_ms": {
+        "A": 173.3332,
+        "B": 162.7213,
+        "1": 173.2373,
+        "2": 173.4506,
+        "3": 173.3865
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 25,
+      "signature_ms": 0.6134,
+      "all_confirmed_ms": 139.9164,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 131.517,
+        "B": 131.3395,
+        "1": 131.5882,
+        "2": 131.6826,
+        "3": 139.7878
+      },
+      "received_ms": {
+        "A": 0.7356,
+        "B": 0.7485,
+        "1": 0.8423,
+        "2": 0.8768,
+        "3": 0.8735
+      },
+      "blocked_ms": {
+        "A": 131.5552,
+        "B": 131.3737,
+        "1": 131.6125,
+        "2": 131.7069,
+        "3": 139.8112
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 27,
+      "signature_ms": 0.6087,
+      "all_confirmed_ms": 178.056,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 177.6417,
+        "B": 177.7429,
+        "1": 169.4158,
+        "2": 177.8898,
+        "3": 177.863
+      },
+      "received_ms": {
+        "A": 0.7211,
+        "B": 0.7248,
+        "1": 0.7402,
+        "2": 0.7636,
+        "3": 0.7874
+      },
+      "blocked_ms": {
+        "A": 177.6709,
+        "B": 177.7719,
+        "1": 169.4503,
+        "2": 177.9164,
+        "3": 177.8965
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 29,
+      "signature_ms": 0.2592,
+      "all_confirmed_ms": 155.9397,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 111.5014,
+        "B": 155.7242,
+        "1": 111.5885,
+        "2": 155.762,
+        "3": 155.6683
+      },
+      "received_ms": {
+        "A": 0.3498,
+        "B": 0.47,
+        "1": 0.3975,
+        "2": 0.5029,
+        "3": 0.5133
+      },
+      "blocked_ms": {
+        "A": 111.5378,
+        "B": 155.7555,
+        "1": 111.6201,
+        "2": 155.7898,
+        "3": 155.7
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 31,
+      "signature_ms": 0.254,
+      "all_confirmed_ms": 315.8563,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 291.7207,
+        "B": 315.6427,
+        "1": 315.6955,
+        "2": 315.5961,
+        "3": 315.4452
+      },
+      "received_ms": {
+        "A": 0.3844,
+        "B": 0.4713,
+        "1": 0.5018,
+        "2": 0.503,
+        "3": 0.5243
+      },
+      "blocked_ms": {
+        "A": 291.7556,
+        "B": 315.6707,
+        "1": 315.7264,
+        "2": 315.6334,
+        "3": 315.4788
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 33,
+      "signature_ms": 0.2102,
+      "all_confirmed_ms": 121.3487,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 121.12,
+        "B": 82.4463,
+        "1": 83.6332,
+        "2": 121.1702,
+        "3": 121.0317
+      },
+      "received_ms": {
+        "A": 0.3898,
+        "B": 0.3466,
+        "1": 0.3666,
+        "2": 0.3823,
+        "3": 0.3954
+      },
+      "blocked_ms": {
+        "A": 121.1539,
+        "B": 82.4807,
+        "1": 83.6596,
+        "2": 121.1963,
+        "3": 121.06
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 35,
+      "signature_ms": 0.195,
+      "all_confirmed_ms": 214.2712,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 214.011,
+        "B": 195.3091,
+        "1": 213.8484,
+        "2": 214.1554,
+        "3": 214.0998
+      },
+      "received_ms": {
+        "A": 0.3107,
+        "B": 0.307,
+        "1": 0.4029,
+        "2": 0.3663,
+        "3": 0.3845
+      },
+      "blocked_ms": {
+        "A": 214.0421,
+        "B": 195.3506,
+        "1": 213.8838,
+        "2": 214.183,
+        "3": 214.1299
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 37,
+      "signature_ms": 0.4262,
+      "all_confirmed_ms": 149.2311,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 149.025,
+        "B": 88.761,
+        "1": 139.7665,
+        "2": 148.9492,
+        "3": 139.7988
+      },
+      "received_ms": {
+        "A": 0.5497,
+        "B": 0.5588,
+        "1": 0.6329,
+        "2": 0.6776,
+        "3": 0.6758
+      },
+      "blocked_ms": {
+        "A": 149.0532,
+        "B": 88.797,
+        "1": 139.8024,
+        "2": 148.975,
+        "3": 139.83
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 39,
+      "signature_ms": 0.1956,
+      "all_confirmed_ms": 165.3688,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 120.2406,
+        "B": 157.3543,
+        "1": 157.1222,
+        "2": 157.2783,
+        "3": 165.1436
+      },
+      "received_ms": {
+        "A": 0.3123,
+        "B": 0.3353,
+        "1": 0.3949,
+        "2": 0.4355,
+        "3": 0.473
+      },
+      "blocked_ms": {
+        "A": 120.2739,
+        "B": 157.3915,
+        "1": 157.1532,
+        "2": 157.3056,
+        "3": 165.1688
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 41,
+      "signature_ms": 0.879,
+      "all_confirmed_ms": 157.4716,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 140.9443,
+        "B": 140.4999,
+        "1": 140.9947,
+        "2": 157.2863,
+        "3": 157.2409
+      },
+      "received_ms": {
+        "A": 1.0172,
+        "B": 1.024,
+        "1": 1.0481,
+        "2": 1.0656,
+        "3": 1.0637
+      },
+      "blocked_ms": {
+        "A": 140.9696,
+        "B": 140.5321,
+        "1": 141.0224,
+        "2": 157.3154,
+        "3": 157.2757
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 43,
+      "signature_ms": 0.541,
+      "all_confirmed_ms": 163.3441,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 163.1294,
+        "B": 145.9479,
+        "1": 145.8068,
+        "2": 163.1904,
+        "3": 163.2158
+      },
+      "received_ms": {
+        "A": 0.6691,
+        "B": 0.66,
+        "1": 0.6732,
+        "2": 0.7823,
+        "3": 0.7146
+      },
+      "blocked_ms": {
+        "A": 163.158,
+        "B": 145.9762,
+        "1": 145.8416,
+        "2": 163.2271,
+        "3": 163.2445
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 45,
+      "signature_ms": 0.3453,
+      "all_confirmed_ms": 166.1951,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 157.557,
+        "B": 157.5836,
+        "1": 165.9809,
+        "2": 165.9365,
+        "3": 165.8982
+      },
+      "received_ms": {
+        "A": 0.4544,
+        "B": 0.5404,
+        "1": 0.5865,
+        "2": 0.5866,
+        "3": 0.5308
+      },
+      "blocked_ms": {
+        "A": 157.5919,
+        "B": 157.6138,
+        "1": 166.0119,
+        "2": 165.9625,
+        "3": 165.9354
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 47,
+      "signature_ms": 0.2498,
+      "all_confirmed_ms": 224.3272,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 157.8264,
+        "B": 224.093,
+        "1": 157.9708,
+        "2": 157.8976,
+        "3": 224.1427
+      },
+      "received_ms": {
+        "A": 0.3872,
+        "B": 0.404,
+        "1": 0.4166,
+        "2": 0.4165,
+        "3": 0.4563
+      },
+      "blocked_ms": {
+        "A": 157.868,
+        "B": 224.1308,
+        "1": 157.9972,
+        "2": 157.9243,
+        "3": 224.1738
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 49,
+      "signature_ms": 1.4331,
+      "all_confirmed_ms": 199.8291,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 173.8642,
+        "B": 199.6018,
+        "1": 199.5259,
+        "2": 199.3468,
+        "3": 199.5639
+      },
+      "received_ms": {
+        "A": 1.6116,
+        "B": 1.6643,
+        "1": 1.6884,
+        "2": 1.7174,
+        "3": 1.7412
+      },
+      "blocked_ms": {
+        "A": 173.8927,
+        "B": 199.6295,
+        "1": 199.5605,
+        "2": 199.3724,
+        "3": 199.5922
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 51,
+      "signature_ms": 0.2291,
+      "all_confirmed_ms": 191.2542,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 175.5343,
+        "B": 191.0387,
+        "1": 176.138,
+        "2": 176.1919,
+        "3": 176.2207
+      },
+      "received_ms": {
+        "A": 0.3463,
+        "B": 0.4454,
+        "1": 0.4984,
+        "2": 0.5318,
+        "3": 0.4953
+      },
+      "blocked_ms": {
+        "A": 175.57,
+        "B": 191.0708,
+        "1": 176.1644,
+        "2": 176.2242,
+        "3": 176.2468
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 53,
+      "signature_ms": 0.2318,
+      "all_confirmed_ms": 231.6877,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 178.2057,
+        "B": 231.4741,
+        "1": 178.1609,
+        "2": 231.5542,
+        "3": 231.5167
+      },
+      "received_ms": {
+        "A": 0.3613,
+        "B": 0.4571,
+        "1": 0.3895,
+        "2": 0.4776,
+        "3": 0.508
+      },
+      "blocked_ms": {
+        "A": 178.2355,
+        "B": 231.503,
+        "1": 178.1895,
+        "2": 231.5799,
+        "3": 231.5421
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 55,
+      "signature_ms": 2.0382,
+      "all_confirmed_ms": 216.3177,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 215.9562,
+        "B": 193.0922,
+        "1": 216.1189,
+        "2": 216.2008,
+        "3": 216.1562
+      },
+      "received_ms": {
+        "A": 2.2052,
+        "B": 2.1776,
+        "1": 2.1935,
+        "2": 2.2057,
+        "3": 2.2105
+      },
+      "blocked_ms": {
+        "A": 215.9908,
+        "B": 193.126,
+        "1": 216.1508,
+        "2": 216.2248,
+        "3": 216.1869
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 57,
+      "signature_ms": 0.2436,
+      "all_confirmed_ms": 162.0278,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 144.4121,
+        "B": 144.3275,
+        "1": 161.8065,
+        "2": 161.6961,
+        "3": 161.7333
+      },
+      "received_ms": {
+        "A": 0.3356,
+        "B": 0.3442,
+        "1": 0.3501,
+        "2": 0.3698,
+        "3": 0.3793
+      },
+      "blocked_ms": {
+        "A": 144.4414,
+        "B": 144.361,
+        "1": 161.8367,
+        "2": 161.7317,
+        "3": 161.7707
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 59,
+      "signature_ms": 0.298,
+      "all_confirmed_ms": 231.6568,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 198.5677,
+        "B": 223.2211,
+        "1": 223.457,
+        "2": 223.3887,
+        "3": 231.5008
+      },
+      "received_ms": {
+        "A": 0.4051,
+        "B": 0.4146,
+        "1": 0.4376,
+        "2": 0.4404,
+        "3": 0.4624
+      },
+      "blocked_ms": {
+        "A": 198.6,
+        "B": 223.255,
+        "1": 223.4885,
+        "2": 223.4179,
+        "3": 231.5296
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 61,
+      "signature_ms": 0.3908,
+      "all_confirmed_ms": 173.0845,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 172.8169,
+        "B": 172.7264,
+        "1": 164.2739,
+        "2": 172.59,
+        "3": 172.9036
+      },
+      "received_ms": {
+        "A": 0.4989,
+        "B": 0.5869,
+        "1": 0.5104,
+        "2": 0.6237,
+        "3": 0.6509
+      },
+      "blocked_ms": {
+        "A": 172.8445,
+        "B": 172.7564,
+        "1": 164.3089,
+        "2": 172.6241,
+        "3": 172.9342
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 63,
+      "signature_ms": 0.2014,
+      "all_confirmed_ms": 290.0603,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 257.4169,
+        "B": 281.8751,
+        "1": 281.6393,
+        "2": 281.8101,
+        "3": 289.9136
+      },
+      "received_ms": {
+        "A": 0.3395,
+        "B": 0.4203,
+        "1": 0.384,
+        "2": 0.4387,
+        "3": 0.4695
+      },
+      "blocked_ms": {
+        "A": 257.4482,
+        "B": 281.911,
+        "1": 281.6745,
+        "2": 281.8399,
+        "3": 289.9393
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 65,
+      "signature_ms": 0.9571,
+      "all_confirmed_ms": 301.3392,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 210.6668,
+        "B": 293.8372,
+        "1": 293.8776,
+        "2": 301.1795,
+        "3": 301.154
+      },
+      "received_ms": {
+        "A": 1.0699,
+        "B": 1.086,
+        "1": 1.0963,
+        "2": 1.1158,
+        "3": 1.2054
+      },
+      "blocked_ms": {
+        "A": 210.6938,
+        "B": 293.8626,
+        "1": 293.9031,
+        "2": 301.2044,
+        "3": 301.1796
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 67,
+      "signature_ms": 0.2978,
+      "all_confirmed_ms": 262.8604,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 233.7938,
+        "B": 262.6228,
+        "1": 262.5279,
+        "2": 262.7303,
+        "3": 262.6918
+      },
+      "received_ms": {
+        "A": 0.3895,
+        "B": 0.4139,
+        "1": 0.4257,
+        "2": 0.4367,
+        "3": 0.4509
+      },
+      "blocked_ms": {
+        "A": 233.9212,
+        "B": 262.6529,
+        "1": 262.5631,
+        "2": 262.7613,
+        "3": 262.7163
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 69,
+      "signature_ms": 0.4474,
+      "all_confirmed_ms": 291.2731,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 245.1801,
+        "B": 282.684,
+        "1": 291.1025,
+        "2": 291.0702,
+        "3": 291.018
+      },
+      "received_ms": {
+        "A": 0.5642,
+        "B": 0.582,
+        "1": 0.6572,
+        "2": 0.6809,
+        "3": 0.6193
+      },
+      "blocked_ms": {
+        "A": 245.2116,
+        "B": 282.7185,
+        "1": 291.1283,
+        "2": 291.0973,
+        "3": 291.0489
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 71,
+      "signature_ms": 0.3688,
+      "all_confirmed_ms": 141.8535,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 122.4755,
+        "B": 122.7583,
+        "1": 122.6891,
+        "2": 141.6908,
+        "3": 122.8708
+      },
+      "received_ms": {
+        "A": 0.5132,
+        "B": 0.5252,
+        "1": 0.5536,
+        "2": 0.5881,
+        "3": 0.5987
+      },
+      "blocked_ms": {
+        "A": 122.5114,
+        "B": 122.7823,
+        "1": 122.7169,
+        "2": 141.7181,
+        "3": 122.8997
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 73,
+      "signature_ms": 0.4051,
+      "all_confirmed_ms": 309.5535,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 271.8255,
+        "B": 309.2951,
+        "1": 309.4008,
+        "2": 309.0922,
+        "3": 309.2777
+      },
+      "received_ms": {
+        "A": 0.5251,
+        "B": 0.5774,
+        "1": 0.562,
+        "2": 0.5627,
+        "3": 0.5948
+      },
+      "blocked_ms": {
+        "A": 271.8609,
+        "B": 309.3243,
+        "1": 309.4287,
+        "2": 309.1269,
+        "3": 309.3075
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 75,
+      "signature_ms": 0.7561,
+      "all_confirmed_ms": 296.6608,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 282.4336,
+        "B": 201.6709,
+        "1": 282.4001,
+        "2": 282.2099,
+        "3": 296.4994
+      },
+      "received_ms": {
+        "A": 0.9151,
+        "B": 0.9573,
+        "1": 0.9822,
+        "2": 1.0028,
+        "3": 1.0271
+      },
+      "blocked_ms": {
+        "A": 282.4611,
+        "B": 201.7157,
+        "1": 282.4263,
+        "2": 282.2405,
+        "3": 296.5293
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 77,
+      "signature_ms": 0.3006,
+      "all_confirmed_ms": 189.699,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 189.4782,
+        "B": 182.0148,
+        "1": 181.9656,
+        "2": 88.5147,
+        "3": 189.5292
+      },
+      "received_ms": {
+        "A": 0.4257,
+        "B": 0.4386,
+        "1": 0.4474,
+        "2": 0.4569,
+        "3": 0.472
+      },
+      "blocked_ms": {
+        "A": 189.506,
+        "B": 182.046,
+        "1": 181.9997,
+        "2": 88.557,
+        "3": 189.5557
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    },
+    {
+      "epoch": 79,
+      "signature_ms": 0.6141,
+      "all_confirmed_ms": 214.3829,
+      "probe_start_ms": null,
+      "probe_answered_ms": null,
+      "committed_ms": {
+        "A": 214.1496,
+        "B": 205.8262,
+        "1": 214.1023,
+        "2": 205.8618,
+        "3": 214.179
+      },
+      "received_ms": {
+        "A": 0.7932,
+        "B": 0.7369,
+        "1": 0.7543,
+        "2": 0.7652,
+        "3": 0.8381
+      },
+      "blocked_ms": {
+        "A": 214.179,
+        "B": 205.8599,
+        "1": 214.1351,
+        "2": 205.8927,
+        "3": 214.2097
+      },
+      "pending_calls_refused": 5,
+      "reopening_checks": 5,
+      "late_acceptance_tested": false
+    }
+  ],
+  "delayed": {
+    "epoch": 81,
+    "signature_ms": 0.2824,
+    "all_confirmed_ms": 314.5373,
+    "probe_start_ms": 101.155,
+    "probe_answered_ms": 101.7836,
+    "committed_ms": {
+      "A": 283.2382,
+      "B": 261.2493,
+      "1": 283.2776,
+      "2": 283.1693,
+      "3": 314.3759
+    },
+    "received_ms": {
+      "A": 0.4074,
+      "B": 0.4102,
+      "1": 0.4747,
+      "2": 0.4667,
+      "3": 102.0031
+    },
+    "blocked_ms": {
+      "A": 283.274,
+      "B": 261.2848,
+      "1": 283.3045,
+      "2": 283.2016,
+      "3": 314.4045
+    },
+    "pending_calls_refused": 5,
+    "reopening_checks": 5,
+    "late_acceptance_tested": true
+  },
+  "controls": {
+    "active_copy_signature_accepted": true,
+    "old_copy_after_rekey_accepted": false,
+    "forged_notice_denied": true,
+    "modified_cutoff_denied": true,
+    "modified_pins_denied": true,
+    "stale_notice_denied": true,
+    "skipped_epoch_barred": true,
+    "equal_epoch_barred": true,
+    "clock_rollback_denied": true,
+    "steady_expiry_denied": true,
+    "different_authority_denied": true,
+    "undelivered_notice_denied_after_real_expiry": true
+  }
+}

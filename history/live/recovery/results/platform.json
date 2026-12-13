@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "windows_provider": {
+    "provider": "Microsoft Platform Crypto Provider",
+    "open": "0x80090030",
+    "enumeration": "unknown",
+    "signatures": [],
+    "key_operations_performed": false,
+    "hardware_custody_tested": false
+  },
+  "remote_kernel": "Linux x86_64",
+  "debian_version": "13.8",
+  "tpm0": "absent",
+  "tpmrm0": "absent",
+  "sys_tpm0": "absent",
+  "remote_binary_sha256": "0fac08445f6aedd3beeb3076af47508d9aa585d9085b4895d46cd6dbdbf431ba",
+  "go": "go version go1.27.5 windows/amd64",
+  "node": "v22.18.0",
+  "playwright": "1.62.1",
+  "proverif": "2.05",
+  "python": "3.13.7",
+  "cryptography": "51.0.1",
+  "shared_administration": true
+}

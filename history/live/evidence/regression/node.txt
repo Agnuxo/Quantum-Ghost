@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: duplicate calls cannot deliver a second grant
+ok 1 - duplicate calls cannot deliver a second grant
+  ---
+  duration_ms: 111.3268
+  type: 'test'
+  ...
+# Subtest: grant blocked when time reaches deadline
+ok 2 - grant blocked when time reaches deadline
+  ---
+  duration_ms: 41.086
+  type: 'test'
+  ...
+# Subtest: changed local time and early release reject
+ok 3 - changed local time and early release reject
+  ---
+  duration_ms: 29.6011
+  type: 'test'
+  ...
+# Subtest: stale approvals fail for all roles
+ok 4 - stale approvals fail for all roles
+  ---
+  duration_ms: 75.3537
+  type: 'test'
+  ...
+# Subtest: denial destroys the pending grant
+ok 5 - denial destroys the pending grant
+  ---
+  duration_ms: 22.4601
+  type: 'test'
+  ...
+# Subtest: mutating a received buffer after the call cannot alter an in-flight packet
+ok 6 - mutating a received buffer after the call cannot alter an in-flight packet
+  ---
+  duration_ms: 27.5552
+  type: 'test'
+  ...
+# Subtest: incoming grant with the wrong tag terminates delivery
+ok 7 - incoming grant with the wrong tag terminates delivery
+  ---
+  duration_ms: 23.9067
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 418.9866

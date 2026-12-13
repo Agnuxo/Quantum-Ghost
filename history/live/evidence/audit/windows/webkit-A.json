@@ -1,0 +1,1357 @@
+{
+  "engine": "webkit",
+  "version": "26.5",
+  "jsRole": "A",
+  "runs": [
+    {
+      "mode": "clean",
+      "size": 1,
+      "wireBytes": 29680,
+      "hostInfo": {
+        "system": "Windows",
+        "python": "3.13.7",
+        "cryptography": "51.0.1"
+      },
+      "recovery": {
+        "length": 1,
+        "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+        "state": "done"
+      },
+      "tickets": [
+        "8e56d38078a25074f77e80c3503e35aae77cc266b233cafc824d3d364ed44a94",
+        "c2951554d9fc0f3a553bdfb2b7929c6cc51f4edb09270ee98d89932f0a934562",
+        "ac5e9d491a4bee8199fe40330e6a1661609711190204044767de7b9aee9b9dd0"
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "policy",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "policy",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "take",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "take",
+          "role": "B",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "clean",
+      "size": 1063,
+      "wireBytes": 30742,
+      "hostInfo": {
+        "system": "Windows",
+        "python": "3.13.7",
+        "cryptography": "51.0.1"
+      },
+      "recovery": {
+        "length": 1063,
+        "sha256": "b37192b26a6e4aad448d5476fe19423c8005792ad7cb22b273885ac24d96d12f",
+        "state": "done"
+      },
+      "tickets": [
+        "20fd1d410189a82151f2b6a0d380f56c0d97163eb2fad5b4637d795733762a78",
+        "83a87ea29d9b06e9372dfc6bc7c2385967875317ac21e35f06bb549dbe5bfa77",
+        "bf333869215607a242b6c719d2c18dc05e1b55d43e2add9ec9bfd8f6093d9d5a"
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "policy",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "policy",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "take",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "take",
+          "role": "B",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "clean",
+      "size": 16000,
+      "wireBytes": 45679,
+      "hostInfo": {
+        "system": "Windows",
+        "python": "3.13.7",
+        "cryptography": "51.0.1"
+      },
+      "recovery": {
+        "length": 16000,
+        "sha256": "96f0589ffd7a4c0c453d1b40b24befb6679d553dfa1149f145379ebf68776171",
+        "state": "done"
+      },
+      "tickets": [
+        "6af05b68c8d8e329d5e7a3b3ac11b72fa1abbe5dd3880ada75ad8925adfd8141",
+        "cbb5c7e75cf8a4166b2ea618a9c48a3594d314ae926d1e2f5c6353fd05cf3cff",
+        "1596285ae7e6565494991cc3e39cf60656b8fb988f950c00fd0ed4fe0b8223a7"
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "policy",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "policy",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "status",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "take",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 11,
+          "op": "take",
+          "role": "B",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "denyA",
+      "blocked": true,
+      "role": "A",
+      "expected": [
+        6,
+        "send",
+        "A",
+        5
+      ],
+      "observed": [
+        6,
+        "send",
+        "A",
+        5
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": false
+        },
+        {
+          "at": 6,
+          "op": "take",
+          "role": "A",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "denyB",
+      "blocked": true,
+      "role": "B",
+      "expected": [
+        8,
+        "send",
+        "B",
+        7
+      ],
+      "observed": [
+        8,
+        "send",
+        "B",
+        7
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": false
+        },
+        {
+          "at": 8,
+          "op": "take",
+          "role": "B",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "denyW",
+      "blocked": true,
+      "role": "W",
+      "expected": [
+        9,
+        "send",
+        "W",
+        8
+      ],
+      "observed": [
+        9,
+        "send",
+        "W",
+        8
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "policy",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "send",
+          "role": "W",
+          "ok": false
+        },
+        {
+          "at": 9,
+          "op": "take",
+          "role": "W",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "staleW",
+      "blocked": true,
+      "role": "W",
+      "expected": [
+        9,
+        "policy",
+        "W",
+        8
+      ],
+      "observed": [
+        9,
+        "policy",
+        "W",
+        8
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "policy",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "policy",
+          "role": "W",
+          "ok": false
+        },
+        {
+          "at": 9,
+          "op": "take",
+          "role": "W",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "tamper",
+      "blocked": true,
+      "role": "B",
+      "expected": [
+        10,
+        "receive",
+        "B",
+        9
+      ],
+      "observed": [
+        10,
+        "receive",
+        "B",
+        9
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "policy",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 6,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 7,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "policy",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 8,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "policy",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 9,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 10,
+          "op": "receive",
+          "role": "B",
+          "ok": false
+        },
+        {
+          "at": 10,
+          "op": "take",
+          "role": "B",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "mode": "replay",
+      "blocked": true,
+      "role": "B",
+      "expected": [
+        5,
+        "receive",
+        "B",
+        5
+      ],
+      "observed": [
+        5,
+        "receive",
+        "B",
+        5
+      ],
+      "events": [
+        {
+          "at": 1,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 1,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "send",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 2,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "send",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 3,
+          "op": "receive",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 4,
+          "op": "receive",
+          "role": "A",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "send",
+          "role": "W",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": true
+        },
+        {
+          "at": 5,
+          "op": "receive",
+          "role": "B",
+          "ok": false
+        },
+        {
+          "at": 5,
+          "op": "take",
+          "role": "B",
+          "ok": false
+        }
+      ]
+    }
+  ]
+}

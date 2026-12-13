@@ -1,0 +1,1379 @@
+{
+  "python": "3.13.7",
+  "host": "Windows",
+  "remote_recipient": false,
+  "profiles": {
+    "QGL2": {
+      "positive": [
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 1,
+          "pair": "12",
+          "hash": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "ms": 51.207
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 1063,
+          "pair": "12",
+          "hash": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+          "ms": 43.691
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 4092,
+          "pair": "12",
+          "hash": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+          "ms": 35.61
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 1,
+          "pair": "13",
+          "hash": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "ms": 35.029
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 1063,
+          "pair": "13",
+          "hash": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+          "ms": 33.371
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 4092,
+          "pair": "13",
+          "hash": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+          "ms": 40.092
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 1,
+          "pair": "23",
+          "hash": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "ms": 49.083
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 1063,
+          "pair": "23",
+          "hash": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+          "ms": 46.543
+        },
+        {
+          "generated": 239288,
+          "dispatched": 222748,
+          "payload": 4092,
+          "pair": "23",
+          "hash": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+          "ms": 35.27
+        }
+      ],
+      "negative": {
+        "handshake": "B.flight",
+        "manifest": "B.begin",
+        "intent": "B.collect",
+        "length": "A.offer",
+        "tamper": "B.collect",
+        "approval": "B.approve",
+        "duplicate": "B.release",
+        "one": "B.release",
+        "twice": "B.release",
+        "wrong_key": "B.approve",
+        "profile": "B.flight",
+        "consent": "B.consent"
+      },
+      "trace_size_and_dispatch": {
+        "12": [
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            false
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            false
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ]
+        ],
+        "13": [
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            false
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            false
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ]
+        ],
+        "23": [
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            false
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            false
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ],
+          [
+            8270,
+            true
+          ]
+        ]
+      }
+    },
+    "fixed128": {
+      "positive": [
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 1,
+          "pair": "12",
+          "hash": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "ms": 34.903
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 1063,
+          "pair": "12",
+          "hash": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+          "ms": 35.61
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 4092,
+          "pair": "12",
+          "hash": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+          "ms": 33.007
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 1,
+          "pair": "13",
+          "hash": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "ms": 37.036
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 1063,
+          "pair": "13",
+          "hash": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+          "ms": 48.285
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 4092,
+          "pair": "13",
+          "hash": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+          "ms": 49.705
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 1,
+          "pair": "23",
+          "hash": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "ms": 32.863
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 1063,
+          "pair": "23",
+          "hash": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+          "ms": 32.364
+        },
+        {
+          "generated": 104888,
+          "dispatched": 97820,
+          "payload": 4092,
+          "pair": "23",
+          "hash": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+          "ms": 32.748
+        }
+      ],
+      "negative": {
+        "handshake": "B.flight",
+        "manifest": "B.begin",
+        "intent": "B.collect",
+        "length": "A.offer",
+        "tamper": "B.collect",
+        "approval": "B.approve",
+        "duplicate": "B.release",
+        "one": "B.release",
+        "twice": "B.release",
+        "wrong_key": "B.approve",
+        "profile": "B.flight",
+        "consent": "B.consent"
+      },
+      "trace_size_and_dispatch": {
+        "12": [
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            4302,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            false
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            false
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ]
+        ],
+        "13": [
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            4302,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            false
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            false
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ]
+        ],
+        "23": [
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            4658,
+            true
+          ],
+          [
+            4514,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            4302,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            206,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            334,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            false
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            false
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ],
+          [
+            3534,
+            true
+          ]
+        ]
+      }
+    }
+  }
+}

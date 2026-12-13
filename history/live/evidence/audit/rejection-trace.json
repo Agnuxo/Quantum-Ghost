@@ -1,0 +1,86 @@
+{
+  "actual_matches": {
+    "denyA": 28,
+    "denyB": 28,
+    "denyW": 28,
+    "staleW": 28,
+    "tamper": 28,
+    "replay": 28
+  },
+  "targets": {
+    "denyA": [
+      6,
+      "send",
+      "A",
+      5
+    ],
+    "denyB": [
+      8,
+      "send",
+      "B",
+      7
+    ],
+    "denyW": [
+      9,
+      "send",
+      "W",
+      8
+    ],
+    "staleW": [
+      9,
+      "policy",
+      "W",
+      8
+    ],
+    "tamper": [
+      10,
+      "receive",
+      "B",
+      9
+    ],
+    "replay": [
+      5,
+      "receive",
+      "B",
+      5
+    ]
+  },
+  "verified_second_read_rejections": 84,
+  "audit_run": {
+    "totals": {
+      "placements": 28,
+      "recoveries": 84,
+      "bytes_verified": 477792,
+      "blocked": 168,
+      "second_reads_rejected": 84
+    },
+    "host_versions": {
+      "chromium": "159.0.4402.55",
+      "firefox": "153.0",
+      "node": "v22.18.0",
+      "webkit": "26.5"
+    },
+    "python": {
+      "Windows": {
+        "system": "Windows",
+        "python": "3.13.7",
+        "cryptography": "51.0.1"
+      },
+      "Linux": {
+        "system": "Linux",
+        "python": "3.10.12",
+        "cryptography": "51.0.1"
+      }
+    },
+    "unique_clean_tickets": 252,
+    "negative_cases": [
+      "denyA",
+      "denyB",
+      "denyW",
+      "staleW",
+      "tamper",
+      "replay"
+    ]
+  },
+  "scope": "Fresh instrumented replication. Do not pool with the initial evidence."
+}

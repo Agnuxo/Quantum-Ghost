@@ -1,0 +1,20 @@
+{
+  "plan": "2e7f9dba63027333280d8e85e3475b6aa4459da5738c34e0bc8dd3b0a857e5b5",
+  "python": "3.13.7",
+  "crypto": "51.0.1",
+  "pqcrypto": "1.0.0",
+  "backend": "OpenSSL 3.5.8 25 Aug 2026",
+  "consents": 257,
+  "attempts": 257,
+  "replacements": 0,
+  "signers": 1028,
+  "unicast": 197569007,
+  "single_copy": 117270899,
+  "control": 24204517,
+  "openings": 257,
+  "pages": 257,
+  "size": 1048576,
+  "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+  "seconds": 862.0290071000054,
+  "python_peak": 961224
+}

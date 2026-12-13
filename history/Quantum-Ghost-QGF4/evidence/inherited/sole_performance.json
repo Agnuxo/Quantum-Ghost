@@ -1,0 +1,59 @@
+{
+  "engine": "performance",
+  "rows": [
+    {
+      "pair": "12",
+      "live": "1",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "13",
+      "live": "1",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "23",
+      "live": "1",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "12",
+      "live": "2",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "13",
+      "live": "2",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "23",
+      "live": "2",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "12",
+      "live": "3",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "13",
+      "live": "3",
+      "denied_at": "preparation",
+      "callbacks": 0
+    },
+    {
+      "pair": "23",
+      "live": "3",
+      "denied_at": "preparation",
+      "callbacks": 0
+    }
+  ]
+}

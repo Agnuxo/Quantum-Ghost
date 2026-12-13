@@ -1,0 +1,2 @@
+# A question of time
+The film follows one bit from a choice to a measurement. The first 183 frames at 24 fps open on the author and a three-register engraving. Keep the 1920 by 1080 field fixed. Move the lens by 48 degrees in 7.625 seconds. Use mint for the travelling register, gold for the comparison and coral for refusal. The core edit uses 19 further procedural sequences with a nine-frame dip at each cut. Numerals use the experiment tables. No stock or broadcast footage.

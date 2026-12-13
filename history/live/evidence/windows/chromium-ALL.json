@@ -1,0 +1,82 @@
+{
+  "engine": "chromium",
+  "version": "159.0.4402.55",
+  "jsRole": "ALL",
+  "runs": [
+    {
+      "mode": "clean",
+      "size": 1,
+      "wireBytes": 29680,
+      "recovery": {
+        "length": 1,
+        "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+        "state": "done"
+      },
+      "tickets": [
+        "670b0f5e5edc0e2908aaacbc089ebbcc4f77969a8bf3771ff1914a0df2bc5173",
+        "ac0f5e16ee86b0718b86da9f0ebcb007dc3ab5afab845b7a4b6e5e55cf6b71f0",
+        "fd84207cb4cd096bd6c090bc7c0fe2078df8eb90e03c11489ba3bb7061e21743"
+      ]
+    },
+    {
+      "mode": "clean",
+      "size": 1063,
+      "wireBytes": 30742,
+      "recovery": {
+        "length": 1063,
+        "sha256": "b37192b26a6e4aad448d5476fe19423c8005792ad7cb22b273885ac24d96d12f",
+        "state": "done"
+      },
+      "tickets": [
+        "c6a38d93c4daf5e8c79d689db1f693f35d1cdc5dec0e8e3caa99bfcd9d80f23a",
+        "cbaab7f6849213ce87fc64b82b92cf0163fdf6d3342833b382eb31246b27680c",
+        "b687935a120f98d89fb0e10f17bd39ed413bd798770263bc566df4dd5cfc5c9a"
+      ]
+    },
+    {
+      "mode": "clean",
+      "size": 16000,
+      "wireBytes": 45679,
+      "recovery": {
+        "length": 16000,
+        "sha256": "96f0589ffd7a4c0c453d1b40b24befb6679d553dfa1149f145379ebf68776171",
+        "state": "done"
+      },
+      "tickets": [
+        "49546254bca9c67157aa67986883b69da6f62f37a5ad06978830ec5ab8031ad4",
+        "d7c49bff90715740a483bc05d52aa4e442544a5a5584a1b4ebe872c16bb78d7c",
+        "595070db2f3e5eb390d3903bab8be4320cd8d0584ad159505fb9cab915de61eb"
+      ]
+    },
+    {
+      "mode": "denyA",
+      "blocked": true,
+      "role": "A"
+    },
+    {
+      "mode": "denyB",
+      "blocked": true,
+      "role": "B"
+    },
+    {
+      "mode": "denyW",
+      "blocked": true,
+      "role": "W"
+    },
+    {
+      "mode": "staleW",
+      "blocked": true,
+      "role": "W"
+    },
+    {
+      "mode": "tamper",
+      "blocked": true,
+      "role": "B"
+    },
+    {
+      "mode": "replay",
+      "blocked": true,
+      "role": "B"
+    }
+  ]
+}

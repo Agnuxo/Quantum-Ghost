@@ -1,0 +1,10 @@
+{
+  "proverif": "Proverif 2.05. Cryptographic protocol verifier, by Bruno Blanchet, Vincent Cheval, and Marc Sylvestre",
+  "proverif_sha256": "702273912616a46919d5a2ecd0c5465cffdea9ff66296171d44d01d1700b8894",
+  "processor": "Intel Core i9-7900X, 3.30 GHz",
+  "logical_processors": 20,
+  "node": "22.18.0",
+  "pillow": "10.4.0",
+  "os": "Windows x86-64",
+  "source": "Local reproduction host. Environment recorded separately from the benchmark driver."
+}

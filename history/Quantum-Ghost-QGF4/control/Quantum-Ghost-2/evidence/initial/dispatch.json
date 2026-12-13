@@ -1,0 +1,63 @@
+{
+  "replacements": {
+    "12-prepared": [
+      "12",
+      "23"
+    ],
+    "12-voted": [
+      "12",
+      "23"
+    ],
+    "12-first_grant": [
+      "12",
+      "23"
+    ],
+    "13-prepared": [
+      "13",
+      "23"
+    ],
+    "13-voted": [
+      "13",
+      "23"
+    ],
+    "13-first_grant": [
+      "13",
+      "23"
+    ],
+    "23-prepared": [
+      "23",
+      "13"
+    ],
+    "23-voted": [
+      "23",
+      "13"
+    ],
+    "23-first_grant": [
+      "23",
+      "13"
+    ]
+  },
+  "lost_ack": "fenced",
+  "start_winners": 1,
+  "commit_winners": 1,
+  "controls": [
+    "intent reuse",
+    "unapproved pair",
+    "single witness",
+    "ambiguous failure",
+    "restart",
+    "changed audience",
+    "wrong anchor",
+    "stale lease",
+    "changed mapping",
+    "changed intent",
+    "aliased signer",
+    "primary without permit",
+    "wrong primary",
+    "spent approval",
+    "retired grant",
+    "old enrollment",
+    "prior approval",
+    "mixed grants"
+  ]
+}

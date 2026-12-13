@@ -1,0 +1,182 @@
+[
+  {
+    "source": "A",
+    "change": "omit",
+    "peer": "B.receiver",
+    "js": false
+  },
+  {
+    "source": "A",
+    "change": "omit",
+    "peer": "B.receiver",
+    "js": true
+  },
+  {
+    "source": "A",
+    "change": "primary",
+    "peer": "B.receiver",
+    "js": false
+  },
+  {
+    "source": "A",
+    "change": "primary",
+    "peer": "B.receiver",
+    "js": true
+  },
+  {
+    "source": "A",
+    "change": "counter",
+    "peer": "B.receiver",
+    "js": false
+  },
+  {
+    "source": "A",
+    "change": "counter",
+    "peer": "B.receiver",
+    "js": true
+  },
+  {
+    "source": "B",
+    "change": "omit",
+    "peer": "1.witness",
+    "js": false
+  },
+  {
+    "source": "B",
+    "change": "omit",
+    "peer": "1.witness",
+    "js": true
+  },
+  {
+    "source": "B",
+    "change": "primary",
+    "peer": "1.witness",
+    "js": false
+  },
+  {
+    "source": "B",
+    "change": "primary",
+    "peer": "1.witness",
+    "js": true
+  },
+  {
+    "source": "B",
+    "change": "counter",
+    "peer": "1.witness",
+    "js": false
+  },
+  {
+    "source": "B",
+    "change": "counter",
+    "peer": "1.witness",
+    "js": true
+  },
+  {
+    "source": "1",
+    "change": "omit",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "1",
+    "change": "omit",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "1",
+    "change": "primary",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "1",
+    "change": "primary",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "1",
+    "change": "counter",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "1",
+    "change": "counter",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "2",
+    "change": "omit",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "2",
+    "change": "omit",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "2",
+    "change": "primary",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "2",
+    "change": "primary",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "2",
+    "change": "counter",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "2",
+    "change": "counter",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "3",
+    "change": "omit",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "3",
+    "change": "omit",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "3",
+    "change": "primary",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "3",
+    "change": "primary",
+    "peer": "B.release",
+    "js": true
+  },
+  {
+    "source": "3",
+    "change": "counter",
+    "peer": "B.release",
+    "js": false
+  },
+  {
+    "source": "3",
+    "change": "counter",
+    "peer": "B.release",
+    "js": true
+  }
+]

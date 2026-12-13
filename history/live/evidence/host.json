@@ -1,0 +1,13 @@
+{
+  "os": "Windows 10",
+  "architecture": "AMD64",
+  "cpu": "Intel Core i9-7900X, 10 cores",
+  "ram_bytes": 34013556736,
+  "gpu": "None used",
+  "python": "3.13.7",
+  "numpy": "2.5.4",
+  "crypto_provider": "51.0.1",
+  "node": "v22.18.0",
+  "seed": 20261212,
+  "random_sources": "No sampling in physics. Fresh platform CSPRNG for synthetic protocol tests only."
+}

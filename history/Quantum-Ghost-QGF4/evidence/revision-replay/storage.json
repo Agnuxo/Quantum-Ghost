@@ -1,0 +1,34 @@
+{
+  "plan": "05560b6cb0fb126e0eb12d885537462cac346beed1d733a8c23d1df8111bfc82",
+  "sqlite": "3.50.4",
+  "crash": [
+    {
+      "storage": "default",
+      "stage": "claimed",
+      "forced_exit": 37,
+      "blocked": 2,
+      "output": false
+    },
+    {
+      "storage": "default",
+      "stage": "fenced",
+      "forced_exit": 37,
+      "blocked": 2,
+      "output": false
+    },
+    {
+      "storage": "candidate",
+      "stage": "claimed",
+      "forced_exit": 37,
+      "blocked": 2,
+      "output": false
+    },
+    {
+      "storage": "candidate",
+      "stage": "fenced",
+      "forced_exit": 37,
+      "blocked": 2,
+      "output": false
+    }
+  ]
+}

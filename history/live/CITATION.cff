@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the research package and the original architecture if you use this work."
+title: "Quantum Ghost Live: Late inputs, three-register correlations and conditional release"
+version: 1.0.0
+date-released: 2026-12-12
+type: software
+authors:
+  - family-names: "Angulo de Lafuente"
+    given-names: "Francisco"
+    orcid: "https://orcid.org/0009-0001-1634-7063"
+license: MIT
+keywords:
+  - quantum information
+  - post-quantum cryptography
+  - secret sharing
+  - communication complexity
+  - reproducibility
+repository-code: "https://gitlab.com/lareliquia.angulo/quantum-ghost-live"

@@ -1,0 +1,18 @@
+{
+  "preregId": "QGL-20261212-01",
+  "date": "2026-12-12",
+  "topicTimeUTC": "2026-12-12T17:01:28.8463919Z",
+  "scope": "Internal offline registration. The content ID is computed locally. No upload or independent timestamp.",
+  "research_question": "Can late private choices on the retained messenger produce an observable parity correlation that no directly prepared state with local readout and no post-input communication can reproduce, while each proper register subset still hides the encoded bit at every modeled gate boundary?",
+  "hypothesis": "At n=4 the ideal messenger has a live score at least 0.3749999999 above the exact isolated optimum, with no change in any proper subset between the two encoded bits at any specified cut.",
+  "primary_metric": "Uniform unconditional parity success minus 0.625 in the ideal model. Encoding c is known to the evaluator. The isolated strategy may know c. No lost trial is dropped.",
+  "success_threshold": 0.3749999999,
+  "failure_threshold": 0.37,
+  "null_zone": "Strictly between thresholds. A proper-subset trace distance above 1e-10, full ideal distance below 1-1e-10 or a failed analytic cross-check blocks a positive claim regardless of score.",
+  "methodology": "Uniform independent four-bit inputs x,y arrive after preparation. Both bit values c. Start with a retained phase GHZ. For i in order apply X on M to the power x_i, transmit to B, apply Z_B and CZ_MB to the power y_i, return M and undo the X. Include all zero settings and all sampled gate boundaries after initial loading. Test the final X parity against c XOR the binary dot product. Compare arbitrary prior entanglement and no communication, optimal deterministic bent functions, direct endpoint after disclosure and matched live classical communication. Measure worst trace distances on every proper subset for each fixed input pair and both secrets. Reuse earlier noise profiles. Report theoretical impossibility for identical terminal states. No key distribution claims.",
+  "planned_analysis": "Exact enumeration and operator identities. No statistical sampling for the primary endpoint. Use three independent calculations (density matrices, signed branch arithmetic, Boolean truth table and exact game certificate). Cross-check analytic noise probabilities for all four profiles. No p-values or bootstrap intervals for an exhaustively enumerated finite population. Report code failures separately. Synthetic cryptographic conformance runs use fresh random keys and are not estimates of attack probability.",
+  "planned_replications": "One exhaustive population. Three computational checks of ideal behavior. Three fresh rounds per selected platform combination for software release, with rejection controls.",
+  "known_limitations": "Trusted preparation with known bit. Single snapshots. No adversarial source, persistent quantum observer or hidden-channel guarantee. One traveling qubit per leg, no physical hardware or spacetime authentication. Communication differs between isolated and live regimes. Software custodian is a separate modeled trust assumption. No external certification.",
+  "seed": 20261212,
+  "secondary": "Check a software-only three-role object release over mutually authenticated QGP channels. Require A approval, B request, independent custodian approval, transaction match, unexpired state and one-use consumption. Include loss, denial, mismatch, retry and modification controls. Compare with simple two-share release. Check an abstract lifecycle independently. No inference from these tests to quantum security."
+}

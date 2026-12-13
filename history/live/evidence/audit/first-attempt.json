@@ -1,0 +1,1 @@
+{"status":"failed","scope":"Additional logging rerun, not the initial matrix","reason":"Browser cache path omitted from the test process environment. The Firefox harness failed during browser launch. Preceding rows preserved separately and excluded. Corrected the environment and repeated all placements with unchanged parameters."}

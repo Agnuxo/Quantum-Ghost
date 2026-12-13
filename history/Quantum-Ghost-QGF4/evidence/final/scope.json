@@ -1,0 +1,9 @@
+{
+  "monotonic": "OS monotonic behavior assumed",
+  "verified_page_count": 1,
+  "approvals": [
+    "12",
+    "23"
+  ],
+  "retained_original": true
+}

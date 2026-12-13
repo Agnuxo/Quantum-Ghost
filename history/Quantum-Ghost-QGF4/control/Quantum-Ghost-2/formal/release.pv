@@ -1,0 +1,49 @@
+(* QGF2.1 / QGF2.2. One bounded release. MIT. Francisco Angulo de Lafuente.
+   The authenticated verifier pins its request x and the sender's file commitment.
+   Ideal encryption, unforgeable approval evidence and a trusted one-use dispatcher.
+   An extra valid approval for another context exercises anti-splicing. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun h(bitstring):bitstring.
+fun enc(bitstring,bitstring):bitstring.
+reduc forall m:bitstring,k:bitstring; dec(enc(m,k),k)=m.
+free file:bitstring [private].
+free w1,w2,binding:bitstring.
+event consent(bitstring).
+event granted(bitstring,bitstring).
+event accepted(bitstring).
+event opened(bitstring).
+event sealed(bitstring).
+event done().
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(consent(t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(w1,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(w2,t)).
+query t:bitstring; inj-event(opened(t)) ==> inj-event(sealed(t)).
+query attacker(file).
+query event(done()).
+process
+ new a:sk; new b:sk; new c:sk; new key:bitstring;
+ new request:bitstring; new alternative:bitstring; new seats:bitstring;
+ let blob=enc(file,key) in
+ let ctx=h((binding,request,seats,h(blob))) in
+ let old=h((binding,alternative,seats,h(blob))) in
+ event sealed(blob);
+ out(net,(blob,ctx,pub(a),pub(b),pub(c),sign(old,a),sign(old,b),sign(old,c)));
+ (
+   ( event consent(ctx); out(net,sign(ctx,a)) )
+ | ( event granted(w1,ctx); out(net,sign(ctx,b)) )
+ | ( event granted(w2,ctx); out(net,sign(ctx,c)) )
+ | ( in(net,(permit:bitstring,one:bitstring,two:bitstring,candidate:bitstring));
+     if verify(permit,pub(a))=ctx then
+     if verify(one,pub(b))=ctx then
+     if verify(two,pub(c))=ctx then
+     event accepted(ctx);
+     if h(candidate)=h(blob) then
+     event opened(candidate);
+     let result=dec(candidate,key) in
+     if result=file then event done() )
+ )

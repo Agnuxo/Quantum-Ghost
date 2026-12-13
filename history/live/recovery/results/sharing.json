@@ -1,0 +1,197 @@
+{
+  "assignments": 64,
+  "subsets": [
+    {
+      "factors": "",
+      "authorized": false,
+      "observations_per_key": 1,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A",
+      "authorized": false,
+      "observations_per_key": 2,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B",
+      "authorized": false,
+      "observations_per_key": 2,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB",
+      "authorized": false,
+      "observations_per_key": 4,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "1",
+      "authorized": false,
+      "observations_per_key": 4,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A1",
+      "authorized": false,
+      "observations_per_key": 8,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B1",
+      "authorized": false,
+      "observations_per_key": 8,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB1",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "2",
+      "authorized": false,
+      "observations_per_key": 4,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A2",
+      "authorized": false,
+      "observations_per_key": 8,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B2",
+      "authorized": false,
+      "observations_per_key": 8,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB2",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "12",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A12",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B12",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB12",
+      "authorized": true,
+      "observations_per_key": 32,
+      "total_variation": 1.0
+    },
+    {
+      "factors": "3",
+      "authorized": false,
+      "observations_per_key": 4,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A3",
+      "authorized": false,
+      "observations_per_key": 8,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B3",
+      "authorized": false,
+      "observations_per_key": 8,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB3",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "13",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A13",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B13",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB13",
+      "authorized": true,
+      "observations_per_key": 32,
+      "total_variation": 1.0
+    },
+    {
+      "factors": "23",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A23",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B23",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB23",
+      "authorized": true,
+      "observations_per_key": 32,
+      "total_variation": 1.0
+    },
+    {
+      "factors": "123",
+      "authorized": false,
+      "observations_per_key": 16,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "A123",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "B123",
+      "authorized": false,
+      "observations_per_key": 32,
+      "total_variation": 0.0
+    },
+    {
+      "factors": "AB123",
+      "authorized": true,
+      "observations_per_key": 32,
+      "total_variation": 1.0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+(* QGF1 family disclosure experiment. MIT. Francisco Angulo de Lafuente.
+   Give away the complete inner transcript and both witness boxes. Secrets
+   represent independent ideal KEM outputs. The two selected contributions
+   abstract the threshold reconstruction without XOR equations. *)
+free net:channel.
+free recordSecret,data,ml,hqc,dh,u,v,c1,c2:bitstring [private].
+free setup,handshake,record,first,second:bitstring.
+fun wrap(bitstring,bitstring,bitstring):bitstring.
+reduc forall x:bitstring,k:bitstring,t:bitstring; unwrap(wrap(x,k,t),k,t)=x.
+fun session(bitstring,bitstring,bitstring,bitstring):bitstring.
+fun ghost(bitstring,bitstring,bitstring,bitstring):bitstring.
+fun key(bitstring,bitstring,bitstring,bitstring,bitstring):bitstring.
+free lm,hm,xm:bitstring [private].
+type sk.
+type pk.
+free lsign,ssign:sk [private].
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun digest(bitstring):bitstring.
+event unauthorized().
+query attacker(data).
+query attacker(recordSecret).
+query event(unauthorized()).
+process
+ out(net,(pub(lsign),pub(ssign)));
+ (* DISCLOSURE *)
+ out(net,(wrap(u,ml,setup),wrap(v,hqc,setup),wrap(c1,dh,first),wrap(c2,dh,second)));
+ out(net,wrap(data,key(ml,hqc,dh,ghost(u,v,c1,c2),setup),setup));
+ out(net,wrap(recordSecret,session(lm,hm,xm,handshake),handshake));
+ in(net,(a:bitstring,b:bitstring));
+ if verify(a,pub(lsign))=record then
+ if verify(b,pub(ssign))=digest((record,a)) then event unauthorized()

@@ -1,0 +1,11 @@
+{
+  "name": "qgf2-interoperability",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@noble/curves": "2.5.0",
+    "@noble/hashes": "2.5.0",
+    "@noble/post-quantum": "0.8.0",
+    "playwright": "1.58.2"
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Quantum Ghost | Witness-mediated object authorization"
+message: "Please cite the protocol research and retain the upstream credits."
+type: software
+authors:
+  - family-names: "Angulo de Lafuente"
+    given-names: "Francisco"
+    orcid: "https://orcid.org/0009-0001-1634-7063"
+license: MIT
+version: "1.0.0"
+date-released: 2026-12-13
+repository-code: "https://github.com/Agnuxo/Quantum-Ghost"

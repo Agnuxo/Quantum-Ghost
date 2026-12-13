@@ -1,0 +1,41 @@
+[
+  {
+    "aborted": "12",
+    "draws": [
+      [
+        "12",
+        "13",
+        "23"
+      ]
+    ],
+    "approved": [],
+    "delivered": false,
+    "state": "aborted"
+  },
+  {
+    "aborted": "13",
+    "draws": [
+      [
+        "12",
+        "13",
+        "23"
+      ]
+    ],
+    "approved": [],
+    "delivered": false,
+    "state": "aborted"
+  },
+  {
+    "aborted": "23",
+    "draws": [
+      [
+        "12",
+        "13",
+        "23"
+      ]
+    ],
+    "approved": [],
+    "delivered": false,
+    "state": "aborted"
+  }
+]

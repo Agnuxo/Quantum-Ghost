@@ -1,0 +1,54 @@
+(* Francisco Angulo de Lafuente. MIT. QGF2 optimization lemmas.
+   Representative two-leaf vector with a public adversarial object store.
+   The receiving link already authenticates the encrypted reference.
+   Public primary keys of both signature families, idealized encryption. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun digest(bitstring):bitstring.
+fun box(bitstring,bitstring,bitstring):bitstring.
+reduc forall x:bitstring,k:bitstring,s:bitstring; unbox(box(x,k,s),k,s)=x.
+free pair,other,flight,second,scope:bitstring.
+event issued(bitstring).
+event accepted(bitstring).
+event transmitted(bitstring).
+event received(bitstring).
+event finished().
+free vote:bitstring [private].
+free link:bitstring [private].
+query x:bitstring; inj-event(accepted(x)) ==> inj-event(issued(x)).
+query x:bitstring; inj-event(received(x)) ==> inj-event(transmitted(x)).
+query attacker(vote).
+query event(finished()).
+process
+ new a:sk;new b:sk;new data:bitstring;new sibling:bitstring;
+ out(net,(pub(a),pub(b),a));
+ let left=digest((pair,data)) in
+ let right=digest((other,sibling)) in
+ let statement=(flight,left,right) in
+ let first=sign(statement,a) in
+ let counter=sign((second,digest((statement,first))),b) in
+ let cert=(left,right,first,counter) in
+ event issued(data);
+ out(net,(data,cert,digest(cert)));
+ in(net,(body:bitstring,ref:bitstring,c:bitstring));
+ if digest(c)=ref then
+ let (l:bitstring,r:bitstring,p:bitstring,s:bitstring)=c in
+ if l=digest((pair,body)) then
+ if verify(p,pub(a))=(flight,l,r) then
+ if verify(s,pub(b))=(second,digest(((flight,l,r),p))) then
+ event accepted(body);
+ new k:bitstring;
+ let blob=box(vote,k,scope) in
+ let packet=box((digest(blob),k),link,scope) in
+ event transmitted(blob);
+ out(net,(packet,blob));
+ in(net,(packet2:bitstring,blob2:bitstring));
+ let (id:bitstring,key:bitstring)=unbox(packet2,link,scope) in
+ if digest(blob2)=id then
+ event received(blob2);
+ let item=unbox(blob2,key,scope) in
+ if item=vote then event finished()

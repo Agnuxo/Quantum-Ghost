@@ -1,0 +1,13 @@
+{
+  "architecture": "AMD64",
+  "command": "python -B physics/study.py NEW_FOLDER",
+  "numpy": "2.5.4",
+  "os": "Windows",
+  "preregistration": "fa57400a7110bc8ebf44415d7d3bdffeb98942c3c43e074de54f52b9c4b5a95d",
+  "python": "3.13.7",
+  "random_draws": 0,
+  "seed_label": 20261212,
+  "source_sha256": "7b8e32c24547233d3feac8a68f2b7919e2187b76bdeabc68359b495365fa8e51",
+  "utc": "2026-12-12T17:08:00.554876+00:00",
+  "version": "10"
+}

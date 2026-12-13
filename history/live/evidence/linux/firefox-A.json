@@ -1,0 +1,97 @@
+{
+  "engine": "firefox",
+  "version": "153.0",
+  "jsRole": "A",
+  "runs": [
+    {
+      "mode": "clean",
+      "size": 1,
+      "wireBytes": 29680,
+      "hostInfo": {
+        "system": "Linux",
+        "python": "3.10.12",
+        "cryptography": "51.0.1"
+      },
+      "recovery": {
+        "length": 1,
+        "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+        "state": "done"
+      },
+      "tickets": [
+        "a1bd4cba8204b8c7f32d5436d47ba5087befc3db434223dc10ba4196b2f99df5",
+        "d87e22965875144bb0745c5eaa677496d0c18467d72c7792c83c0c10299be56f",
+        "cd5f1ecc0de90c6643f79b7d21ce6aa7341e555a68bceaea28869cd9923fbe6c"
+      ]
+    },
+    {
+      "mode": "clean",
+      "size": 1063,
+      "wireBytes": 30742,
+      "hostInfo": {
+        "system": "Linux",
+        "python": "3.10.12",
+        "cryptography": "51.0.1"
+      },
+      "recovery": {
+        "length": 1063,
+        "sha256": "b37192b26a6e4aad448d5476fe19423c8005792ad7cb22b273885ac24d96d12f",
+        "state": "done"
+      },
+      "tickets": [
+        "d56b6b22d7a78be48c4a8fcb3627e0764b50449eda5f1c9b07397c0e57064544",
+        "ac295d643ddaf7ce8a0446b915ab0aea2e9dbe4a196df832e1547a9bf2140939",
+        "a616e9d596c4bf5e3c99671bdba903ae43de7b4d94751046bc274161c22e8f36"
+      ]
+    },
+    {
+      "mode": "clean",
+      "size": 16000,
+      "wireBytes": 45679,
+      "hostInfo": {
+        "system": "Linux",
+        "python": "3.10.12",
+        "cryptography": "51.0.1"
+      },
+      "recovery": {
+        "length": 16000,
+        "sha256": "96f0589ffd7a4c0c453d1b40b24befb6679d553dfa1149f145379ebf68776171",
+        "state": "done"
+      },
+      "tickets": [
+        "d17e0ac9690198a84f3b8183f40863268f5db724e14968781987f6bb72d61875",
+        "97ea044e813d39e009e3f15522dc3cf363f6bd2ae7e58f89e72ead2a69010a1f",
+        "809bd0a0ff762ffcef64112e264ce34a11237b3e2a8c31bfd98eddd21dd3ac65"
+      ]
+    },
+    {
+      "mode": "denyA",
+      "blocked": true,
+      "role": "A"
+    },
+    {
+      "mode": "denyB",
+      "blocked": true,
+      "role": "B"
+    },
+    {
+      "mode": "denyW",
+      "blocked": true,
+      "role": "W"
+    },
+    {
+      "mode": "staleW",
+      "blocked": true,
+      "role": "W"
+    },
+    {
+      "mode": "tamper",
+      "blocked": true,
+      "role": "B"
+    },
+    {
+      "mode": "replay",
+      "blocked": true,
+      "role": "B"
+    }
+  ]
+}

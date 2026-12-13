@@ -1,0 +1,26 @@
+{
+  "boundary": [
+    {
+      "expiry": "4611686018427387903",
+      "python": true,
+      "go": true
+    },
+    {
+      "expiry": "4611686018427387904",
+      "python": false,
+      "go": false
+    },
+    {
+      "expiry": "4611686018427387905",
+      "python": false,
+      "go": false
+    }
+  ],
+  "identical_vote_requests_denied": {
+    "A": 3,
+    "B": 3,
+    "1": 2,
+    "2": 2,
+    "3": 2
+  }
+}

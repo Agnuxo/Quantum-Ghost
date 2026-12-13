@@ -1,0 +1,11 @@
+{
+  "late_sync": {
+    "output": true,
+    "simulated_clock": "expiry at fsync return",
+    "request_digest_checked": true
+  },
+  "fresh_lab": "changed anchor denied",
+  "local-left": true,
+  "local-right": false,
+  "local-both": true
+}

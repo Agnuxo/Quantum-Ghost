@@ -1,0 +1,158 @@
+(* Quantum Ghost Live. Francisco Angulo de Lafuente. MIT.
+   One transaction, selected pair 12. Seven links with an ideal KEM each.
+   The private collector models a trusted barrier and consistent local dispatch.
+   Ideal independent factors replace the XOR construction. Public signatures.
+   Expose the four active primary approval credentials. Custodians and policy stay honest. No availability, erasure, expiry, or byte-level claims. *)
+free net:channel.
+type sk.
+type pk.
+type dk.
+type ek.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun encaps(bitstring,ek):bitstring.
+fun encapkey(dk):ek.
+reduc forall s:bitstring,k:dk; decaps(encaps(s,encapkey(k)),k)=s.
+fun seal(bitstring,bitstring,bitstring):bitstring.
+reduc forall x:bitstring,k:bitstring,y:bitstring; openbox(seal(x,k,y),k,y)=x.
+fun hash(bitstring):bitstring.
+fun mac(bitstring,bitstring):bitstring.
+fun combine(bitstring,bitstring,bitstring,bitstring):bitstring.
+free one,two,three,four,a,b,w1,w2,w3,pair12,ab,a1,a2,a3,b1,b2,b3:bitstring.
+event finish(bitstring,bitstring,bitstring).
+event accept(bitstring,bitstring,bitstring).
+event voted(bitstring,bitstring).
+event authorized(bitstring).
+event second(bitstring,bitstring).
+event release(bitstring,bitstring,bitstring,bitstring,bitstring,bitstring,bitstring,bitstring).
+event content(bitstring).
+event wrapping(bitstring).
+query l:bitstring,t:bitstring,k:bitstring; inj-event(accept(l,t,k)) ==> inj-event(finish(l,t,k)).
+query z:bitstring,tab:bitstring,ta1:bitstring,ta2:bitstring,ta3:bitstring,tb1:bitstring,tb2:bitstring,tb3:bitstring,kab:bitstring,ka1:bitstring,ka2:bitstring,ka3:bitstring,kb1:bitstring,kb2:bitstring,kb3:bitstring;
+ inj-event(release(z,tab,ta1,ta2,ta3,tb1,tb2,tb3)) ==>
+ inj-event(accept(ab,tab,kab)) &&
+ inj-event(accept(a1,ta1,ka1)) &&
+ inj-event(accept(a2,ta2,ka2)) &&
+ inj-event(accept(a3,ta3,ka3)) &&
+ inj-event(accept(b1,tb1,kb1)) &&
+ inj-event(accept(b2,tb2,kb2)) &&
+ inj-event(accept(b3,tb3,kb3)).
+query z:bitstring,tab:bitstring,ta1:bitstring,ta2:bitstring,ta3:bitstring,tb1:bitstring,tb2:bitstring,tb3:bitstring;
+ inj-event(release(z,tab,ta1,ta2,ta3,tb1,tb2,tb3)) ==>
+ inj-event(second(a,z)) && inj-event(second(b,z)) && inj-event(second(w1,z)) && inj-event(second(w2,z)).
+query role:bitstring,z:bitstring; event(second(role,z)) ==> event(authorized(z)).
+query x:bitstring; event(content(x)) && attacker(x).
+query x:bitstring; event(wrapping(x)) && attacker(x).
+query z:bitstring,tab:bitstring,ta1:bitstring,ta2:bitstring,ta3:bitstring,tb1:bitstring,tb2:bitstring,tb3:bitstring; event(release(z,tab,ta1,ta2,ta3,tb1,tb2,tb3)).
+
+let keeper(role:bitstring,primary:pk,secondary:sk,authority:pk,context:bitstring) =
+ in(net,(vote:bitstring,permit:bitstring));
+ let (=role,decision:bitstring)=verify(vote,primary) in
+ if verify(permit,authority)=(context,decision) then
+ event second(role,decision);
+ out(net,sign((context,role,hash(vote)),secondary)).
+
+let link(label:bitstring,tx:bitstring,i:sk,j:sk,done:channel) =
+ (
+   new x:dk; new ni:bitstring;
+   let m1=sign((one,label,tx,pub(i),pub(j),ni,encapkey(x)),i) in
+   out(net,m1);
+   in(net,m2:bitstring);
+   let (=two,=hash(m1),nr:bitstring,ct:bitstring)=verify(m2,pub(j)) in
+   let s=decaps(ct,x) in
+   let t=hash((m1,m2)) in
+   let m3=mac((three,t),s) in
+   out(net,m3);
+   in(net,=mac((four,t,m3),s));
+   event accept(label,t,s);
+   out(done,(label,t,s))
+ ) | (
+   in(net,u:bitstring);
+   let (=one,=label,=tx,=pub(i),=pub(j),n:bitstring,p:ek)=verify(u,pub(i)) in
+   new r:bitstring; new key:bitstring;
+   let v=sign((two,hash(u),r,encaps(key,p)),j) in
+   let d=hash((u,v)) in
+   out(net,v);
+   let m=mac((three,d),key) in
+   in(net,=m);
+   event finish(label,d,key);
+   out(net,mac((four,d,m),key))
+ ).
+
+process
+ new ta:sk; new tb:sk; new t1:sk; new t2:sk; new t3:sk;
+ new ka:sk; new kb:sk; new k1:sk; new k2:sk;
+ new tx:bitstring; new done:channel;
+ new policy:sk; new ca:sk;new cb:sk;new cw1:sk;new cw2:sk;
+ out(net,(ka,kb,k1,k2,pub(policy),pub(ca),pub(cb),pub(cw1),pub(cw2)));
+ out(net,(tx,pub(ta),pub(tb),pub(t1),pub(t2),pub(t3),pub(ka),pub(kb),pub(k1),pub(k2)));
+ (
+ link(ab,tx,ta,tb,done) |
+ link(a1,tx,ta,t1,done) |
+ link(a2,tx,ta,t2,done) |
+ link(a3,tx,ta,t3,done) |
+ link(b1,tx,tb,t1,done) |
+ link(b2,tx,tb,t2,done) |
+ link(b3,tx,tb,t3,done) |
+ (
+ in(done,(=ab,tab:bitstring,kab:bitstring));
+ in(done,(=a1,ta1:bitstring,ka1:bitstring));
+ in(done,(=a2,ta2:bitstring,ka2:bitstring));
+ in(done,(=a3,ta3:bitstring,ka3:bitstring));
+ in(done,(=b1,tb1:bitstring,kb1:bitstring));
+ in(done,(=b2,tb2:bitstring,kb2:bitstring));
+ in(done,(=b3,tb3:bitstring,kb3:bitstring));
+ let scope=hash((tx,tab,ta1,ta2,ta3,tb1,tb2,tb3)) in
+ new q:bitstring; new u:bitstring; new v:bitstring; new data:bitstring;
+ new s1:bitstring; new s2:bitstring; new s3:bitstring;
+ new c1:bitstring; new c2:bitstring; new c3:bitstring;
+ let key=combine(u,v,s1,s2) in
+ let e=seal(data,key,(scope,q)) in
+ let digest=hash(e) in
+ let ad=(scope,q,digest) in
+ let ticket1=seal(s1,c1,(ad,w1)) in
+ let ticket2=seal(s2,c2,(ad,w2)) in
+ let ticket3=seal(s3,c3,(ad,w3)) in
+ let z=hash((ad,hash(ticket1),hash(ticket2),hash(ticket3),pair12)) in
+ event content(data); event wrapping(c1); event wrapping(c2); event wrapping(c3);
+ out(net,(scope,q,digest,e,z,ticket1,ticket2,ticket3,seal(v,kab,(scope,b)),
+          seal(s1,ka1,ad),seal(s2,ka2,ad),seal(s3,ka3,ad),seal(ticket3,kb3,ad)));
+ (
+  (in(net,=pair12);event authorized(z);out(net,sign((tx,z),policy))) |
+  keeper(a,pub(ka),ca,pub(policy),tx) |
+  keeper(b,pub(kb),cb,pub(policy),tx) |
+  keeper(w1,pub(k1),cw1,pub(policy),tx) |
+  keeper(w2,pub(k2),cw2,pub(policy),tx) |
+  (in(net,=a);event voted(a,z);out(net,(sign((a,z),ka),seal(u,kab,z)))) |
+  (in(net,=b);event voted(b,z);out(net,sign((b,z),kb))) |
+  (in(net,(sa1:bitstring,sb1:bitstring,tk1:bitstring,fa1:bitstring,fb1:bitstring));
+   if verify(sa1,pub(ka))=(a,z) then
+   if verify(sb1,pub(kb))=(b,z) then
+   if verify(fa1,pub(ca))=(tx,a,hash(sa1)) then
+   if verify(fb1,pub(cb))=(tx,b,hash(sb1)) then
+   if hash(tk1)=hash(ticket1) then
+   let share1=openbox(tk1,c1,(ad,w1)) in
+   event voted(w1,z);
+   out(net,seal((share1,sign((w1,z),k1)),kb1,z))) |
+  (in(net,(sa2:bitstring,sb2:bitstring,tk2:bitstring,fa2:bitstring,fb2:bitstring));
+   if verify(sa2,pub(ka))=(a,z) then
+   if verify(sb2,pub(kb))=(b,z) then
+   if verify(fa2,pub(ca))=(tx,a,hash(sa2)) then
+   if verify(fb2,pub(cb))=(tx,b,hash(sb2)) then
+   if hash(tk2)=hash(ticket2) then
+   let share2=openbox(tk2,c2,(ad,w2)) in
+   event voted(w2,z);
+   out(net,seal((share2,sign((w2,z),k2)),kb2,z))) |
+  (in(net,(ua:bitstring,g1:bitstring,g2:bitstring,f1:bitstring,f2:bitstring));
+   let part=openbox(ua,kab,z) in
+   let (p1:bitstring,v1:bitstring)=openbox(g1,kb1,z) in
+   let (p2:bitstring,v2:bitstring)=openbox(g2,kb2,z) in
+   if verify(v1,pub(k1))=(w1,z) then
+   if verify(v2,pub(k2))=(w2,z) then
+   if verify(f1,pub(cw1))=(tx,w1,hash(v1)) then
+   if verify(f2,pub(cw2))=(tx,w2,hash(v2)) then
+   if openbox(e,combine(part,v,p1,p2),(scope,q))=data then
+   event release(z,tab,ta1,ta2,ta3,tb1,tb2,tb3))
+ )
+ ))

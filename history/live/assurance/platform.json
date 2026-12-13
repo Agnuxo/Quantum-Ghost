@@ -1,0 +1,8 @@
+{
+  "provider": "Microsoft Platform Crypto Provider",
+  "open": "0x80090030",
+  "enumeration": "unknown",
+  "signatures": [],
+  "key_operations_performed": false,
+  "hardware_custody_tested": false
+}

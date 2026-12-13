@@ -1,0 +1,52 @@
+{
+  "pages": [
+    1,
+    4091,
+    4092,
+    4093,
+    8184,
+    8185,
+    100000
+  ],
+  "rejections": [
+    "truncated",
+    "extension",
+    "wrong profile",
+    "wrong expected",
+    "wrong descriptor",
+    "descriptor 0",
+    "descriptor 4",
+    "descriptor 27",
+    "descriptor 42",
+    "descriptor 45",
+    "descriptor 51",
+    "descriptor 52",
+    "descriptor 84",
+    "descriptor 133",
+    "descriptor 179",
+    "wire 0",
+    "wire 4",
+    "wire 43",
+    "wire 44",
+    "wire 4152",
+    "wire 12367",
+    "order",
+    "duplicate",
+    "splice",
+    "authenticated nonzero padding"
+  ],
+  "roundtrips": 4,
+  "strict_consent": [
+    0,
+    1
+  ],
+  "atomic_publishers": 1,
+  "resume_bytes": 4777,
+  "resume_corruption": "refused",
+  "empty": "refused",
+  "existing_target": "preserved",
+  "source_change": "refused",
+  "source_change_callbacks": [
+    0
+  ]
+}

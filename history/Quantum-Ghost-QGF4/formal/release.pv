@@ -1,0 +1,59 @@
+(* QGF4 bounded authorization. Francisco Angulo de Lafuente. MIT.
+   Internal receipts are abstract trusted facts, never additional wire signatures.
+   One request, one prior context, one recipient. No storage semantics here. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun left(bitstring):bitstring [private].
+fun right(bitstring):bitstring [private].
+fun h(bitstring):bitstring.
+fun enc(bitstring,bitstring):bitstring.
+reduc forall m:bitstring,k:bitstring; dec(enc(m,k),k)=m.
+free file:bitstring [private].
+free w1,w2,binding:bitstring.
+event consent(bitstring).
+event granted(bitstring,bitstring).
+event reservedL(bitstring).
+event reservedR(bitstring).
+event accepted(bitstring).
+event opened(bitstring).
+event sealed(bitstring).
+event done().
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(consent(t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(w1,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(w2,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(reservedL(t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(reservedR(t)).
+query t:bitstring; inj-event(opened(t)) ==> inj-event(sealed(t)).
+query attacker(file).
+query event(done()).
+process
+ new a:sk; new b:sk; new c:sk; new key:bitstring;
+ new request:bitstring; new alternative:bitstring; new seats:bitstring;
+ new audience:bitstring; new previous:bitstring; new lease:bitstring;
+ let blob=enc(file,key) in
+ let ctx=h((binding,request,seats,audience,previous,lease,h(blob))) in
+ let old=h((binding,alternative,seats,audience,previous,lease,h(blob))) in
+ event sealed(blob);
+ out(net,(blob,ctx,pub(a),pub(b),pub(c),sign(old,a),sign(old,b),sign(old,c),left(old),right(old)));
+ (
+   ( event consent(ctx); out(net,sign(ctx,a)) )
+ | ( event granted(w1,ctx); out(net,sign(ctx,b)) )
+ | ( event granted(w2,ctx); out(net,sign(ctx,c)) )
+ | ( event reservedL(ctx); out(net,left(ctx)) )
+ | ( event reservedR(ctx); out(net,right(ctx)) )
+ | ( in(net,(permit:bitstring,one:bitstring,two:bitstring,l:bitstring,r:bitstring,candidate:bitstring));
+     if verify(permit,pub(a))=ctx then
+     if verify(one,pub(b))=ctx then
+     if verify(two,pub(c))=ctx then
+     if l=left(ctx) then
+     if r=right(ctx) then
+     event accepted(ctx);
+     if h(candidate)=h(blob) then
+     event opened(candidate);
+     let result=dec(candidate,key) in
+     if result=file then event done() )
+ )

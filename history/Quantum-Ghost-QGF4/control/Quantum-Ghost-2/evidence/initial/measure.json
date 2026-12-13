@@ -1,0 +1,6323 @@
+{
+  "plan": "53c22d3249a3a68ba7a74d52fe124f4e671444a1296398bcd273529f83bcb94b",
+  "python": "3.13.7",
+  "system": "Windows",
+  "machine": "AMD64",
+  "warmup": [
+    {
+      "pair": "12",
+      "handshake_ms": 469.3176,
+      "attachments": [
+        [
+          "offerA",
+          39165,
+          4
+        ],
+        [
+          "offerB",
+          39117,
+          3
+        ],
+        [
+          "replyB",
+          39021,
+          1
+        ],
+        [
+          "reply1",
+          39069,
+          2
+        ],
+        [
+          "reply2",
+          39069,
+          2
+        ],
+        [
+          "reply3",
+          39069,
+          2
+        ],
+        [
+          "voteA",
+          39001,
+          3
+        ],
+        [
+          "voteB",
+          39001,
+          2
+        ]
+      ],
+      "unicast": 958816,
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 870.0784,
+      "generated": 529453,
+      "routed": 528877,
+      "consent_count": 4,
+      "arm": "performance",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "full_ms": 1533.0975000106264,
+      "control": 98147,
+      "frames": [
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5845,
+          true
+        ],
+        [
+          14461,
+          true
+        ],
+        [
+          239,
+          true
+        ],
+        [
+          239,
+          true
+        ],
+        [
+          239,
+          true
+        ],
+        [
+          115,
+          true
+        ],
+        [
+          235,
+          true
+        ],
+        [
+          115,
+          true
+        ],
+        [
+          235,
+          true
+        ],
+        [
+          115,
+          true
+        ],
+        [
+          235,
+          true
+        ],
+        [
+          213,
+          true
+        ],
+        [
+          223,
+          true
+        ],
+        [
+          261,
+          true
+        ],
+        [
+          261,
+          true
+        ],
+        [
+          261,
+          false
+        ],
+        [
+          315,
+          true
+        ],
+        [
+          315,
+          true
+        ],
+        [
+          315,
+          false
+        ],
+        [
+          39148,
+          true
+        ],
+        [
+          39148,
+          true
+        ]
+      ],
+      "domain": "0639fa016e76853474987231c110797f6c089064f31b866c54c3d3d1430124f9"
+    },
+    {
+      "pair": "12",
+      "handshake_ms": 414.9273,
+      "attachments": [
+        [
+          "offerA",
+          39117,
+          3
+        ],
+        [
+          "offerB",
+          39069,
+          2
+        ],
+        [
+          "replyB",
+          39021,
+          1
+        ],
+        [
+          "reply1",
+          39069,
+          2
+        ],
+        [
+          "reply2",
+          39069,
+          2
+        ],
+        [
+          "voteA",
+          39001,
+          3
+        ],
+        [
+          "voteB",
+          39001,
+          2
+        ]
+      ],
+      "unicast": 768751,
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 815.9087,
+      "generated": 456307,
+      "routed": 456307,
+      "consent_count": 4,
+      "arm": "selected",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "full_ms": 1386.9580999889877,
+      "control": 94181,
+      "frames": [
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5911,
+          true
+        ],
+        [
+          10231,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          101,
+          true
+        ],
+        [
+          5845,
+          true
+        ],
+        [
+          14429,
+          true
+        ],
+        [
+          239,
+          true
+        ],
+        [
+          239,
+          true
+        ],
+        [
+          115,
+          true
+        ],
+        [
+          235,
+          true
+        ],
+        [
+          115,
+          true
+        ],
+        [
+          235,
+          true
+        ],
+        [
+          181,
+          true
+        ],
+        [
+          223,
+          true
+        ],
+        [
+          229,
+          true
+        ],
+        [
+          229,
+          true
+        ],
+        [
+          315,
+          true
+        ],
+        [
+          315,
+          true
+        ],
+        [
+          39148,
+          true
+        ],
+        [
+          39148,
+          true
+        ]
+      ],
+      "domain": "7a74eb92c2d67e89cfac4d633af5c6906a3ddd7068034f0bbe8e2dcc9ed9bf91"
+    }
+  ],
+  "blocks": [
+    {
+      "performance": {
+        "pair": "12",
+        "handshake_ms": 504.0048,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 920.1713,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1557.912699994631,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "b62c594f69f1dfa0fc30dcd27d562151fe127121364e91b0286aa8111ea779f1"
+      },
+      "selected": {
+        "pair": "12",
+        "handshake_ms": 405.3879,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 821.3456,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1408.809200001997,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "63595653bf65bb0b1c51eba7426941b7ce3e121d3856bee0ad44cb536cc20357"
+      }
+    },
+    {
+      "selected": {
+        "pair": "13",
+        "handshake_ms": 383.3855,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 779.6926,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1348.8509000017075,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "3a636c355569b341942a62c6347c49f34d87f98e5f7b68c875670efcfe232f18"
+      },
+      "performance": {
+        "pair": "13",
+        "handshake_ms": 506.4206,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 911.5811,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1591.5931000054115,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "fafbf937bc79973bd7d358231fa82be1c9b6afbe647d5a9ab747efa6dc2a266d"
+      }
+    },
+    {
+      "performance": {
+        "pair": "23",
+        "handshake_ms": 507.5659,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 920.1587,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1700.9860999969533,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "c8f4229528ef0efd027c6f1c083d4bfd00dd5766befd3e8754a5ea837ba7d234"
+      },
+      "selected": {
+        "pair": "23",
+        "handshake_ms": 456.4063,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 878.8762,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1414.389099998516,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "bc91d7b3de7c05ae2027c11ca53fd49196eabdf4c343fc1720fd77818177dd6c"
+      }
+    },
+    {
+      "selected": {
+        "pair": "12",
+        "handshake_ms": 395.6121,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 821.6264,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1308.0618999956641,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "6304351268c502e0f432686468e838de8365e11040e124681c6138df4efab6b6"
+      },
+      "performance": {
+        "pair": "12",
+        "handshake_ms": 504.3325,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 930.5715,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1680.352600000333,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "89ff22e78a296a8b174c4f713458c71d713db6b7f5be51038856c8251d821bb5"
+      }
+    },
+    {
+      "performance": {
+        "pair": "13",
+        "handshake_ms": 484.9048,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 890.1497,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1636.757000000216,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "eb9b0c5b532d75a87a19b699ddffe263424687096ba56d354bbf6e7cab54b60a"
+      },
+      "selected": {
+        "pair": "13",
+        "handshake_ms": 395.2799,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 789.4961,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1267.8431999956956,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "75f62776c1e2dcfb843232931c671c0976eddba2b7ba3a21c8ce675a6c30e949"
+      }
+    },
+    {
+      "selected": {
+        "pair": "23",
+        "handshake_ms": 384.9848,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 780.4649,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1311.1130000033882,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "84cdf5ec90e7ef52586823038b2861b2f17c0e5c8afece4db022a1d82e659f61"
+      },
+      "performance": {
+        "pair": "23",
+        "handshake_ms": 504.3444,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 929.263,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1641.7298000014853,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "74d7476c598f8d47b57bf6f1546cfd2c1f5a5da31ddf22e34c8c197dc9b79d79"
+      }
+    },
+    {
+      "performance": {
+        "pair": "12",
+        "handshake_ms": 517.8782,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 944.446,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1712.4665000010282,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "77b9b5005adae1a399c63ac48f4b3cb7de6567b5ba19f795fbad82c022cabd48"
+      },
+      "selected": {
+        "pair": "12",
+        "handshake_ms": 401.1411,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 869.7788,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1583.0787000013515,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "aacc740cbae830c80c3a095223b299dc83e5dc015b53b711a97f8ff2c2291ff4"
+      }
+    },
+    {
+      "selected": {
+        "pair": "13",
+        "handshake_ms": 431.2284,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 857.6183,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1453.3383999951184,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "e1f96bf40cd91a26f1e5a6b30483cc390ab46f8d3de7724e4630b6d8f55bc3eb"
+      },
+      "performance": {
+        "pair": "13",
+        "handshake_ms": 522.4251,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 930.8868,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1679.605500001344,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "953e85be68eb6c19795ea77af176fab94b64f3955919d505fdc251344794bffb"
+      }
+    },
+    {
+      "performance": {
+        "pair": "23",
+        "handshake_ms": 466.0219,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 866.6114,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1630.3400000033434,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "9f036166463b66a8a32bc432a56bd4216d4ff034dbe2eed4e20a7dce15d4c692"
+      },
+      "selected": {
+        "pair": "23",
+        "handshake_ms": 387.4407,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 790.7308,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1310.0821000116412,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "244ad089b6949a55d7f46acf255d33bf41644e2a5a9a2fe6ad27104e295c672f"
+      }
+    },
+    {
+      "selected": {
+        "pair": "12",
+        "handshake_ms": 376.6619,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 773.0064,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1294.1160000045784,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "942885e2d6cdd1915ef7a68d5a74586373b656cb5ac6ab9834bc83985bd3624d"
+      },
+      "performance": {
+        "pair": "12",
+        "handshake_ms": 479.3873,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1,
+        "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "elapsed_ms": 872.7543,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1586.1898000002839,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "99f39cdf53daaa3c6510062973f63a3efe2dcebd45b1ef403dd48b0a90e5cffd"
+      }
+    },
+    {
+      "performance": {
+        "pair": "13",
+        "handshake_ms": 489.3433,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 886.5904,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1551.5715000074124,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "ea0c3c65f88176d769140b7c6f47864adfa9f888cd59aa1963f86eae6cc4a13b"
+      },
+      "selected": {
+        "pair": "13",
+        "handshake_ms": 389.177,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 1063,
+        "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+        "elapsed_ms": 787.1969,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1364.5623000047635,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "47e40392430a0503c890ae1c0edb495012b76cf5d3d4a03e2880ebb108962708"
+      }
+    },
+    {
+      "selected": {
+        "pair": "23",
+        "handshake_ms": 386.7385,
+        "attachments": [
+          [
+            "offerA",
+            39117,
+            3
+          ],
+          [
+            "offerB",
+            39069,
+            2
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 768751,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 781.4769,
+        "generated": 456307,
+        "routed": 456307,
+        "consent_count": 4,
+        "arm": "selected",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1343.4488999919267,
+        "control": 94181,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14429,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            181,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            229,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "4b5797dc663d2c3d78685a3f309994f24e29e6f52d05e5cf6a56843f1ee48708"
+      },
+      "performance": {
+        "pair": "23",
+        "handshake_ms": 500.4829,
+        "attachments": [
+          [
+            "offerA",
+            39165,
+            4
+          ],
+          [
+            "offerB",
+            39117,
+            3
+          ],
+          [
+            "replyB",
+            39021,
+            1
+          ],
+          [
+            "reply1",
+            39069,
+            2
+          ],
+          [
+            "reply2",
+            39069,
+            2
+          ],
+          [
+            "reply3",
+            39069,
+            2
+          ],
+          [
+            "voteA",
+            39001,
+            3
+          ],
+          [
+            "voteB",
+            39001,
+            2
+          ]
+        ],
+        "unicast": 958816,
+        "n": 4092,
+        "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+        "elapsed_ms": 911.128,
+        "generated": 529453,
+        "routed": 528877,
+        "consent_count": 4,
+        "arm": "performance",
+        "backend": "OpenSSL 3.5.8 25 Aug 2026",
+        "full_ms": 1683.4591000078944,
+        "control": 98147,
+        "frames": [
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5911,
+            true
+          ],
+          [
+            10231,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            101,
+            true
+          ],
+          [
+            5845,
+            true
+          ],
+          [
+            14461,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            239,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            115,
+            true
+          ],
+          [
+            235,
+            true
+          ],
+          [
+            213,
+            true
+          ],
+          [
+            223,
+            true
+          ],
+          [
+            261,
+            false
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            261,
+            true
+          ],
+          [
+            315,
+            false
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            315,
+            true
+          ],
+          [
+            39148,
+            true
+          ],
+          [
+            39148,
+            true
+          ]
+        ],
+        "domain": "ec6367b36532085e3c31bdd3e2bbc8afc4b27232e73e636c4e4e308eebc5b7e9"
+      }
+    }
+  ],
+  "summary": {
+    "performance": {
+      "elapsed_ms": {
+        "median": 915.8698999999999,
+        "low": 866.6114,
+        "high": 944.446,
+        "speedup": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "full_ms": {
+        "median": 1639.2434000008507,
+        "low": 1551.5715000074124,
+        "high": 1712.4665000010282,
+        "speedup": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "handshake_ms": {
+        "median": 504.16864999999996,
+        "low": 466.0219,
+        "high": 522.4251,
+        "speedup": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "selected": {
+      "elapsed_ms": {
+        "median": 790.1134500000001,
+        "low": 773.0064,
+        "high": 878.8762,
+        "speedup": 1.1268765853329792,
+        "interval": [
+          1.09089268087192,
+          1.1491303768021748
+        ]
+      },
+      "full_ms": {
+        "median": 1346.149899996817,
+        "low": 1267.8431999956956,
+        "high": 1583.0787000013515,
+        "speedup": 1.2141068376865767,
+        "interval": [
+          1.1463295357279502,
+          1.2526261898728346
+        ]
+      },
+      "handshake_ms": {
+        "median": 392.22845,
+        "low": 376.6619,
+        "high": 456.4063,
+        "speedup": 1.2650295083117629,
+        "interval": [
+          1.2190856405658914,
+          1.292561309403515
+        ]
+      }
+    }
+  },
+  "files": [
+    {
+      "seconds": 1.619130099992617,
+      "profile": "QG22",
+      "file_bytes": 1048576,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+      "ciphertext": 1055800,
+      "unicast": 1824551,
+      "shared": 1512107,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "12",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 604782
+    },
+    {
+      "seconds": 1.9461396999977296,
+      "profile": "QGF2",
+      "file_bytes": 1048576,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+      "ciphertext": 1055800,
+      "unicast": 2014616,
+      "shared": 1584677,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "12",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 670891
+    },
+    {
+      "seconds": 2.1707335999963107,
+      "profile": "QGF2",
+      "file_bytes": 10485760,
+      "sha384": "9c4eb2738fe32b9ef0912173c43b50aa92afda138a6894c2e5f291353a3dd091ce5f5a6666946195ceb4dbffa00e01e4",
+      "ciphertext": 10528848,
+      "unicast": 11487664,
+      "shared": 11057725,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "12",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 671219
+    },
+    {
+      "seconds": 2.2297271999996156,
+      "profile": "QG22",
+      "file_bytes": 10485760,
+      "sha384": "9c4eb2738fe32b9ef0912173c43b50aa92afda138a6894c2e5f291353a3dd091ce5f5a6666946195ceb4dbffa00e01e4",
+      "ciphertext": 10528848,
+      "unicast": 11297599,
+      "shared": 10985155,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "12",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 604910
+    },
+    {
+      "seconds": 6.720062399996095,
+      "profile": "QGF2",
+      "file_bytes": 104857600,
+      "sha384": "9d8fc14e53241024d00b08fca035bc1ae7acfd816f9009b19e8a0989fd8554e87b49642c75ad107a49dc68152f5032d3",
+      "ciphertext": 105271652,
+      "unicast": 106230468,
+      "shared": 105800529,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "12",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 671073
+    },
+    {
+      "seconds": 6.703884199989261,
+      "profile": "QG22",
+      "file_bytes": 104857600,
+      "sha384": "9d8fc14e53241024d00b08fca035bc1ae7acfd816f9009b19e8a0989fd8554e87b49642c75ad107a49dc68152f5032d3",
+      "ciphertext": 105271652,
+      "unicast": 106040403,
+      "shared": 105727959,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "12",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 609528
+    },
+    {
+      "seconds": 1.6686167000007117,
+      "profile": "QGF2",
+      "file_bytes": 1048576,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+      "ciphertext": 1055800,
+      "unicast": 2014616,
+      "shared": 1584677,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "13",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 690103
+    },
+    {
+      "seconds": 1.5440654999983963,
+      "profile": "QG22",
+      "file_bytes": 1048576,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+      "ciphertext": 1055800,
+      "unicast": 1824551,
+      "shared": 1512107,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "13",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 604792
+    },
+    {
+      "seconds": 3.5813018000044394,
+      "profile": "QG22",
+      "file_bytes": 10485760,
+      "sha384": "9c4eb2738fe32b9ef0912173c43b50aa92afda138a6894c2e5f291353a3dd091ce5f5a6666946195ceb4dbffa00e01e4",
+      "ciphertext": 10528848,
+      "unicast": 11297599,
+      "shared": 10985155,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "13",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 619902
+    },
+    {
+      "seconds": 3.3579639999952633,
+      "profile": "QGF2",
+      "file_bytes": 10485760,
+      "sha384": "9c4eb2738fe32b9ef0912173c43b50aa92afda138a6894c2e5f291353a3dd091ce5f5a6666946195ceb4dbffa00e01e4",
+      "ciphertext": 10528848,
+      "unicast": 11487664,
+      "shared": 11057725,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "13",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 675955
+    },
+    {
+      "seconds": 12.67830430000322,
+      "profile": "QG22",
+      "file_bytes": 104857600,
+      "sha384": "9d8fc14e53241024d00b08fca035bc1ae7acfd816f9009b19e8a0989fd8554e87b49642c75ad107a49dc68152f5032d3",
+      "ciphertext": 105271652,
+      "unicast": 106040403,
+      "shared": 105727959,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "13",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 604856
+    },
+    {
+      "seconds": 10.739642700005788,
+      "profile": "QGF2",
+      "file_bytes": 104857600,
+      "sha384": "9d8fc14e53241024d00b08fca035bc1ae7acfd816f9009b19e8a0989fd8554e87b49642c75ad107a49dc68152f5032d3",
+      "ciphertext": 105271652,
+      "unicast": 106230468,
+      "shared": 105800529,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "13",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 671081
+    },
+    {
+      "seconds": 2.1014067999931285,
+      "profile": "QG22",
+      "file_bytes": 1048576,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+      "ciphertext": 1055800,
+      "unicast": 1824551,
+      "shared": 1512107,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "23",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 639840
+    },
+    {
+      "seconds": 1.9947556999977678,
+      "profile": "QGF2",
+      "file_bytes": 1048576,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+      "ciphertext": 1055800,
+      "unicast": 2014616,
+      "shared": 1584677,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "23",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 690111
+    },
+    {
+      "seconds": 2.8869908999913605,
+      "profile": "QGF2",
+      "file_bytes": 10485760,
+      "sha384": "9c4eb2738fe32b9ef0912173c43b50aa92afda138a6894c2e5f291353a3dd091ce5f5a6666946195ceb4dbffa00e01e4",
+      "ciphertext": 10528848,
+      "unicast": 11487664,
+      "shared": 11057725,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "23",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 671049
+    },
+    {
+      "seconds": 2.607163799999398,
+      "profile": "QG22",
+      "file_bytes": 10485760,
+      "sha384": "9c4eb2738fe32b9ef0912173c43b50aa92afda138a6894c2e5f291353a3dd091ce5f5a6666946195ceb4dbffa00e01e4",
+      "ciphertext": 10528848,
+      "unicast": 11297599,
+      "shared": 10985155,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "23",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 604758
+    },
+    {
+      "seconds": 7.969612999993842,
+      "profile": "QGF2",
+      "file_bytes": 104857600,
+      "sha384": "9d8fc14e53241024d00b08fca035bc1ae7acfd816f9009b19e8a0989fd8554e87b49642c75ad107a49dc68152f5032d3",
+      "ciphertext": 105271652,
+      "unicast": 106230468,
+      "shared": 105800529,
+      "control": 98147,
+      "approvals": 4,
+      "arm": "performance",
+      "pair": "23",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 690121
+    },
+    {
+      "seconds": 6.143783600011375,
+      "profile": "QG22",
+      "file_bytes": 104857600,
+      "sha384": "9d8fc14e53241024d00b08fca035bc1ae7acfd816f9009b19e8a0989fd8554e87b49642c75ad107a49dc68152f5032d3",
+      "ciphertext": 105271652,
+      "unicast": 106040403,
+      "shared": 105727959,
+      "control": 94181,
+      "approvals": 4,
+      "arm": "selected",
+      "pair": "23",
+      "backend": "OpenSSL 3.5.8 25 Aug 2026",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "python_peak": 609568
+    }
+  ]
+}

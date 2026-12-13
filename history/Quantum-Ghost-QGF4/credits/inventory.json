@@ -1,0 +1,134 @@
+[
+  {
+    "name": "cryptography",
+    "version": "51.0.1",
+    "author": "The Python Cryptographic Authority and individual contributors",
+    "license": "Apache-2.0 OR BSD-3-Clause",
+    "source": "https://pypi.org/project/cryptography/51.0.1/",
+    "archive": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+    "sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+    "notices": [
+      {
+        "file": "credits/cryptography/LICENSE",
+        "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+      },
+      {
+        "file": "credits/cryptography/LICENSE.APACHE",
+        "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+      },
+      {
+        "file": "credits/cryptography/LICENSE.BSD",
+        "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+      }
+    ]
+  },
+  {
+    "name": "pqcrypto",
+    "version": "1.0.0",
+    "author": "Backbone Technologies Ltd.",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/pqcrypto/1.0.0/",
+    "archive": "pqcrypto-1.0.0-cp39-abi3-win_amd64.whl",
+    "sha256": "d65d0fdbd2bfcfd80193d1d499142e63dd8ea6a072e1dc68b1b36fd49f9fdc8f",
+    "notices": [
+      {
+        "file": "credits/pqcrypto/LICENSE",
+        "sha256": "7256a88f010baeb1771ccbe8c1e0e007bdcb4dd79ff3c73e88f18d021a0e6048"
+      },
+      {
+        "file": "credits/pqcrypto/NOTICE",
+        "sha256": "a6e55d57795a42c4d44f3646cbd2b333f0cec89f0424d8af81cbb06fb7c0e6f9"
+      }
+    ]
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "author": "Armin Rigo, Maciej Fijalkowski",
+    "license": "MIT-0",
+    "source": "https://pypi.org/project/cffi/2.1.1/",
+    "archive": "cffi-2.1.1-cp313-cp313-win_amd64.whl",
+    "sha256": "1aa5645c30469b09530c4ebca77ebf8f17618293c58f8549cb1a543a50236e7d",
+    "notices": [
+      {
+        "file": "credits/cffi/LICENSE",
+        "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+      }
+    ]
+  },
+  {
+    "name": "pycparser",
+    "version": "3.12",
+    "author": "Eli Bendersky",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/pycparser/3.12/",
+    "archive": "pycparser-3.12-py3-none-any.whl",
+    "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+    "notices": [
+      {
+        "file": "credits/pycparser/LICENSE",
+        "sha256": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+      }
+    ]
+  },
+  {
+    "name": "@noble/curves",
+    "version": "2.5.0",
+    "author": "Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/@noble/curves/-/curves-2.5.0.tgz",
+    "sha256": "42afa06786edc1cd43f896e7c38c83edc79a3ec6a9abf1b4c1d46e3873d75079",
+    "integrity": "sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==",
+    "notices": [
+      {
+        "file": "credits/noble-curves/LICENSE",
+        "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+      }
+    ]
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "2.5.0",
+    "author": "Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/@noble/hashes/-/hashes-2.5.0.tgz",
+    "sha256": "6987ee3db5425d0e057e0ece49c6df3412562097740e3780f1e0f22ca7dc455e",
+    "integrity": "sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==",
+    "notices": [
+      {
+        "file": "credits/noble-hashes/LICENSE",
+        "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+      }
+    ]
+  },
+  {
+    "name": "@noble/post-quantum",
+    "version": "0.8.0",
+    "author": "Paul Miller (https://paulmillr.com)",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/@noble/post-quantum/-/post-quantum-0.8.0.tgz",
+    "sha256": "d2290d579042d9bfd565fedd1456cb36187d96f315238fb1084e43a56c51a5b3",
+    "integrity": "sha512-9ce7fJde2iItyW7zUS4GH3d3xhOshmLs9+a7Lv1nKyNELuLs0ylq9+wT6ASuERGjac0wH0MqaNlMcCAJRDYAtw==",
+    "notices": [
+      {
+        "file": "credits/noble-post-quantum/LICENSE",
+        "sha256": "0dea4b70b40ca57e3cfe30186e3dbd245147fe4d83ac566e92e70203aac59034"
+      }
+    ]
+  },
+  {
+    "name": "OpenSSL",
+    "version": "3.5.8",
+    "author": "The OpenSSL Project Authors and contributors",
+    "license": "Apache-2.0",
+    "source": "https://github.com/openssl/openssl/blob/openssl-3.5.8/LICENSE.txt",
+    "sha256": "5b557011f287e80b988c599316187b581cafedaca7bba7bf38186766bf863189",
+    "archive": "Tested external Windows libcrypto-3-x64.dll. Local digest only.",
+    "notices": [
+      {
+        "file": "credits/openssl/LICENSE.txt",
+        "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+      }
+    ]
+  }
+]

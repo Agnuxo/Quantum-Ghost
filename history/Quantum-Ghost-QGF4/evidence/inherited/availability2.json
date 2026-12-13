@@ -1,0 +1,209 @@
+[
+  {
+    "pair": "12",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "absent_initial",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": false,
+    "stopped_before": [
+      "3"
+    ],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "3"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "1"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "12",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": false,
+    "stopped_before": [
+      "2",
+      "3"
+    ],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "absent_initial",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": false,
+    "stopped_before": [
+      "2"
+    ],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "2"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "1"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "13",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": false,
+    "stopped_before": [
+      "2",
+      "3"
+    ],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "live",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "absent_initial",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": false,
+    "stopped_before": [
+      "1"
+    ],
+    "stopped_after": [],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "absent_late",
+    "delivered": true,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "1"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "selected_lost",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": true,
+    "stopped_before": [],
+    "stopped_after": [
+      "2"
+    ],
+    "detached": []
+  },
+  {
+    "pair": "23",
+    "case": "only_one",
+    "delivered": false,
+    "journals": "123AB",
+    "initial_journals": "123AB",
+    "enrolled": "123AB",
+    "prepared": false,
+    "stopped_before": [
+      "1",
+      "3"
+    ],
+    "stopped_after": [],
+    "detached": []
+  }
+]

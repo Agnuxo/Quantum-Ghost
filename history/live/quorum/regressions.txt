@@ -1,0 +1,19 @@
+Passed unused witness shutdown after both step 2 deliveries Python
+Blocked missing-ticket at B.collect JS roles none
+Blocked missing-ack at A.sender JS roles none
+Blocked no-intent at A.offer JS roles none
+Blocked wrong-pair at 3.witness JS roles none
+Passed unused witness shutdown after both step 2 deliveries AB123
+Blocked missing-ticket at B.collect JS roles AB123
+Blocked missing-ack at A.sender JS roles AB123
+Blocked no-intent at A.offer JS roles AB123
+Blocked wrong-pair at 3.witness JS roles AB123
+Blocked pending-1 at 1.witness JS roles AB123
+Blocked pending-B at B.receiver JS roles AB123
+Blocked mutable at B.collect JS roles none
+Blocked cancel-offer at A.offer JS roles AB123
+Blocked cancel-vote at B.receiver JS roles AB123
+Blocked zero at B.release JS roles none
+Blocked zero at B.release JS roles B
+Blocked nonzero padding at B.release JS roles none
+Blocked nonzero padding at B.release JS roles B

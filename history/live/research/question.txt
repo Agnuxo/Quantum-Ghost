@@ -1,0 +1,1 @@
+Can late private choices on the retained messenger produce an observable parity correlation that no directly prepared state with local readout and no post-input communication can reproduce, while each proper register subset still hides the encoded bit at every modeled gate boundary?

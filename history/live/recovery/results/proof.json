@@ -1,0 +1,24 @@
+{
+  "veto": "RESULT not event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) is true.",
+  "model_sha256": "f7f849a739b74c532b4d0e49869d28171a88511a4944fbe58937740bd3fb9f81",
+  "baseline": [
+    "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is true.",
+    "RESULT event(second(role_4,z_1)) ==> event(authorized(z_1)) is true.",
+    "RESULT event(authorized(x)) ==> event(consent(x)) is true.",
+    "RESULT not (event(content(x)) && attacker(x)) is true.",
+    "RESULT not (event(wrapping(x)) && attacker(x)) is true.",
+    "RESULT not event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) is false."
+  ],
+  "controls": {
+    "omit_counter_A": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is false.",
+    "omit_counter_B": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is false.",
+    "omit_counter_1": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is false.",
+    "omit_counter_2": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is false.",
+    "omit_permit": "RESULT event(second(role_4,z_1)) ==> event(authorized(z_1)) is false.",
+    "also_expose_second_B": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is false.",
+    "expose_policy": "RESULT event(second(role_4,z_1)) ==> event(authorized(z_1)) is false.",
+    "omit_private_decision": "RESULT event(authorized(x)) ==> event(consent(x)) is false.",
+    "expose_content_key": "RESULT not (event(content(x)) && attacker(x)) is false.",
+    "expose_wrapping_key": "RESULT not (event(wrapping(x)) && attacker(x)) is false."
+  }
+}

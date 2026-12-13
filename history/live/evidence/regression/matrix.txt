@@ -1,0 +1,36 @@
+{
+  "host_versions": {
+    "chromium": "159.0.4402.55",
+    "firefox": "153.0",
+    "node": "v22.18.0",
+    "webkit": "26.5"
+  },
+  "negative_cases": [
+    "denyA",
+    "denyB",
+    "denyW",
+    "staleW",
+    "tamper",
+    "replay"
+  ],
+  "python": {
+    "Linux": {
+      "cryptography": "51.0.1",
+      "python": "3.10.12",
+      "system": "Linux"
+    },
+    "Windows": {
+      "cryptography": "51.0.1",
+      "python": "3.13.7",
+      "system": "Windows"
+    }
+  },
+  "totals": {
+    "blocked": 168,
+    "bytes_verified": 477792,
+    "placements": 28,
+    "recoveries": 84,
+    "second_reads_rejected": 84
+  },
+  "unique_clean_tickets": 252
+}

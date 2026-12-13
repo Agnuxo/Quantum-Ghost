@@ -1,0 +1,22 @@
+{
+  "model_sha256": "31f7d1d6d09a41d026ec6004edec1b5842cd6ed257bfcb9e281c9f0dff6dd577",
+  "baseline": [
+    "RESULT inj-event(accepted(t)) ==> inj-event(consent(t)) is true.",
+    "RESULT inj-event(accepted(t)) ==> inj-event(granted(w1[],t)) is true.",
+    "RESULT inj-event(accepted(t)) ==> inj-event(granted(w2[],t)) is true.",
+    "RESULT inj-event(accepted(t)) ==> inj-event(reservedL(t)) is true.",
+    "RESULT inj-event(accepted(t)) ==> inj-event(reservedR(t)) is true.",
+    "RESULT inj-event(opened(t)) ==> inj-event(sealed(t)) is true.",
+    "RESULT not attacker(file[]) is true.",
+    "RESULT not event(done) is false."
+  ],
+  "controls": {
+    "no_permit": "RESULT inj-event(accepted(t)) ==> inj-event(consent(t)) is false.",
+    "wrong_first": "RESULT inj-event(accepted(t)) ==> inj-event(granted(w1[],t)) is false.",
+    "no_second": "RESULT inj-event(accepted(t)) ==> inj-event(granted(w2[],t)) is false.",
+    "no_left": "RESULT inj-event(accepted(t)) ==> inj-event(reservedL(t)) is false.",
+    "wrong_right": "RESULT inj-event(accepted(t)) ==> inj-event(reservedR(t)) is false.",
+    "unchecked_file": "RESULT inj-event(opened(t)) ==> inj-event(sealed(t)) is false.",
+    "exposed_key": "RESULT not attacker(file[]) is false."
+  }
+}

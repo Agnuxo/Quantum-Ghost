@@ -1,0 +1,67 @@
+{
+  "film_seconds": 261.3333333333333,
+  "video_frames": 6272,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "illustrations": {
+    "title": {
+      "frames": 50,
+      "distinct": 50
+    },
+    "phase": {
+      "frames": 50,
+      "distinct": 50
+    },
+    "privacy": {
+      "frames": 3,
+      "distinct": 3
+    },
+    "messenger": {
+      "frames": 50,
+      "distinct": 50
+    },
+    "example": {
+      "frames": 7,
+      "distinct": 7
+    },
+    "controls": {
+      "frames": 18,
+      "distinct": 18
+    },
+    "noise": {
+      "frames": 22,
+      "distinct": 22
+    },
+    "approval": {
+      "frames": 50,
+      "distinct": 25
+    },
+    "withheld": {
+      "frames": 9,
+      "distinct": 9
+    },
+    "interop": {
+      "frames": 18,
+      "distinct": 18
+    },
+    "negative": {
+      "frames": 21,
+      "distinct": 21
+    },
+    "capsule": {
+      "frames": 50,
+      "distinct": 50
+    },
+    "quorum": {
+      "frames": 3,
+      "distinct": 3
+    },
+    "cost": {
+      "frames": 26,
+      "distinct": 26
+    }
+  },
+  "sha256": "d871d5ce4323cad3d7e671081c2217ec5720e39dfad2cf4ad72e2f1a8714a5f1"
+}

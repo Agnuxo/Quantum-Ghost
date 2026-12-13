@@ -1,0 +1,11 @@
+{
+  "model": "composition.pv",
+  "sha256": "7f098c5682bc8177b3c1f533e41a2b14adfcb19040f140bcec45df047d09c1a2",
+  "version": "ProVerif 2.05",
+  "host": "Windows x64",
+  "date": "2026-12-13",
+  "limit_seconds": 600,
+  "outcome": "inconclusive",
+  "exception": "subprocess.TimeoutExpired",
+  "source": "Recorded from the runner exception for the unmodified baseline, prior to selecting tuple.pv. No result inferred for the detailed model."
+}

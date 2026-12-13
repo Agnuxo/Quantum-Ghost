@@ -1,0 +1,60 @@
+{
+  "scope": "Supplementary engineering check using local synthetic data and scripted Python QGL1 roles",
+  "capsule_bytes": 68,
+  "round_trips": [
+    {
+      "bytes": 1,
+      "sha256_plaintext": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "python_to_node": "verified",
+      "node_to_python": "verified"
+    },
+    {
+      "bytes": 16001,
+      "sha256_plaintext": "912e1072eaa28c6d857e312b60552d45fe2d5bb76348d61877a588b5fe99ce0a",
+      "python_to_node": "verified",
+      "node_to_python": "verified"
+    },
+    {
+      "bytes": 1048576,
+      "sha256_plaintext": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+      "python_to_node": "verified",
+      "node_to_python": "verified"
+    },
+    {
+      "bytes": 67108864,
+      "sha256_plaintext": "281e519df3077b557c6b03f5da83c4e8d397219259615dd7c3308f89cae8f2a6",
+      "python_to_node": "verified",
+      "node_to_python": "verified"
+    }
+  ],
+  "rejected": {
+    "python": [
+      "empty",
+      "oversize",
+      "short capsule",
+      "bad capsule magic",
+      "wrong key",
+      "wrong digest",
+      "swapped object",
+      "corrupt ciphertext",
+      "truncated blob",
+      "bad blob magic",
+      "false length",
+      "bad tag with recomputed digest"
+    ],
+    "node": [
+      "empty",
+      "oversize",
+      "short capsule",
+      "bad capsule magic",
+      "wrong key",
+      "wrong digest",
+      "swapped object",
+      "corrupt ciphertext",
+      "truncated blob",
+      "bad blob magic",
+      "false length",
+      "bad tag with recomputed digest"
+    ]
+  }
+}

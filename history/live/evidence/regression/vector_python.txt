@@ -1,0 +1,1 @@
+PASS | all 11 application records, local approval bindings and object recovery

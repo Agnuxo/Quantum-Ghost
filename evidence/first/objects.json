@@ -1,0 +1,30 @@
+{
+  "live": [
+    {
+      "js_roles": "A1",
+      "size": 32,
+      "wire": 4152,
+      "sha384": "0a8aed1b624f82d7d949a9c56c6e8bc4d3a3db4b83278ba98d6c323861dff33ea5f9b3d71221c2f159e1bd4cd9260cdc"
+    },
+    {
+      "js_roles": "B2",
+      "size": 32,
+      "wire": 4152,
+      "sha384": "0a8aed1b624f82d7d949a9c56c6e8bc4d3a3db4b83278ba98d6c323861dff33ea5f9b3d71221c2f159e1bd4cd9260cdc"
+    },
+    {
+      "js_roles": "A1",
+      "size": 1048576,
+      "wire": 1056824,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96"
+    },
+    {
+      "js_roles": "B2",
+      "size": 1048576,
+      "wire": 1056824,
+      "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96"
+    }
+  ],
+  "public_vector": true,
+  "alteration_denied": true
+}

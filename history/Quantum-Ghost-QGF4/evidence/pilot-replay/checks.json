@@ -1,0 +1,500 @@
+{
+  "validation": {
+    "unknown profile": "Rejected",
+    "old profile": "Rejected",
+    "short token": "Rejected",
+    "short audience": "Rejected",
+    "short digest": "Rejected",
+    "no pages": "Rejected",
+    "overflow": "Rejected",
+    "invalid clock": "Rejected",
+    "duplicate": "Rejected",
+    "reverse": "Rejected",
+    "unknown seat": "Rejected",
+    "empty": "Rejected",
+    "audience mismatch": "Rejected",
+    "expired at entry": "Rejected",
+    "size mismatch": "Rejected",
+    "input mismatch": "Rejected",
+    "wrong store identity": "Rejected",
+    "wrong root": "Rejected",
+    "missing record store": "OperationalError",
+    "aliased stores": "Rejected",
+    "existing destination": "Rejected",
+    "broader allowlist": "Rejected",
+    "unavailable": "Rejected"
+  },
+  "concurrency": {
+    "writers": 6,
+    "winners": 1,
+    "partial_claim_refused": true
+  },
+  "snapshots": {
+    "none": {
+      "callbacks": 0,
+      "second_output": false
+    },
+    "left": {
+      "callbacks": 0,
+      "second_output": false
+    },
+    "right": {
+      "callbacks": 0,
+      "second_output": false
+    },
+    "both": {
+      "callbacks": 1,
+      "second_output": true
+    },
+    "one_store_claim_after_restore": true
+  },
+  "replace_pairs": [
+    {
+      "initial": "12",
+      "lost": "1",
+      "replacement": "23",
+      "consents": 2,
+      "roles": 7,
+      "fresh": true,
+      "opened": 1,
+      "direct": 1498354,
+      "control": 188362
+    },
+    {
+      "initial": "12",
+      "lost": "2",
+      "replacement": "13",
+      "consents": 2,
+      "roles": 7,
+      "fresh": true,
+      "opened": 1,
+      "direct": 1498354,
+      "control": 188362
+    },
+    {
+      "initial": "13",
+      "lost": "1",
+      "replacement": "23",
+      "consents": 2,
+      "roles": 7,
+      "fresh": true,
+      "opened": 1,
+      "direct": 1498354,
+      "control": 188362
+    },
+    {
+      "initial": "13",
+      "lost": "3",
+      "replacement": "12",
+      "consents": 2,
+      "roles": 7,
+      "fresh": true,
+      "opened": 1,
+      "direct": 1498354,
+      "control": 188362
+    },
+    {
+      "initial": "23",
+      "lost": "2",
+      "replacement": "13",
+      "consents": 2,
+      "roles": 7,
+      "fresh": true,
+      "opened": 1,
+      "direct": 1498354,
+      "control": 188362
+    },
+    {
+      "initial": "23",
+      "lost": "3",
+      "replacement": "12",
+      "consents": 2,
+      "roles": 7,
+      "fresh": true,
+      "opened": 1,
+      "direct": 1498354,
+      "control": 188362
+    }
+  ],
+  "faults": [
+    {
+      "case": "refusal",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "renewal_refused",
+      "exception": "Rejected",
+      "callbacks": [
+        0,
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "no_alternative",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "after_fence",
+      "exception": "Interrupted",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "after_grants",
+      "exception": "Interrupted",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "after_open",
+      "exception": "Interrupted",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened"
+      ],
+      "opened": 1,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "page_denied",
+      "exception": "Rejected",
+      "callbacks": [
+        0,
+        1
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened",
+        "page"
+      ],
+      "opened": 1,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "source_changed",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened",
+        "page"
+      ],
+      "opened": 1,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "bad_schedule",
+      "exception": "Rejected",
+      "callbacks": [],
+      "trace": [
+        "claimed",
+        "page"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "time_limit",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "wall_back",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "collision",
+      "exception": "FileExistsError",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened",
+        "verified",
+        "publishing"
+      ],
+      "opened": 1,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "before_claim",
+      "exception": "Rejected",
+      "callbacks": [],
+      "trace": [],
+      "opened": 0,
+      "stop_ms": [
+        184.0144
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "left_prepared",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared"
+      ],
+      "opened": 0,
+      "stop_ms": [
+        183.1752
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "right_first",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant"
+      ],
+      "opened": 0,
+      "stop_ms": [
+        155.3136
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "right_granted",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted"
+      ],
+      "opened": 0,
+      "stop_ms": [
+        162.6236
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "left_opened",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened"
+      ],
+      "opened": 1,
+      "stop_ms": [
+        232.6859
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "right_publishing",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened",
+        "verified",
+        "publishing"
+      ],
+      "opened": 1,
+      "stop_ms": [
+        161.1965
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "between_pages",
+      "exception": "Rejected",
+      "callbacks": [
+        0
+      ],
+      "trace": [
+        "claimed",
+        "page",
+        "prepared",
+        "voted",
+        "first_grant",
+        "fenced",
+        "granted",
+        "opened",
+        "page"
+      ],
+      "opened": 1,
+      "stop_ms": [
+        157.2116
+      ],
+      "replay_refused": true,
+      "published": false
+    },
+    {
+      "case": "closed_store",
+      "exception": "ProgrammingError",
+      "callbacks": [],
+      "trace": [
+        "claimed"
+      ],
+      "opened": 0,
+      "stop_ms": [],
+      "replay_refused": true,
+      "published": false
+    }
+  ]
+}

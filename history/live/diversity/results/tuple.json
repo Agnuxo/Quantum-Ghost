@@ -1,0 +1,21 @@
+{
+  "veto": "RESULT not event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) is true.",
+  "model_sha256": "c73e294d400a4ea9c86969c16693bae4b118d623ac11d022c4828076e51256dc",
+  "baseline": [
+    "RESULT inj-event(accept(l,t_7,k)) ==> inj-event(finish(l,t_7,k)) is true.",
+    "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(accept(ab[],tab_1,kab_1)) && inj-event(accept(a1[],ta1_1,ka1_1)) && inj-event(accept(a2[],ta2_1,ka2_1)) && inj-event(accept(a3[],ta3_1,ka3_1)) && inj-event(accept(b1[],tb1_1,kb1_1)) && inj-event(accept(b2[],tb2_1,kb2_1)) && inj-event(accept(b3[],tb3_1,kb3_1)) is true.",
+    "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is true.",
+    "RESULT event(second(role_4,z_1)) ==> event(authorized(z_1)) is true.",
+    "RESULT event(authorized(x_7)) ==> event(consent(x_7)) is true.",
+    "RESULT not (event(content(x_7)) && attacker(x_7)) is true.",
+    "RESULT not (event(wrapping(x_7)) && attacker(x_7)) is true.",
+    "RESULT not event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) is false."
+  ],
+  "controls": {
+    "public_completion": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(accept(ab[],tab_1,kab_1)) && inj-event(accept(a1[],ta1_1,ka1_1)) && inj-event(accept(a2[],ta2_1,ka2_1)) && inj-event(accept(a3[],ta3_1,ka3_1)) && inj-event(accept(b1[],tb1_1,kb1_1)) && inj-event(accept(b2[],tb2_1,kb2_1)) && inj-event(accept(b3[],tb3_1,kb3_1)) is false.",
+    "missing_counter_B": "RESULT inj-event(release(z_1,tab_1,ta1_1,ta2_1,ta3_1,tb1_1,tb2_1,tb3_1)) ==> inj-event(second(a[],z_1)) && inj-event(second(b[],z_1)) && inj-event(second(w1[],z_1)) && inj-event(second(w2[],z_1)) is false.",
+    "missing_authorization": "RESULT event(second(role_4,z_1)) ==> event(authorized(z_1)) is false.",
+    "public_only": "RESULT event(authorized(x_7)) ==> event(consent(x_7)) is false.",
+    "leaked_content": "RESULT not (event(content(x_7)) && attacker(x_7)) is false."
+  }
+}

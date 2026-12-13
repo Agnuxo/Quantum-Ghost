@@ -1,0 +1,1535 @@
+{
+  "positive": [
+    {
+      "js_roles": "",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 676.952,
+      "total_ms": 1035.114
+    },
+    {
+      "js_roles": "",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 696.372,
+      "total_ms": 1077.24
+    },
+    {
+      "js_roles": "",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 708.928,
+      "total_ms": 1064.9
+    },
+    {
+      "js_roles": "A",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 884.91,
+      "total_ms": 1292.07
+    },
+    {
+      "js_roles": "A",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 726.643,
+      "total_ms": 1121.523
+    },
+    {
+      "js_roles": "A",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 719.622,
+      "total_ms": 1110.362
+    },
+    {
+      "js_roles": "B",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 733.88,
+      "total_ms": 1131.819
+    },
+    {
+      "js_roles": "B",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 759.558,
+      "total_ms": 1163.47
+    },
+    {
+      "js_roles": "B",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 788.335,
+      "total_ms": 1215.525
+    },
+    {
+      "js_roles": "123",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 817.821,
+      "total_ms": 1233.897
+    },
+    {
+      "js_roles": "123",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 787.9,
+      "total_ms": 1191.581
+    },
+    {
+      "js_roles": "123",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 779.503,
+      "total_ms": 1187.967
+    },
+    {
+      "js_roles": "A13",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 791.168,
+      "total_ms": 1204.845
+    },
+    {
+      "js_roles": "A13",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 823.493,
+      "total_ms": 1251.837
+    },
+    {
+      "js_roles": "A13",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 792.311,
+      "total_ms": 1203.014
+    },
+    {
+      "js_roles": "B2",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 801.755,
+      "total_ms": 1216.675
+    },
+    {
+      "js_roles": "B2",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 784.878,
+      "total_ms": 1187.453
+    },
+    {
+      "js_roles": "B2",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 790.616,
+      "total_ms": 1210.912
+    },
+    {
+      "js_roles": "AB123",
+      "witnesses": "12",
+      "payload": 1,
+      "sha256": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "bytes": 529453,
+      "handshake_ms": 860.97,
+      "total_ms": 1301.946
+    },
+    {
+      "js_roles": "AB123",
+      "witnesses": "13",
+      "payload": 1063,
+      "sha256": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "bytes": 529453,
+      "handshake_ms": 862.516,
+      "total_ms": 1333.393
+    },
+    {
+      "js_roles": "AB123",
+      "witnesses": "23",
+      "payload": 4092,
+      "sha256": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "bytes": 529453,
+      "handshake_ms": 877.618,
+      "total_ms": 1326.642
+    }
+  ],
+  "negative": [
+    {
+      "js": false,
+      "case": "session",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "manifest",
+      "expected": "A.bind",
+      "observed": "A.bind"
+    },
+    {
+      "js": false,
+      "case": "offer",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": false,
+      "case": "proof",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "u",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "expired",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "revoked",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "twice",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "reuse",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "duplicate",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "one",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "none",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "deny-A",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "transport-A",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "changed-A",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "deny-B",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "transport-B",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "changed-B",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "deny-1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "transport-1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "changed-1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "deny-2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": false,
+      "case": "transport-2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": false,
+      "case": "changed-2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": false,
+      "case": "deny-3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": false,
+      "case": "transport-3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": false,
+      "case": "changed-3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": false,
+      "case": "ticket1",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": false,
+      "case": "ack1",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "deposit1",
+      "expected": "1.store",
+      "observed": "1.store"
+    },
+    {
+      "js": false,
+      "case": "vote1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "decision1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "grant1",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "ticket2",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": false,
+      "case": "ack2",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "deposit2",
+      "expected": "2.store",
+      "observed": "2.store"
+    },
+    {
+      "js": false,
+      "case": "vote2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": false,
+      "case": "decision2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": false,
+      "case": "grant2",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "ticket3",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": false,
+      "case": "ack3",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": false,
+      "case": "deposit3",
+      "expected": "3.store",
+      "observed": "3.store"
+    },
+    {
+      "js": false,
+      "case": "vote3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": false,
+      "case": "decision3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": false,
+      "case": "grant3",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "h1.0",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.4",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.5",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.37",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.69",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.101",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.133",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.1317",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.5831",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.5863",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h1.5910",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "h2.0",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.4",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.5",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.53",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.85",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.1173",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.10151",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.10183",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h2.10230",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "h3.0",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": false,
+      "case": "h3.4",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": false,
+      "case": "h3.5",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": false,
+      "case": "h3.53",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": false,
+      "case": "h4.0",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": false,
+      "case": "h4.4",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": false,
+      "case": "h4.5",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": false,
+      "case": "h4.53",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": false,
+      "case": "record.0",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.4",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.5",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.53",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.54",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.58",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.62",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "record.5844",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "absent1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "mismatch1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "primary1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "second1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "downgrade1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "absent2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "mismatch2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "primary2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "second2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "downgrade2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": false,
+      "case": "sibling1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": false,
+      "case": "noA",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "staleA",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "alterA",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": false,
+      "case": "noB",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "alterB",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "swap",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "alterWA",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": false,
+      "case": "input-0",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "input-4093",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": false,
+      "case": "abort-0",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-1",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-2",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-3",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-4",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-5",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-6",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-7",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": false,
+      "case": "abort-8",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "session",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "manifest",
+      "expected": "A.bind",
+      "observed": "A.bind"
+    },
+    {
+      "js": true,
+      "case": "offer",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": true,
+      "case": "proof",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "u",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "expired",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "revoked",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "twice",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "reuse",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "duplicate",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "one",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "none",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "deny-A",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "transport-A",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "changed-A",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "deny-B",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "transport-B",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "changed-B",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "deny-1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "transport-1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "changed-1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "deny-2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": true,
+      "case": "transport-2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": true,
+      "case": "changed-2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": true,
+      "case": "deny-3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": true,
+      "case": "transport-3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": true,
+      "case": "changed-3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": true,
+      "case": "ticket1",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": true,
+      "case": "ack1",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "deposit1",
+      "expected": "1.store",
+      "observed": "1.store"
+    },
+    {
+      "js": true,
+      "case": "vote1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "decision1",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "grant1",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "ticket2",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": true,
+      "case": "ack2",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "deposit2",
+      "expected": "2.store",
+      "observed": "2.store"
+    },
+    {
+      "js": true,
+      "case": "vote2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": true,
+      "case": "decision2",
+      "expected": "2.witness",
+      "observed": "2.witness"
+    },
+    {
+      "js": true,
+      "case": "grant2",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "ticket3",
+      "expected": "B.collect",
+      "observed": "B.collect"
+    },
+    {
+      "js": true,
+      "case": "ack3",
+      "expected": "A.sender",
+      "observed": "A.sender"
+    },
+    {
+      "js": true,
+      "case": "deposit3",
+      "expected": "3.store",
+      "observed": "3.store"
+    },
+    {
+      "js": true,
+      "case": "vote3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": true,
+      "case": "decision3",
+      "expected": "3.witness",
+      "observed": "3.witness"
+    },
+    {
+      "js": true,
+      "case": "grant3",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "h1.0",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.4",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.5",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.37",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.69",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.101",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.133",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.1317",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.5831",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.5863",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h1.5910",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "h2.0",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.4",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.5",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.53",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.85",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.1173",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.10151",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.10183",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h2.10230",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "h3.0",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": true,
+      "case": "h3.4",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": true,
+      "case": "h3.5",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": true,
+      "case": "h3.53",
+      "expected": "B.handshake.finish",
+      "observed": "B.handshake.finish"
+    },
+    {
+      "js": true,
+      "case": "h4.0",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": true,
+      "case": "h4.4",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": true,
+      "case": "h4.5",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": true,
+      "case": "h4.53",
+      "expected": "A.handshake.accept",
+      "observed": "A.handshake.accept"
+    },
+    {
+      "js": true,
+      "case": "record.0",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.4",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.5",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.53",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.54",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.58",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.62",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "record.5844",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "absent1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "mismatch1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "primary1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "second1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "downgrade1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "absent2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "mismatch2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "primary2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "second2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "downgrade2",
+      "expected": "A.handshake.confirm",
+      "observed": "A.handshake.confirm"
+    },
+    {
+      "js": true,
+      "case": "sibling1",
+      "expected": "B.batch.2",
+      "observed": "B.batch.2"
+    },
+    {
+      "js": true,
+      "case": "noA",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "staleA",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "alterA",
+      "expected": "B.receiver",
+      "observed": "B.receiver"
+    },
+    {
+      "js": true,
+      "case": "noB",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "alterB",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "swap",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "alterWA",
+      "expected": "1.witness",
+      "observed": "1.witness"
+    },
+    {
+      "js": true,
+      "case": "input-0",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "input-4093",
+      "expected": "A.offer",
+      "observed": "A.offer"
+    },
+    {
+      "js": true,
+      "case": "abort-0",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-1",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-2",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-3",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-4",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-5",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-6",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-7",
+      "expected": "B.release",
+      "observed": "B.release"
+    },
+    {
+      "js": true,
+      "case": "abort-8",
+      "expected": "B.release",
+      "observed": "B.release"
+    }
+  ],
+  "sharing": {
+    "public_mask": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "public_pads": [
+      "1718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f30313233343536",
+      "4142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f60",
+      "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f"
+    ],
+    "fragments": {
+      "1": "1718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435364142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f60",
+      "2": "17191b191f191b1917292b292f292b2937393b393f393b3937292b292f292b29707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "3": "414341474143414f414341474143415f414341474143414f414341474143417f7070707070707070707070707070707090909090909090909090909090909090"
+    }
+  },
+  "duration_scope": "Wall clock after generating credentials and before cleanup. Includes loopback host calls and local process IPC. Excludes real network delay.",
+  "environment": {
+    "python": "3.13.7",
+    "node": "v22.18.0",
+    "cryptography": "51.0.1",
+    "os": "Windows"
+  }
+}

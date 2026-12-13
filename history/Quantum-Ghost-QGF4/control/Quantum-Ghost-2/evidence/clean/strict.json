@@ -1,0 +1,15 @@
+{
+  "pages": 257,
+  "size": 1048576,
+  "seconds": 452.818268899995,
+  "sha384": "3028657fe99caf3d8ae811b4b9391f278be469b30479c2f2a05630bdd084052e37726a65ce6c2e27bdacc757f9dcdb96",
+  "generated": 136069421,
+  "routed": 135921389,
+  "unicast": 246415712,
+  "enrollment": 15178420,
+  "permit": 10045359,
+  "full_seconds": 452.8192468000052,
+  "python_peak": 1131038,
+  "backend": "OpenSSL 3.5.8 25 Aug 2026",
+  "plan": "53c22d3249a3a68ba7a74d52fe124f4e671444a1296398bcd273529f83bcb94b"
+}

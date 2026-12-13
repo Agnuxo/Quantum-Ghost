@@ -1,0 +1,222 @@
+[
+  {
+    "scene": 0,
+    "title": "Quantum Ghost Live",
+    "first": 0.0,
+    "second": 4.382,
+    "end": 7.625,
+    "words": [
+      "Suppose I show you the end of a journey.",
+      "Could you tell me which route was taken?"
+    ]
+  },
+  {
+    "scene": 1,
+    "title": "The missing history",
+    "first": 7.625,
+    "second": 12.390333333333333,
+    "end": 19.416666666666668,
+    "words": [
+      "For a quantum system, the answer can be surprisingly simple.",
+      "If two routes produce exactly the same state, no measurement of that state alone can tell them apart."
+    ]
+  },
+  {
+    "scene": 2,
+    "title": "Three registers",
+    "first": 19.416666666666668,
+    "second": 24.502000000000002,
+    "end": 31.125,
+    "words": [
+      "So Francisco Angulo de Lafuente asked a different question.",
+      "What changes if two people make their choices only after a shared state has been prepared?"
+    ]
+  },
+  {
+    "scene": 3,
+    "title": "A hidden sign",
+    "first": 31.125,
+    "second": 36.53033333333333,
+    "end": 42.958333333333336,
+    "words": [
+      "Picture three quantum registers. Alice holds two. Bob holds one.",
+      "A single bit is encoded in the relative phase between two parts of their shared state."
+    ]
+  },
+  {
+    "scene": 4,
+    "title": "A partial view",
+    "first": 42.958333333333336,
+    "second": 49.729000000000006,
+    "end": 54.25,
+    "words": [
+      "Look at any one register, or even a pair, at a single step in the ideal calculation.",
+      "Both values of that hidden bit look exactly alike."
+    ]
+  },
+  {
+    "scene": 5,
+    "title": "The messenger",
+    "first": 54.25,
+    "second": 58.67400000000001,
+    "end": 66.16666666666667,
+    "words": [
+      "Now Alice and Bob each receive four random bits.",
+      "One of Alice’s registers becomes a messenger. It travels to Bob and back, once for each pair of bits."
+    ]
+  },
+  {
+    "scene": 6,
+    "title": "A worked example",
+    "first": 66.16666666666667,
+    "second": 70.33466666666668,
+    "end": 79.20833333333333,
+    "words": [
+      "Here, only the second column contains two ones.",
+      "That coincidence reverses the sign. Combining the three final readings reveals the change, if we know the starting sign."
+    ]
+  },
+  {
+    "scene": 7,
+    "title": "When the link is silent",
+    "first": 79.20833333333333,
+    "second": 84.571,
+    "end": 91.83333333333333,
+    "words": [
+      "What if the two players cannot communicate after receiving their inputs?",
+      "Even with prior entanglement, their best possible score in this game is sixty two and a half per cent."
+    ]
+  },
+  {
+    "scene": 8,
+    "title": "The decisive control",
+    "first": 91.83333333333333,
+    "second": 99.07333333333334,
+    "end": 106.45833333333333,
+    "words": [
+      "The ideal messenger reaches a hundred per cent across all two hundred and fifty six input pairs.",
+      "But give a classical messenger the same opportunities to communicate, and it reaches a hundred per cent too."
+    ]
+  },
+  {
+    "scene": 9,
+    "title": "A second route",
+    "first": 106.45833333333333,
+    "second": 112.73833333333333,
+    "end": 119.41666666666667,
+    "words": [
+      "Bring both inputs together, and we can prepare the very same final state directly.",
+      "The experiment tells us when communication matters. It cannot certify a unique journey."
+    ]
+  },
+  {
+    "scene": 10,
+    "title": "What is lost?",
+    "first": 119.41666666666667,
+    "second": 126.614,
+    "end": 134.33333333333334,
+    "words": [
+      "Now introduce simulated noise and loss. Count every attempt, including the missing messages.",
+      "With mild noise, nearly eighty eight per cent succeed. Under stress, that falls to forty seven per cent."
+    ]
+  },
+  {
+    "scene": 11,
+    "title": "A separate experiment",
+    "first": 134.33333333333334,
+    "second": 139.78133333333332,
+    "end": 145.58333333333334,
+    "words": [
+      "On ordinary computers, a related question has a practical answer.",
+      "Can we make the release of a document depend on a third, independent decision?"
+    ]
+  },
+  {
+    "scene": 12,
+    "title": "Three approvals",
+    "first": 145.58333333333334,
+    "second": 151.82066666666665,
+    "end": 159.25,
+    "words": [
+      "The sender encrypts a test document. The recipient receives an encrypted envelope.",
+      "A separate custodian holds a temporary share of the key. Each party must approve the same transaction."
+    ]
+  },
+  {
+    "scene": 13,
+    "title": "The cost of a veto",
+    "first": 159.25,
+    "second": 164.56999999999996,
+    "end": 171.91666666666666,
+    "words": [
+      "Withhold that last share, and the recipient cannot complete the exchange.",
+      "Lose it too soon, and access may be lost for good. The sender must also give up any retained copies."
+    ]
+  },
+  {
+    "scene": 14,
+    "title": "Across platforms",
+    "first": 171.91666666666666,
+    "second": 178.6873333333333,
+    "end": 186.75,
+    "words": [
+      "Two implementations use post quantum algorithms for key establishment and signatures.",
+      "In twenty eight arrangements of software roles, all eighty four authorised transfers recovered the expected bytes."
+    ]
+  },
+  {
+    "scene": 15,
+    "title": "Testing refusal",
+    "first": 186.75,
+    "second": 191.60066666666665,
+    "end": 200.66666666666666,
+    "words": [
+      "Then came one hundred and sixty eight requests that should fail.",
+      "Every one was rejected at the expected step. These controlled tests leave a real deployment to be independently assessed."
+    ]
+  },
+  {
+    "scene": 16,
+    "title": "A larger object",
+    "first": 200.66666666666666,
+    "second": 207.65066666666664,
+    "end": 213.04166666666666,
+    "words": [
+      "For larger objects, only a small, secret capsule needs to pass through the approval process.",
+      "The largest test carried sixty four mebibytes of synthetic data."
+    ]
+  },
+  {
+    "scene": 17,
+    "title": "A quorum of witnesses",
+    "first": 213.04166666666666,
+    "second": 219.06566666666663,
+    "end": 228.0,
+    "words": [
+      "A second experimental design changes the cost of losing a custodian.",
+      "All three witnesses take part in the setup. Once that is complete, any two can authorise release, alongside Alice and Bob."
+    ]
+  },
+  {
+    "scene": 18,
+    "title": "The price of redundancy",
+    "first": 228.0,
+    "second": 237.65066666666664,
+    "end": 243.91666666666666,
+    "words": [
+      "With fresh hybrid channels, the new design completed twenty one transfers and rejected all one hundred and seventy six negative cases.",
+      "It used nearly a quarter of a million protocol bytes, even for one byte of content."
+    ]
+  },
+  {
+    "scene": 19,
+    "title": "An open experiment",
+    "first": 243.91666666666666,
+    "second": 249.5353333333333,
+    "end": 261.3333333333333,
+    "words": [
+      "The code, measurements and mathematical argument are open for inspection.",
+      "The next step is independent replication. Can another team recover the same results, starting from the specification alone?"
+    ]
+  }
+]

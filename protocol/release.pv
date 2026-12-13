@@ -1,0 +1,81 @@
+(* QGO1 | MIT | Francisco Angulo de Lafuente
+ One object, two witness keys, one accepted context and an unrelated past context.
+ Private constructors represent trusted journal predicates. Ideal authenticated channels.
+ This proof does not model OS state, physical devices or concrete cryptographic libraries. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun left(bitstring):bitstring [private].
+fun right(bitstring):bitstring [private].
+fun h(bitstring):bitstring.
+fun enc(bitstring,bitstring):bitstring.
+reduc forall m:bitstring,k:bitstring; dec(enc(m,k),k)=m.
+fun derive(bitstring,bitstring):bitstring.
+fun master(bitstring,bitstring,bitstring,bitstring):bitstring.
+free file:bitstring [private].
+free w1,w2,a,b:bitstring.
+event verified(bitstring).
+event granted(bitstring,bitstring).
+event reservedL(bitstring).
+event reservedR(bitstring).
+event accepted(bitstring).
+event opened(bitstring).
+event sealed(bitstring).
+event done().
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(verified(t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(a,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(b,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(w1,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(granted(w2,t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(reservedL(t)).
+query t:bitstring; inj-event(accepted(t)) ==> inj-event(reservedR(t)).
+query t:bitstring; inj-event(opened(t)) ==> inj-event(sealed(t)).
+query attacker(file).
+query event(done()).
+process
+ new auth:sk; new sa:sk; new sb:sk; new s1:sk; new s2:sk;
+ new x:bitstring; new y:bitstring; new part1:bitstring; new part2:bitstring;
+ new c1:bitstring; new c2:bitstring; new key:bitstring;
+ new link1:bitstring; new link2:bitstring;
+ new oid:bitstring; new tx:bitstring; new challenge:bitstring; new old:bitstring;
+ let blob=enc(file,derive(key,oid)) in
+ let capsule=enc(key,master(x,y,part1,part2)) in
+ let ticket1=enc(part1,c1) in let ticket2=enc(part2,c2) in
+ let ctx=h((oid,tx,challenge,h(blob),capsule,ticket1,ticket2)) in
+ event sealed(blob);
+ out(net,(blob,ctx,oid,capsule,ticket1,ticket2,pub(auth),pub(sa),pub(sb),pub(s1),pub(s2)));
+ out(net,(sign(old,auth),sign(old,sa),sign(old,sb),sign(old,s1),sign(old,s2),left(old),right(old)));
+ (
+   ( event verified(ctx); out(net,sign(ctx,auth)) )
+ | ( event granted(a,ctx); out(net,sign(ctx,sa)) )
+ | ( event granted(b,ctx); out(net,sign(ctx,sb)) )
+ | ( event granted(w1,ctx); out(net,sign(ctx,s1)) )
+ | ( event granted(w2,ctx); out(net,sign(ctx,s2)) )
+ | ( event reservedL(ctx); out(net,left(ctx)) )
+ | ( event reservedR(ctx); out(net,right(ctx)) )
+ | ( in(net,(permit:bitstring,voteA:bitstring,voteB:bitstring,one:bitstring,two:bitstring,l:bitstring,r:bitstring,candidate:bitstring));
+     if verify(permit,pub(auth))=ctx then
+     if verify(voteA,pub(sa))=ctx then
+     if verify(voteB,pub(sb))=ctx then
+     if verify(one,pub(s1))=ctx then
+     if verify(two,pub(s2))=ctx then
+     if l=left(ctx) then
+     if r=right(ctx) then
+     event accepted(ctx);
+     new f1:bitstring; new f2:bitstring; new b1:bitstring; new b2:bitstring;
+     let box1=enc((f1,enc(c1,derive((b1,f1),ctx))),link1) in
+     let box2=enc((f2,enc(c2,derive((b2,f2),ctx))),link2) in
+     out(net,(box1,box2));
+     let (u:bitstring,z:bitstring)=dec(box1,link1) in
+     let (v:bitstring,q:bitstring)=dec(box2,link2) in
+     let j=dec(ticket1,dec(z,derive((b1,u),ctx))) in
+     let k=dec(ticket2,dec(q,derive((b2,v),ctx))) in
+     let recovered=dec(capsule,master(x,y,j,k)) in
+     if h(candidate)=h(blob) then
+     event opened(candidate);
+     let result=dec(candidate,derive(recovered,oid)) in
+     if result=file then event done() )
+ )

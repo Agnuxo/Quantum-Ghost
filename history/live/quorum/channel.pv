@@ -1,0 +1,61 @@
+(* Francisco Angulo de Lafuente. MIT. QGP2 idealised four-flight agreement.
+   One ordered pair with pinned keys. Hybrid is a single ideal KEM.
+   No corruption oracle. Signature verification reveals the signed content. *)
+free net:channel.
+type sk.
+type pk.
+type dk.
+type ek.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun encapkey(dk):ek.
+fun encaps(bitstring,ek):bitstring.
+reduc forall s:bitstring,k:dk; decaps(encaps(s,encapkey(k)),k)=s.
+fun hash(bitstring):bitstring.
+fun mac(bitstring,bitstring):bitstring.
+free one,two,three,four:bitstring.
+event reply(bitstring).
+event confirm(bitstring).
+event finish(bitstring).
+event accept(bitstring).
+event sessionSecret(bitstring).
+query t:bitstring; inj-event(accept(t)) ==> inj-event(finish(t)).
+query t:bitstring; inj-event(finish(t)) ==> inj-event(confirm(t)).
+query t:bitstring; inj-event(confirm(t)) ==> inj-event(reply(t)).
+query k:bitstring; event(sessionSecret(k)) && attacker(k).
+query t:bitstring; event(accept(t)).
+process
+ new a:sk; new b:sk; new context:bitstring;
+ let pa=pub(a) in let pb=pub(b) in
+ out(net,(context,pa,pb));
+ (
+  (!(
+    new x:dk; new ni:bitstring;
+    let m1=sign((one,pa,pb,context,ni,encapkey(x)),a) in
+    out(net,m1);
+    in(net,m2:bitstring);
+    let (=two,=hash(m1),nr:bitstring,ct:bitstring)=verify(m2,pb) in
+    let s=decaps(ct,x) in
+    let t=hash((m1,m2)) in
+    let m3=mac((three,t),s) in
+    event confirm(t);
+    out(net,m3);
+    in(net,=mac((four,t,m3),s));
+    event accept(t)
+  )) |
+  (!(
+    in(net,u:bitstring);
+    let (=one,=pa,=pb,=context,n:bitstring,k:ek)=verify(u,pa) in
+    new r:bitstring;new key:bitstring;
+    let v=sign((two,hash(u),r,encaps(key,k)),b) in
+    let transcript=hash((u,v)) in
+    event sessionSecret(key);
+    event reply(transcript);
+    out(net,v);
+    let z=mac((three,transcript),key) in
+    in(net,=z);
+    event finish(transcript);
+    out(net,mac((four,transcript,z),key))
+  ))
+ )

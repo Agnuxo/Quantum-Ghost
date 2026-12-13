@@ -1,0 +1,23 @@
+test_altered_record_every_step (__main__.Checks.test_altered_record_every_step) ... ok
+test_authenticated_malformed_records (__main__.Checks.test_authenticated_malformed_records) ... ok
+test_concurrent_grant (__main__.Checks.test_concurrent_grant) ... ok
+test_context_binding_same_pins (__main__.Checks.test_context_binding_same_pins) ... ok
+test_cross_session_message_and_reorder (__main__.Checks.test_cross_session_message_and_reorder) ... ok
+test_duplicate_grant (__main__.Checks.test_duplicate_grant) ... ok
+test_exact_delivery_and_single_read (__main__.Checks.test_exact_delivery_and_single_read) ... ok
+test_expiry_and_backward_clock (__main__.Checks.test_expiry_and_backward_clock) ... ok
+test_expiry_during_seal (__main__.Checks.test_expiry_during_seal) ... ok
+test_loss_before_release (__main__.Checks.test_loss_before_release) ... ok
+test_no_implicit_consent (__main__.Checks.test_no_implicit_consent) ... ok
+test_no_partial_output (__main__.Checks.test_no_partial_output) ... ok
+test_reject_equal_pins_and_bad_lengths (__main__.Checks.test_reject_equal_pins_and_bad_lengths) ... ok
+test_stale_review_and_swapped_roles (__main__.Checks.test_stale_review_and_swapped_roles) ... ok
+test_two_share_versus_three (__main__.Checks.test_two_share_versus_three) ... ok
+test_unavailable_grant_is_not_reissued (__main__.Checks.test_unavailable_grant_is_not_reissued) ... ok
+test_valid_transport_wrong_share (__main__.Checks.test_valid_transport_wrong_share) ... ok
+test_wrong_transaction (__main__.Checks.test_wrong_transaction) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.314s
+
+OK

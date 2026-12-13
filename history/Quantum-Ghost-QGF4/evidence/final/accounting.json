@@ -1,0 +1,51 @@
+{
+  "delivery": [
+    {
+      "attempts": [
+        "12"
+      ],
+      "attachment_resolutions": [
+        5
+      ],
+      "planned_direct": 768751,
+      "unresolved_approval_allowance": 0,
+      "control": 94181
+    },
+    {
+      "attempts": [
+        "12",
+        "13"
+      ],
+      "attachment_resolutions": [
+        3,
+        5
+      ],
+      "planned_direct": 1498354,
+      "unresolved_approval_allowance": 78002,
+      "control": 188362
+    },
+    {
+      "attempts": [
+        "12",
+        "13",
+        "23"
+      ],
+      "attachment_resolutions": [
+        3,
+        3,
+        5
+      ],
+      "planned_direct": 2227957,
+      "unresolved_approval_allowance": 156004,
+      "control": 282543
+    }
+  ],
+  "cleanup": {
+    "error": true,
+    "final_name": true,
+    "private_link": true,
+    "same_file": true,
+    "both_committed": true,
+    "retry_denied": true
+  }
+}

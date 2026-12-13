@@ -1,0 +1,444 @@
+{
+  "plan": "2e7f9dba63027333280d8e85e3475b6aa4459da5738c34e0bc8dd3b0a857e5b5",
+  "python": "3.13.7",
+  "crypto": "51.0.1",
+  "pqcrypto": "1.0.0",
+  "backend": "OpenSSL 3.5.8 25 Aug 2026",
+  "warm": [
+    {
+      "pages": 1,
+      "size": 1,
+      "seconds": 1.799664699996356,
+      "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+      "generated": 456307,
+      "unicast": 768751,
+      "control": 94181,
+      "single_copy": 456307,
+      "elapsed_ms": 1800.0800000008894,
+      "arm": "QG22",
+      "pair": "12"
+    },
+    {
+      "consents": 1,
+      "attempts": 1,
+      "replacements": 0,
+      "signers": 4,
+      "unicast": 768751,
+      "single_copy": 456307,
+      "control": 94181,
+      "openings": 1,
+      "pages": 1,
+      "size": 1,
+      "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+      "seconds": 3.532692600012524,
+      "elapsed_ms": 3532.9071000014665,
+      "arm": "QGF4",
+      "pair": "12"
+    }
+  ],
+  "blocks": [
+    {
+      "QG22": {
+        "pages": 1,
+        "size": 1,
+        "seconds": 1.912478899990674,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1912.8341000032378,
+        "arm": "QG22",
+        "pair": "12"
+      },
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "seconds": 3.728498500000569,
+        "elapsed_ms": 3728.6929999972926,
+        "arm": "QGF4",
+        "pair": "12"
+      }
+    },
+    {
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1063,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "seconds": 4.05677629999991,
+        "elapsed_ms": 4056.977400003234,
+        "arm": "QGF4",
+        "pair": "13"
+      },
+      "QG22": {
+        "pages": 1,
+        "size": 1063,
+        "seconds": 2.0931455999962054,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 2093.526100012241,
+        "arm": "QG22",
+        "pair": "13"
+      }
+    },
+    {
+      "QG22": {
+        "pages": 1,
+        "size": 4092,
+        "seconds": 2.0903716000029817,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 2090.7558999897446,
+        "arm": "QG22",
+        "pair": "23"
+      },
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 4092,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "seconds": 2.942526099999668,
+        "elapsed_ms": 2942.7359999972396,
+        "arm": "QGF4",
+        "pair": "23"
+      }
+    },
+    {
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1063,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "seconds": 3.867193500002031,
+        "elapsed_ms": 3867.385000005015,
+        "arm": "QGF4",
+        "pair": "12"
+      },
+      "QG22": {
+        "pages": 1,
+        "size": 1063,
+        "seconds": 1.907410499989055,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1907.777000000351,
+        "arm": "QG22",
+        "pair": "12"
+      }
+    },
+    {
+      "QG22": {
+        "pages": 1,
+        "size": 4092,
+        "seconds": 1.5989972999959718,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1599.3338999978732,
+        "arm": "QG22",
+        "pair": "13"
+      },
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 4092,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "seconds": 3.5615776000049664,
+        "elapsed_ms": 3561.80760001007,
+        "arm": "QGF4",
+        "pair": "13"
+      }
+    },
+    {
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "seconds": 3.668781999993371,
+        "elapsed_ms": 3668.9813999983016,
+        "arm": "QGF4",
+        "pair": "23"
+      },
+      "QG22": {
+        "pages": 1,
+        "size": 1,
+        "seconds": 1.9941599000012502,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1994.5167999976547,
+        "arm": "QG22",
+        "pair": "23"
+      }
+    },
+    {
+      "QG22": {
+        "pages": 1,
+        "size": 4092,
+        "seconds": 1.9150169999920763,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1915.384499996435,
+        "arm": "QG22",
+        "pair": "12"
+      },
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 4092,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "seconds": 3.792432000002009,
+        "elapsed_ms": 3792.636800004402,
+        "arm": "QGF4",
+        "pair": "12"
+      }
+    },
+    {
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "seconds": 3.616352699988056,
+        "elapsed_ms": 3616.5492000000086,
+        "arm": "QGF4",
+        "pair": "13"
+      },
+      "QG22": {
+        "pages": 1,
+        "size": 1,
+        "seconds": 1.6245407000096748,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1624.9207999935606,
+        "arm": "QG22",
+        "pair": "13"
+      }
+    },
+    {
+      "QG22": {
+        "pages": 1,
+        "size": 1063,
+        "seconds": 2.010628199990606,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 2011.061899989727,
+        "arm": "QG22",
+        "pair": "23"
+      },
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1063,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "seconds": 3.8972677000128897,
+        "elapsed_ms": 3897.4732999922708,
+        "arm": "QGF4",
+        "pair": "23"
+      }
+    },
+    {
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "seconds": 3.496247700008098,
+        "elapsed_ms": 3496.4385999919614,
+        "arm": "QGF4",
+        "pair": "12"
+      },
+      "QG22": {
+        "pages": 1,
+        "size": 1,
+        "seconds": 1.650688000008813,
+        "sha384": "bec021b4f368e3069134e012c2b4307083d3a9bdd206e24e5f0d86e13d6636655933ec2b413465966817a9c208a11717",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1651.0700000071665,
+        "arm": "QG22",
+        "pair": "12"
+      }
+    },
+    {
+      "QG22": {
+        "pages": 1,
+        "size": 1063,
+        "seconds": 1.7980615999986185,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1798.4581000055186,
+        "arm": "QG22",
+        "pair": "13"
+      },
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 1063,
+        "sha384": "345826df53e778081d3b53413a8b43525c79de6d4836f043ba90b73ab1ef7b89a84cf45f36a9c5ae5535995442358c8f",
+        "seconds": 3.3795317000040086,
+        "elapsed_ms": 3379.738899995573,
+        "arm": "QGF4",
+        "pair": "13"
+      }
+    },
+    {
+      "QGF4": {
+        "consents": 1,
+        "attempts": 1,
+        "replacements": 0,
+        "signers": 4,
+        "unicast": 768751,
+        "single_copy": 456307,
+        "control": 94181,
+        "openings": 1,
+        "pages": 1,
+        "size": 4092,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "seconds": 3.564930099993944,
+        "elapsed_ms": 3565.181099998881,
+        "arm": "QGF4",
+        "pair": "23"
+      },
+      "QG22": {
+        "pages": 1,
+        "size": 4092,
+        "seconds": 1.7935158000036608,
+        "sha384": "97381d261a7be4a1c2200881cb0d0295f355b2b68d39b4b2532ad2e07085b1570f4b53e37d9fcf57d4ebd00a69606b8c",
+        "generated": 456307,
+        "unicast": 768751,
+        "control": 94181,
+        "single_copy": 456307,
+        "elapsed_ms": 1793.874399998458,
+        "arm": "QG22",
+        "pair": "23"
+      }
+    }
+  ],
+  "summary": {
+    "range_median_ms": {
+      "QG22": [
+        1599.3338999978732,
+        1910.3055500017945,
+        2093.526100012241
+      ],
+      "QGF4": [
+        2942.7359999972396,
+        3642.765299999155,
+        4056.977400003234
+      ]
+    },
+    "paired_median_ms": 1861.310449996381,
+    "interval_ms": [
+      1722.885650000535,
+      1961.0408500084304
+    ]
+  }
+}

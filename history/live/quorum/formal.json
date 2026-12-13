@@ -1,0 +1,22 @@
+{
+  "tool": "ProVerif 2.05",
+  "scope": "Two separate idealised models. Public adversarial network, no corruption queries.",
+  "channel": [
+    "RESULT inj-event(accept(t_1)) ==> inj-event(finish(t_1)) is true.",
+    "RESULT inj-event(finish(t_1)) ==> inj-event(confirm(t_1)) is true.",
+    "RESULT inj-event(confirm(t_1)) ==> inj-event(reply(t_1)) is true.",
+    "RESULT not (event(sessionSecret(k_1)) && attacker(k_1)) is true.",
+    "RESULT not event(accept(t_1)) is false."
+  ],
+  "release": [
+    "RESULT inj-event(released(x)) ==> inj-event(votedA(x)) is true.",
+    "RESULT inj-event(released(x)) ==> inj-event(votedB(x)) is true.",
+    "RESULT inj-event(released(x)) ==> inj-event(voted1(x)) is true.",
+    "RESULT inj-event(released(x)) ==> inj-event(voted2(x)) is true.",
+    "RESULT not (event(wrapped(c)) && attacker(c)) is true.",
+    "RESULT not event(released(x)) is false."
+  ],
+  "omit_both_B_checks": "RESULT inj-event(released(x)) ==> inj-event(votedB(x)) is false.",
+  "disclose_wrapping_key": "RESULT not (event(wrapped(c)) && attacker(c)) is false.",
+  "omit_second_grant": "RESULT inj-event(released(x)) ==> inj-event(voted2(x)) is false."
+}

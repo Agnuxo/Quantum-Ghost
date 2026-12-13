@@ -1,0 +1,847 @@
+{
+  "host": "Windows",
+  "python": "3.13.7",
+  "remote": false,
+  "positive": [
+    {
+      "pair": "12",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 25.7069,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "12",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 27.214,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "12",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 32.1721,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "13",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 27.7616,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "13",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 27.9845,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "13",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 26.9998,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "23",
+      "n": 1,
+      "digest": "e77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+      "elapsed_ms": 28.3465,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "23",
+      "n": 1063,
+      "digest": "9ea5bc09043355f0dba1d1c5f5e95e7692d3953dea096b48891b976d83020773",
+      "elapsed_ms": 24.989,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    },
+    {
+      "pair": "23",
+      "n": 4092,
+      "digest": "1ccb31f62ef55bdcf42de905aa0753c2a4cec488c5222da107a7bed868f18750",
+      "elapsed_ms": 23.709,
+      "generated": 134840,
+      "routed": 121116,
+      "consent_count": 4
+    }
+  ],
+  "replays_denied": 9,
+  "repeat_release_denied": 9,
+  "post_recovery_pairs": [
+    "12",
+    "13",
+    "23"
+  ],
+  "summary": {
+    "n": 30,
+    "median_ms": 2.9418499999999996,
+    "p95_ms": 3.4447,
+    "maximum_ms": 3.5893
+  },
+  "retirements": [
+    {
+      "epoch": 10,
+      "pair": "12",
+      "signature_ms": 0.3578,
+      "durable_ms": 3.0158,
+      "dispatch_ms": {
+        "A": 0.669,
+        "B": 0.9654,
+        "1": 1.2643,
+        "2": 1.5758,
+        "3": 1.6454
+      },
+      "ack_ms": {
+        "A": 1.2556,
+        "B": 1.4229,
+        "1": 1.7988,
+        "2": 1.9628,
+        "3": 2.0577
+      },
+      "all_confirmed_ms": 3.0276,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 11,
+      "pair": "13",
+      "signature_ms": 0.4624,
+      "durable_ms": 2.9642,
+      "dispatch_ms": {
+        "A": 0.7493,
+        "B": 0.9823,
+        "1": 1.2527,
+        "2": 1.5415,
+        "3": 1.6155
+      },
+      "ack_ms": {
+        "A": 1.2457,
+        "B": 1.4251,
+        "1": 1.7423,
+        "2": 1.9086,
+        "3": 2.0242
+      },
+      "all_confirmed_ms": 2.9741,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 12,
+      "pair": "23",
+      "signature_ms": 0.2073,
+      "durable_ms": 2.6311,
+      "dispatch_ms": {
+        "A": 0.5306,
+        "B": 0.7762,
+        "1": 1.015,
+        "2": 1.3024,
+        "3": 1.3562
+      },
+      "ack_ms": {
+        "A": 1.0074,
+        "B": 1.1812,
+        "1": 1.5272,
+        "2": 1.6894,
+        "3": 1.8316
+      },
+      "all_confirmed_ms": 2.6411,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 13,
+      "pair": "12",
+      "signature_ms": 0.2736,
+      "durable_ms": 2.6957,
+      "dispatch_ms": {
+        "A": 0.4902,
+        "B": 0.7493,
+        "1": 1.06,
+        "2": 1.1432,
+        "3": 1.4475
+      },
+      "ack_ms": {
+        "A": 0.8757,
+        "B": 1.2825,
+        "1": 1.7045,
+        "2": 1.6148,
+        "3": 1.9148
+      },
+      "all_confirmed_ms": 2.7061,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 14,
+      "pair": "13",
+      "signature_ms": 0.3289,
+      "durable_ms": 2.8062,
+      "dispatch_ms": {
+        "A": 0.5568,
+        "B": 0.8285,
+        "1": 1.0764,
+        "2": 1.3727,
+        "3": 1.4411
+      },
+      "ack_ms": {
+        "A": 1.0682,
+        "B": 1.1948,
+        "1": 1.5551,
+        "2": 1.7784,
+        "3": 1.8786
+      },
+      "all_confirmed_ms": 2.8169,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 15,
+      "pair": "23",
+      "signature_ms": 0.4374,
+      "durable_ms": 2.8624,
+      "dispatch_ms": {
+        "A": 0.6946,
+        "B": 0.9689,
+        "1": 1.2289,
+        "2": 1.5331,
+        "3": 1.5974
+      },
+      "ack_ms": {
+        "A": 1.2205,
+        "B": 1.4091,
+        "1": 1.8238,
+        "2": 2.0011,
+        "3": 2.0732
+      },
+      "all_confirmed_ms": 2.873,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 16,
+      "pair": "12",
+      "signature_ms": 1.0305,
+      "durable_ms": 3.5794,
+      "dispatch_ms": {
+        "A": 1.2364,
+        "B": 1.4935,
+        "1": 1.759,
+        "2": 2.0867,
+        "3": 2.0298
+      },
+      "ack_ms": {
+        "A": 1.7517,
+        "B": 2.0234,
+        "1": 2.2942,
+        "2": 2.5569,
+        "3": 2.3631
+      },
+      "all_confirmed_ms": 3.5893,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 17,
+      "pair": "13",
+      "signature_ms": 0.9079,
+      "durable_ms": 3.1603,
+      "dispatch_ms": {
+        "A": 1.1413,
+        "B": 1.4162,
+        "1": 1.656,
+        "2": 2.0326,
+        "3": 2.0888
+      },
+      "ack_ms": {
+        "A": 1.6479,
+        "B": 1.8225,
+        "1": 2.0044,
+        "2": 2.4266,
+        "3": 2.6304
+      },
+      "all_confirmed_ms": 3.1704,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 18,
+      "pair": "23",
+      "signature_ms": 0.4328,
+      "durable_ms": 3.0752,
+      "dispatch_ms": {
+        "A": 0.7543,
+        "B": 1.0157,
+        "1": 1.2967,
+        "2": 1.6067,
+        "3": 1.5515
+      },
+      "ack_ms": {
+        "A": 1.2883,
+        "B": 1.544,
+        "1": 1.7923,
+        "2": 2.0781,
+        "3": 1.9871
+      },
+      "all_confirmed_ms": 3.0853,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 19,
+      "pair": "12",
+      "signature_ms": 0.2622,
+      "durable_ms": 2.6883,
+      "dispatch_ms": {
+        "A": 0.5286,
+        "B": 0.7804,
+        "1": 1.0384,
+        "2": 1.3676,
+        "3": 1.4292
+      },
+      "ack_ms": {
+        "A": 1.0297,
+        "B": 1.238,
+        "1": 1.6319,
+        "2": 1.7337,
+        "3": 1.8925
+      },
+      "all_confirmed_ms": 2.6995,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 20,
+      "pair": "13",
+      "signature_ms": 0.2119,
+      "durable_ms": 2.6894,
+      "dispatch_ms": {
+        "A": 0.4947,
+        "B": 0.7335,
+        "1": 0.9639,
+        "2": 1.2572,
+        "3": 1.3266
+      },
+      "ack_ms": {
+        "A": 0.9559,
+        "B": 1.1349,
+        "1": 1.439,
+        "2": 1.6216,
+        "3": 1.7438
+      },
+      "all_confirmed_ms": 2.6992,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 21,
+      "pair": "23",
+      "signature_ms": 0.2536,
+      "durable_ms": 3.0409,
+      "dispatch_ms": {
+        "A": 0.492,
+        "B": 0.8584,
+        "1": 1.1549,
+        "2": 1.4643,
+        "3": 1.5368
+      },
+      "ack_ms": {
+        "A": 1.1473,
+        "B": 1.314,
+        "1": 1.8061,
+        "2": 2.0221,
+        "3": 1.9305
+      },
+      "all_confirmed_ms": 3.0513,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 22,
+      "pair": "12",
+      "signature_ms": 0.21,
+      "durable_ms": 2.8128,
+      "dispatch_ms": {
+        "A": 0.4746,
+        "B": 0.8388,
+        "1": 1.1056,
+        "2": 1.4012,
+        "3": 1.4668
+      },
+      "ack_ms": {
+        "A": 1.098,
+        "B": 1.2889,
+        "1": 1.5888,
+        "2": 1.7872,
+        "3": 1.8998
+      },
+      "all_confirmed_ms": 2.8228,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 23,
+      "pair": "13",
+      "signature_ms": 0.2125,
+      "durable_ms": 2.9885,
+      "dispatch_ms": {
+        "A": 0.5493,
+        "B": 1.0212,
+        "1": 1.2395,
+        "2": 1.5562,
+        "3": 1.6157
+      },
+      "ack_ms": {
+        "A": 1.2312,
+        "B": 1.4351,
+        "1": 1.7212,
+        "2": 1.9386,
+        "3": 2.0541
+      },
+      "all_confirmed_ms": 2.9986,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 24,
+      "pair": "23",
+      "signature_ms": 0.2071,
+      "durable_ms": 2.6547,
+      "dispatch_ms": {
+        "A": 0.5131,
+        "B": 0.7948,
+        "1": 1.0027,
+        "2": 1.3216,
+        "3": 1.3839
+      },
+      "ack_ms": {
+        "A": 0.9955,
+        "B": 1.2003,
+        "1": 1.5566,
+        "2": 1.6623,
+        "3": 1.7488
+      },
+      "all_confirmed_ms": 2.6651,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 25,
+      "pair": "12",
+      "signature_ms": 0.3033,
+      "durable_ms": 2.9133,
+      "dispatch_ms": {
+        "A": 0.5779,
+        "B": 0.8451,
+        "1": 1.1016,
+        "2": 1.4811,
+        "3": 1.4189
+      },
+      "ack_ms": {
+        "A": 1.094,
+        "B": 1.4113,
+        "1": 1.6415,
+        "2": 1.852,
+        "3": 1.9305
+      },
+      "all_confirmed_ms": 2.9225,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 26,
+      "pair": "13",
+      "signature_ms": 0.4918,
+      "durable_ms": 3.1865,
+      "dispatch_ms": {
+        "A": 0.8385,
+        "B": 1.1749,
+        "1": 1.4785,
+        "2": 1.8307,
+        "3": 1.9133
+      },
+      "ack_ms": {
+        "A": 1.4671,
+        "B": 1.7009,
+        "1": 2.0357,
+        "2": 2.271,
+        "3": 2.4162
+      },
+      "all_confirmed_ms": 3.1967,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 27,
+      "pair": "23",
+      "signature_ms": 0.3018,
+      "durable_ms": 2.9517,
+      "dispatch_ms": {
+        "A": 0.5887,
+        "B": 0.8483,
+        "1": 1.1138,
+        "2": 1.4856,
+        "3": 1.423
+      },
+      "ack_ms": {
+        "A": 1.1069,
+        "B": 1.4151,
+        "1": 1.6551,
+        "2": 1.9383,
+        "3": 1.8374
+      },
+      "all_confirmed_ms": 2.9612,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 28,
+      "pair": "12",
+      "signature_ms": 0.3511,
+      "durable_ms": 3.0886,
+      "dispatch_ms": {
+        "A": 0.6273,
+        "B": 0.9277,
+        "1": 1.1886,
+        "2": 1.6168,
+        "3": 1.7079
+      },
+      "ack_ms": {
+        "A": 1.1804,
+        "B": 1.4605,
+        "1": 1.8373,
+        "2": 2.0198,
+        "3": 2.1546
+      },
+      "all_confirmed_ms": 3.0999,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 29,
+      "pair": "13",
+      "signature_ms": 0.407,
+      "durable_ms": 3.3326,
+      "dispatch_ms": {
+        "A": 0.767,
+        "B": 1.0749,
+        "1": 1.3406,
+        "2": 1.6146,
+        "3": 1.993
+      },
+      "ack_ms": {
+        "A": 1.6068,
+        "B": 1.7698,
+        "1": 1.8669,
+        "2": 2.1129,
+        "3": 2.3953
+      },
+      "all_confirmed_ms": 3.3432,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 30,
+      "pair": "23",
+      "signature_ms": 0.8315,
+      "durable_ms": 3.4348,
+      "dispatch_ms": {
+        "A": 1.069,
+        "B": 1.3998,
+        "1": 1.6394,
+        "2": 1.9755,
+        "3": 2.0409
+      },
+      "ack_ms": {
+        "A": 1.6308,
+        "B": 1.8462,
+        "1": 2.1973,
+        "2": 2.4111,
+        "3": 2.4919
+      },
+      "all_confirmed_ms": 3.4447,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 31,
+      "pair": "12",
+      "signature_ms": 0.1583,
+      "durable_ms": 2.9583,
+      "dispatch_ms": {
+        "A": 0.4387,
+        "B": 0.8631,
+        "1": 1.1399,
+        "2": 1.2144,
+        "3": 1.4527
+      },
+      "ack_ms": {
+        "A": 0.9874,
+        "B": 1.4449,
+        "1": 1.656,
+        "2": 1.8193,
+        "3": 1.9344
+      },
+      "all_confirmed_ms": 2.9682,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 32,
+      "pair": "13",
+      "signature_ms": 0.2739,
+      "durable_ms": 2.7419,
+      "dispatch_ms": {
+        "A": 0.4876,
+        "B": 0.7229,
+        "1": 0.9539,
+        "2": 1.3599,
+        "3": 1.2314
+      },
+      "ack_ms": {
+        "A": 0.9467,
+        "B": 1.2243,
+        "1": 1.3293,
+        "2": 1.8681,
+        "3": 1.6342
+      },
+      "all_confirmed_ms": 2.7541,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 33,
+      "pair": "23",
+      "signature_ms": 0.398,
+      "durable_ms": 2.8903,
+      "dispatch_ms": {
+        "A": 0.6383,
+        "B": 0.88,
+        "1": 1.2183,
+        "2": 1.5496,
+        "3": 1.612
+      },
+      "ack_ms": {
+        "A": 1.2106,
+        "B": 1.3853,
+        "1": 1.7918,
+        "2": 1.9002,
+        "3": 1.9788
+      },
+      "all_confirmed_ms": 2.9001,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 34,
+      "pair": "12",
+      "signature_ms": 0.3956,
+      "durable_ms": 3.1599,
+      "dispatch_ms": {
+        "A": 0.6702,
+        "B": 0.9473,
+        "1": 1.2324,
+        "2": 1.6045,
+        "3": 1.671
+      },
+      "ack_ms": {
+        "A": 1.2248,
+        "B": 1.4682,
+        "1": 1.7791,
+        "2": 2.0235,
+        "3": 2.1257
+      },
+      "all_confirmed_ms": 3.1709,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 35,
+      "pair": "13",
+      "signature_ms": 0.1629,
+      "durable_ms": 2.5582,
+      "dispatch_ms": {
+        "A": 0.433,
+        "B": 0.6781,
+        "1": 0.8768,
+        "2": 1.2113,
+        "3": 1.2749
+      },
+      "ack_ms": {
+        "A": 0.8693,
+        "B": 1.0844,
+        "1": 1.3805,
+        "2": 1.5475,
+        "3": 1.7433
+      },
+      "all_confirmed_ms": 2.5686,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 36,
+      "pair": "23",
+      "signature_ms": 0.4957,
+      "durable_ms": 3.0653,
+      "dispatch_ms": {
+        "A": 0.7923,
+        "B": 1.0708,
+        "1": 1.3859,
+        "2": 1.8048,
+        "3": 1.8772
+      },
+      "ack_ms": {
+        "A": 1.3781,
+        "B": 1.5913,
+        "1": 1.7754,
+        "2": 2.1707,
+        "3": 2.3082
+      },
+      "all_confirmed_ms": 3.0752,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 37,
+      "pair": "12",
+      "signature_ms": 0.508,
+      "durable_ms": 2.8306,
+      "dispatch_ms": {
+        "A": 0.7405,
+        "B": 1.0181,
+        "1": 1.2588,
+        "2": 1.5427,
+        "3": 1.6041
+      },
+      "ack_ms": {
+        "A": 1.2514,
+        "B": 1.4175,
+        "1": 1.701,
+        "2": 1.9891,
+        "3": 2.0626
+      },
+      "all_confirmed_ms": 2.8403,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 38,
+      "pair": "13",
+      "signature_ms": 0.2621,
+      "durable_ms": 2.6785,
+      "dispatch_ms": {
+        "A": 0.5026,
+        "B": 0.7449,
+        "1": 0.9663,
+        "2": 1.2962,
+        "3": 1.3598
+      },
+      "ack_ms": {
+        "A": 0.9588,
+        "B": 1.1786,
+        "1": 1.4778,
+        "2": 1.7078,
+        "3": 1.8683
+      },
+      "all_confirmed_ms": 2.6879,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    },
+    {
+      "epoch": 39,
+      "pair": "23",
+      "signature_ms": 0.1636,
+      "durable_ms": 2.6872,
+      "dispatch_ms": {
+        "A": 0.3692,
+        "B": 0.6126,
+        "1": 0.8507,
+        "2": 1.1481,
+        "3": 1.221
+      },
+      "ack_ms": {
+        "A": 0.8442,
+        "B": 1.0323,
+        "1": 1.3877,
+        "2": 1.5394,
+        "3": 1.6878
+      },
+      "all_confirmed_ms": 2.6984,
+      "delayed_approval_ms": null,
+      "pending_sender_refused": true,
+      "post_cutoff_signing_refusals": 4
+    }
+  ],
+  "delay_control": {
+    "epoch": 40,
+    "pair": "12",
+    "signature_ms": 0.3505,
+    "durable_ms": 2.9469,
+    "dispatch_ms": {
+      "A": 102.9011,
+      "B": 0.8278,
+      "1": 1.1163,
+      "2": 1.3707,
+      "3": 1.7474
+    },
+    "ack_ms": {
+      "A": 103.2586,
+      "B": 1.3631,
+      "1": 1.55,
+      "2": 1.7177,
+      "3": 2.0981
+    },
+    "all_confirmed_ms": 103.3094,
+    "delayed_approval_ms": 102.9008,
+    "pending_sender_refused": true,
+    "post_cutoff_signing_refusals": 4
+  }
+}

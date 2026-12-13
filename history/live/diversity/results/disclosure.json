@@ -1,0 +1,85 @@
+{
+  "model_sha256": "7c4792a32c211cde900d56ab640d6ad6a2907c8aebccc6fc87793ec56bb8253a",
+  "results": {
+    "none": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "L": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "H": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LH": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "X": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LX": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "HX": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LHX": [
+      "RESULT not attacker(data[]) is false.",
+      "RESULT not attacker(recordSecret[]) is false.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "S": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LS": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is false."
+    ],
+    "HS": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LHS": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is false."
+    ],
+    "XS": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LXS": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is false."
+    ],
+    "HXS": [
+      "RESULT not attacker(data[]) is true.",
+      "RESULT not attacker(recordSecret[]) is true.",
+      "RESULT not event(unauthorized) is true."
+    ],
+    "LHXS": [
+      "RESULT not attacker(data[]) is false.",
+      "RESULT not attacker(recordSecret[]) is false.",
+      "RESULT not event(unauthorized) is false."
+    ]
+  }
+}

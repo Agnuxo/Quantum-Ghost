@@ -1,0 +1,18 @@
+# QGF4 | Prespecified strict release experiment
+
+Francisco Angulo de Lafuente · 13 December 2026 · MIT · Research use with synthetic inputs
+
+Scope: QGF2.1 / QGF2.2 engineering line. The sole wire engine is pinned QG22. The 139 parent files are a frozen control, SHA-256 of their original ZIP is 952434a4f4996f297e878dc2b6a2cd887028859f1bd9cd8ed4b32e3a6155b253. QGF4 adds a mandatory host policy. The separate observer project is out of scope. Nothing is published or submitted.
+
+## Hypotheses frozen before new trials
+
+1. The original strict transfer and original retry gate are separate entry points. Combine page binding, one-use delivery and approved pair replacement without changing the five exchanges between peers, the object exchange, fixed algorithms, dual role signatures or maximum 4,092 bytes per decision. Require exactly one consent per attempt and four signing roles per completed page. Preserve independent endpoint stream progression, private input checks, encrypted scratch and no-replace publication. No file-wide shortcut.
+2. With two separate durable request records, restoration of either single pre-request record store must not authorize a repeated file. Use the same token. Compare with a one-store control. Deliberately restore all request state in a separate negative control to show the assumption. Test process restart, simultaneous claims, interruption after the first store, malformed authorization, expiry, cancellation and missing state. Simulated stores on a single machine do not establish independent administration.
+3. Drop either selected slot for all three pairs before the final grant request. Any completion needs new enrollment, a different permitted pair, lease and consent. Also test a refusal on the replacement. No alternative, an ambiguous grant, loss after verified opening, a changed source or refusal on a later page must prevent final publication. A successful decryption is not retractable.
+4. Use a public host-context vector checked independently by Python and Node. Exercise the unchanged parent wire implementations and both stored studies. Check a bounded state abstraction and weaken guards to obtain counterexamples. These checks do not prove computational security, physical custody or resistance to a compromised host.
+5. Compare QG22 strict and QGF4 in 12 matched AB/BA blocks plus excluded warmups in each series. Cycle three sizes and three pairs. Measure lab transfer through verified publication excluding provisioning of initial lab authorities and databases. Report median, range, paired differences and a descriptive 95% resampling interval with 10,000 draws and seed 4422. Exclude no measured sample. Compare serialized application bytes with one control set. Record any failure. Do not equate application content with network traffic or count local policy storage as free. A throughput gain is not predicted.
+6. Run a full 1 MiB synthetic file through 257 QGF4 approvals. Measure Python allocation peak separately from native memory. Use the same input as the preceding strict study. Repeat functional and matched trials from a clean directory. Treat this one long observation as a functional experiment. No WAN or hardware claim.
+
+## Controls and disclosure
+
+The initial series and replay use fresh cryptographic randomness. Keep secrets and plaintext out of all reports. Count a negative test only if it fails at the intended boundary. Record unforeseen confounders separately. Supply source credit, standard identifiers, dependency versions and applicable installed notices separately from the project MIT license. No patent clearance or certification is inferred.

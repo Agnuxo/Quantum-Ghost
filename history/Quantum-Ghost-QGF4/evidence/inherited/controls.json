@@ -1,0 +1,291 @@
+{
+  "loss": [
+    {
+      "loss": "none",
+      "opened": [],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "L",
+      "opened": [
+        "A"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "H",
+      "opened": [
+        "B"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LH",
+      "opened": [
+        "A",
+        "B"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "X",
+      "opened": [
+        "1",
+        "2"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LX",
+      "opened": [
+        "A",
+        "1",
+        "2"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "HX",
+      "opened": [
+        "B",
+        "1",
+        "2"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LHX",
+      "opened": [
+        "A",
+        "B",
+        "1",
+        "2"
+      ],
+      "record": true,
+      "object": true,
+      "dual_signature": false
+    },
+    {
+      "loss": "S",
+      "opened": [],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LS",
+      "opened": [
+        "A"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": true
+    },
+    {
+      "loss": "HS",
+      "opened": [
+        "B"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LHS",
+      "opened": [
+        "A",
+        "B"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": true
+    },
+    {
+      "loss": "XS",
+      "opened": [
+        "1",
+        "2"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LXS",
+      "opened": [
+        "A",
+        "1",
+        "2"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": true
+    },
+    {
+      "loss": "HXS",
+      "opened": [
+        "B",
+        "1",
+        "2"
+      ],
+      "record": false,
+      "object": false,
+      "dual_signature": false
+    },
+    {
+      "loss": "LHXS",
+      "opened": [
+        "A",
+        "B",
+        "1",
+        "2"
+      ],
+      "record": true,
+      "object": true,
+      "dual_signature": true
+    }
+  ],
+  "coalitions": {
+    "none": {
+      "views": 1,
+      "determines_G": false
+    },
+    "A": {
+      "views": 2,
+      "determines_G": false
+    },
+    "B": {
+      "views": 2,
+      "determines_G": false
+    },
+    "AB": {
+      "views": 4,
+      "determines_G": false
+    },
+    "1": {
+      "views": 4,
+      "determines_G": false
+    },
+    "A1": {
+      "views": 8,
+      "determines_G": false
+    },
+    "B1": {
+      "views": 8,
+      "determines_G": false
+    },
+    "AB1": {
+      "views": 16,
+      "determines_G": false
+    },
+    "2": {
+      "views": 4,
+      "determines_G": false
+    },
+    "A2": {
+      "views": 8,
+      "determines_G": false
+    },
+    "B2": {
+      "views": 8,
+      "determines_G": false
+    },
+    "AB2": {
+      "views": 16,
+      "determines_G": false
+    },
+    "12": {
+      "views": 16,
+      "determines_G": false
+    },
+    "A12": {
+      "views": 32,
+      "determines_G": false
+    },
+    "B12": {
+      "views": 32,
+      "determines_G": false
+    },
+    "AB12": {
+      "views": 64,
+      "determines_G": true
+    }
+  },
+  "denied": {
+    "alter_Nonce": true,
+    "alter_Manifest": true,
+    "alter_Challenge": true,
+    "alter_Digest": true,
+    "alter_Hashes": true,
+    "alter_Pair": true,
+    "alter_Limit": true,
+    "alter_Primary": true,
+    "alter_Signature": true,
+    "copy_without_permit": true,
+    "expired_permit": true,
+    "wrong_primary": true,
+    "unselected": true,
+    "roster_replay": true,
+    "tampered_roster": true,
+    "reuse_0_0": true,
+    "reuse_0_1": true,
+    "reuse_1_0": true,
+    "reuse_1_1": true,
+    "reuse_2_0": true,
+    "reuse_2_1": true,
+    "reuse_3_0": true,
+    "reuse_3_1": true,
+    "reuse_4_0": true,
+    "reuse_4_1": true,
+    "reuse_5_0": true,
+    "reuse_5_1": true,
+    "reuse_6_0": true,
+    "reuse_6_1": true,
+    "reuse_7_0": true,
+    "reuse_7_1": true,
+    "alias_keys": true,
+    "approval_replay_A": true,
+    "approval_replay_B": true,
+    "approval_replay_1": true,
+    "approval_replay_2": true,
+    "alter_cutoff": true,
+    "retire_after_grants": true,
+    "restart_rollback": true,
+    "cutoff_during_callback": true,
+    "no_consent": true,
+    "old_permit": true,
+    "identical_grants": true,
+    "truncation": true,
+    "skipped_commit": true,
+    "changed_stream": true,
+    "changed_count": true,
+    "reordered": true,
+    "extension": true
+  },
+  "stream": {
+    "pages": 3,
+    "size": 9201,
+    "seconds": 5.570371100009652,
+    "sha384": "385ea137b100675d506277c35e95abb3bff131c744ad27981d64248cd6a3022629cf26d56333e865023d6057a3594fc6",
+    "generated": 1368921,
+    "routed": 1368921,
+    "unicast": 2306253,
+    "enrollment": 165282,
+    "permit": 117261
+  },
+  "stream_digest": "0225ba59b2af310c2d21e1b13687724b7604c93ec985c08489eac6a2641e8df7"
+}

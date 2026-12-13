@@ -1,0 +1,15 @@
+{
+  "model_sha256": "f0d79be417f6e8f63235eebcd46f6a882b96aac9fe381e86159fa33f79acf36f",
+  "baseline": [
+    "RESULT inj-event(accepted(x)) ==> inj-event(issued(x)) is true.",
+    "RESULT inj-event(received(x)) ==> inj-event(transmitted(x)) is true.",
+    "RESULT not attacker(vote[]) is true.",
+    "RESULT not event(finished) is false."
+  ],
+  "controls": {
+    "forged_primary": "RESULT inj-event(accepted(x)) ==> inj-event(issued(x)) is false.",
+    "missing_member": "RESULT inj-event(accepted(x)) ==> inj-event(issued(x)) is false.",
+    "unchecked_reference": "RESULT inj-event(received(x)) ==> inj-event(transmitted(x)) is false.",
+    "published_key": "RESULT not attacker(vote[]) is false."
+  }
+}
